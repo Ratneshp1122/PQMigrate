@@ -1,0 +1,25 @@
+services:
+  frontend:
+    volumes:
+      - ../frontend/dist:/usr/share/nginx/html:ro
+  api:
+    volumes:
+      - ../backend/target/pqmigrate-0.0.1-SNAPSHOT.jar:/app/app.jar:ro
+      - ../runtime/d70s-targets.json:/app/deployment/targets.json:ro
+  worker:
+    image: pqmigrate-d41-worker:latest
+    environment:
+      ANALYSIS_TIMEOUT_SECONDS: "1800"
+    volumes:
+      - ../runtime/d70s-targets.json:/app/deployment/targets.json:ro
+      - ../runtime/d41-batch/bcgit__bc-java/source:/sources/bcjava:ro
+      - ../runtime/d41-input/hashicorp__vault/repository:/sources/vault:ro
+      - ../runtime/d70s-engine/worker:/app/worker:ro
+      - ../runtime/d70s-engine/mapper:/app/mapper:ro
+      - ../runtime/d70s-engine/risk:/app/risk:ro
+      - ../runtime/d70s-engine/scanner:/app/scanner:ro
+      - ../runtime/d70s-engine/resolver:/app/resolver:ro
+      - ../runtime/d70s-engine/schema:/app/schema:ro
+      - ../runtime/d70s-engine/report:/app/report:ro
+      - ../runtime/d70s-engine/exporters:/app/exporters:ro
+      - ../runtime/d70s-engine/knowledge:/app/knowledge:ro

@@ -22,14 +22,17 @@ public class AuthService {
     private final AuthenticationManager authenticationManager;
 
     public AuthResponse register(RegisterRequest request) {
+        if(request.getEmail()==null || request.getEmail().length()>200 || !request.getEmail().matches("[^\\s@]+@[^\\s@]+\\.[^\\s@]+")
+            || request.getPassword()==null || request.getPassword().length()<12 || request.getPassword().length()>64)
+            throw new org.springframework.web.server.ResponseStatusException(org.springframework.http.HttpStatus.BAD_REQUEST,"Valid email and 12-64 character password required");
         if (userRepository.findByEmail(request.getEmail()).isPresent()) {
-            throw new RuntimeException("Email already exists");
+            throw new org.springframework.web.server.ResponseStatusException(org.springframework.http.HttpStatus.CONFLICT,"Account already exists");
         }
 
         User user = User.builder()
                 .email(request.getEmail())
                 .passwordHash(passwordEncoder.encode(request.getPassword()))
-                .role("ADMIN")
+                .role("USER")
                 .build();
 
         userRepository.save(user);

@@ -1,0 +1,315 @@
+id,repository,path,line,column,algorithm,operation
+e5859500ae8aeb9f16022155c535182912d972d483740103ab4d7d7c6bc82e73,auth0__node-jsonwebtoken,sign.js,116,27,Node crypto,parse
+ae1548a043b3a261fcf21cf494b25943b8580c4ad99a4e818644e2aae406a489,auth0__node-jsonwebtoken,sign.js,119,29,Node crypto,parse
+7cd9bc2c95e916f28a0ebfb33253361e32b28409886d7f6f96b8bc4543ce99a5,auth0__node-jsonwebtoken,sign.js,246,20,JWS,sign
+24b737fc72ab38cf6fc649c54446380ddd87c385bdef725d7dfb070a8956eff4,auth0__node-jsonwebtoken,test/async_sign.tests.js,64,29,RSA,generate
+ddf504c3a339a65f6e38a452ccb87a9063229adf94788649d23d6af1d7a2eda1,auth0__node-jsonwebtoken,test/async_sign.tests.js,73,29,RSA,generate
+356a6a3f5946f3bbf73d37470b678b36c15a25709dbf598f63429477e9435f52,auth0__node-jsonwebtoken,test/jwt.hs.tests.js,12,29,RSA,generate
+39b290c1844b873b0e6fc535a5ff7b59e97a5bd219dbea7b13e5b9ea167c0035,auth0__node-jsonwebtoken,test/jwt.hs.tests.js,71,20,JWS,sign
+2f759ffdfb2e89e5d37ca4b09b511480b9603fc732155a8f4464a1c7f489dea3,auth0__node-jsonwebtoken,test/jwt.hs.tests.js,82,20,JWS,sign
+0e8bb6887ba4f76139e82d2c44eb4325f7ed6536c9671428ebebdd7840b5bc68,auth0__node-jsonwebtoken,test/jwt.malicious.tests.js,19,6,RSA,generate
+e6e8e05acf6c634c96a95793564399dc8eb9624588e8330d7c339510db98e508,auth0__node-jsonwebtoken,test/rsa-public-key.tests.js,19,27,RSA,generate
+73d831e37a43c658c9cc941f00c00e59fd941e4a15c053aa345f84ef51138a53,auth0__node-jsonwebtoken,test/rsa-public-key.tests.js,29,27,RSA,generate
+f4d0be059a5494c5fe2283ee327aab7a61c3f123d0e8aae76d0a2b66084dcb3a,auth0__node-jsonwebtoken,test/validateAsymmetricKey.tests.js,11,9,Node crypto,parse
+7a899c27cfc047afead43dd373c175fdc031acd09e947cd5da99f93fde13b4a0,auth0__node-jsonwebtoken,test/verify.tests.js,37,19,JWS,sign
+c5c8ddeb11c053083418981393855a3dfa6eaa1dab1e673254031ed6eebbd1b1,auth0__node-jsonwebtoken,test/verify.tests.js,53,19,JWS,sign
+af35ced5485ca92d0ebf06e2de4d30d8b72f361e517af9d0bf0bc3ef0a1b4fdc,auth0__node-jsonwebtoken,test/verify.tests.js,69,19,JWS,sign
+4a4ecad8833e55a74278faa25ad9ec9d2ae4c358f41aa9a40ed233f84af2e052,auth0__node-jsonwebtoken,verify.js,122,28,Node crypto,parse
+61bd018db2c9c51ef6a2cfce7ca592bb28cdcfa3e3f74af337e55c1aab9b0275,auth0__node-jsonwebtoken,verify.js,125,30,Node crypto,parse
+4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534,auth0__node-jsonwebtoken,verify.js,165,14,JWS,verify
+b69ace28bcc91e9e3b7832972f57797b76e26dedc24f4146af1736c6baeb911b,bcgit__bc-java,misc/src/main/java/org/bouncycastle/cades/examples/CAdESLongTermExample.java,191,15,RSA,generate
+aca152a6499fa3f5d03a17f2594c6cf040d314d174f8ec231d47580ccef7f553,bcgit__bc-java,misc/src/main/java/org/bouncycastle/cades/examples/CAdESSignatureTimestampExample.java,149,15,RSA,generate
+7c4adfcc19ed73dee16a46dbcba694f025da1214484fb59932a99cc22348dfbe,bcgit__bc-java,misc/src/main/java/org/bouncycastle/cms/examples/AuthenticodeTimeStampExample.java,222,15,RSA,generate
+e656f71146d0543d38ca089ee4890cdd5b3c18e1bee0c08945d2d1f37c88ad26,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/api/test/JceExternalPublicKeyDataDecryptorFactoryBuilderTest.java,215,21,RSA,generate
+8658b1eae69d4b6bea3bfc9300f6d94ed02b1e0603c266d8e392658be310cbe4,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/JcaECDSAKeyConverterTest.java,96,15,EC,generate
+cd7a795ed2c24ada4c0e48fa7302cf711418ee31d92553ca89d3ff5c903974f8,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/OperatorBcTest.java,304,21,RSA,generate
+50989b1c521dc973f15bacc6536e04982907bcb16df0247e48d8f5083463055d,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/OperatorJcajceTest.java,401,21,RSA,generate
+bf1f22517b0fc3fa31a8f151a8a97331b6fc29030cfc7c4f6f2714ea45249d2e,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/OperatorJcajceTest.java,276,21,RSA,generate
+693f603b1906213277ffaab69c17d9333f88f2d2ec8f250a52d04cda2acb1e81,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,3693,21,EC,generate
+ce87cfe0cbc5986edcfef039dc9d180f92cc5262f797a5dd343e5695322d3444,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,3174,21,RSA,generate
+dc6f580905563966420a68f2c38344511b1949f0a750eefeef5a10fbe54d5bdf,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPRSATest.java,806,24,RSA,generate
+167d49c1a4db0675dd4f020c9fb2cb923d72fd4ac49849a6fc5ee2f0492754ee,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPRSATest.java,691,24,RSA,generate
+342c8e2ac053f3a5f33b85b16674c5ba125eeecd2ef69444f5ee22351834c345,bcgit__bc-java,pg/src/test/jdk1.1/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,2694,21,RSA,generate
+2f385ff643b023f8a34cb4cf2b7c78e2616c441cb745b895824d40ea50c706d1,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/c509/test/C509CertTest.java,74,15,EC,generate
+ed3d52ad751d64c1bd153b948ec87310911998069a14cb09b46a38c234300e1d,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,464,27,EC,generate
+3c8e2cec751341f3369b85889a02b2457cb90b300eb0bb5438e43b9df535eda8,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/path/test/CertPathValidationRulesTest.java,92,18,EC,generate
+49797ebb70751f16f5964c9c65bc1ed3ee28b408c34c83c7a3cf52d17f6792c1,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/plants/test/JcajceOperatorsTest.java,334,15,EC,generate
+ed0da3899064b047ea4ee574f0da6ac7d75c4c994bc93298d48a35602df1e62c,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/plants/test/MTCNewFeaturesTest.java,177,29,EC,generate
+8cace0552ac0811af49853891d010a21da9bc2dd2436c335249c07dfdf1f1266,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,2043,24,EC,generate
+9e517d9db3f46faf0abe5231181d8955478448ce4b22f70a3f456eca861afbdb,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/ExternalKeyTest.java,52,21,EC,generate
+477b162780ccae9117ca3e71b7c38521ff822ca19d95b7d8854c702c1f6b049a,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/PQCCertTest.java,228,15,JCA KeyPairGenerator,generate
+2e9382d9314f3431d86a52a4e5e9250bcb2e08163294d1b6350b585da8209b8f,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/RelatedCertificateTest.java,300,15,EC,generate
+d7ebf977acc4e57e09c8e852095b20f0d3adffdd6eb670ee583491c36d8dddd9,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/KEMAuthEnvelopedDataTest.java,238,15,JCA KeyPairGenerator,generate
+376beb799fafcc60312c4f85b37f0a9a1ac4efd669ec3acfc48679cce96d962d,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/KEMUkmEnvelopedDataTest.java,186,15,JCA KeyPairGenerator,generate
+f3089e04a5c7d675ee378ebac50de0046657cbcf843b0c9fc275923c783db86f,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/NullProviderTest.java,247,15,RSA,generate
+2b6332ae0dfe7d9e44bbf828058b381b3443aad17fec5935a8fb320a37b4e749,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/SunProviderTest.java,250,15,RSA,generate
+a4f850631839772b20fe5a704c92db6184b05a93df5b5b527ffecfd80ef91643,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/eac/test/AllTests.java,298,35,RSA,generate
+a18cb383058ef11bb794ca761a1b65924b78aaff43df22d6147113c88eb8a78a,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/openssl/test/CompositeKeyTest.java,348,23,EC,generate
+7d58efad032aa6945f8f565fdaed4e3ecf0c5712969092ec80b7905d800f27de,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/openssl/test/ParserTest.java,453,21,EC,generate
+96d347f3209184c98eb19bff6bdc05de1f50b24a3f4924b9b781373d272ec505,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/openssl/test/ParserTest.java,244,15,RSA,generate
+789f501e23b924ed43f632f00614e8f9242609ef3be5b782abc8d9eafc1a5562,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/operator/test/AllTests.java,867,35,RSA,generate
+abb69039f890496ddabd3a6fcc25149ce7015aff0d36455e6ffa1e055228a7e8,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/CheckNameConstraintsTest.java,425,15,RSA,generate
+f7c79e221c8fd8268fa73f9963583fde807d1c0f6bcaf055e254c76d6edd111a,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/CrlReasonCodeTest.java,65,15,RSA,generate
+13a234140907974be340c192167a405cb2e5ed9dac1eb9edf40cc51ad43f6e2d,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/IDPRelativeNameTest.java,122,15,RSA,generate
+2f101ddac75d3679b2b0caa266b0dfd1c84ef4d022d07463c70cd13333e15503,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/PKIXCertPathReviewerCrlScopeTest.java,329,15,RSA,generate
+ba172220e3d3f765ce62cc391eda7aa484406f8d9fdfde13976c7b7426eacd95,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/PKIXCertPathReviewerPolicyTreeTest.java,153,15,RSA,generate
+e04292c84871cb42b02bdfce7f8a15980bff03c06a2b4cc4587f77e4eea41348,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/RevocationTest.java,267,22,RSA,generate
+45389ffd6652738eb7c3173c0fb6027da8cf7812f5fde38ed0a06061a27a3036,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/RevocationTest.java,268,19,RSA,generate
+f97a712f84c1f0348f3d4264c5259f03fc38cc54acbd5583f2818cb46e28d69f,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/RevocationTest.java,269,19,RSA,generate
+bece22c1465a4ca205f215b9cce846fd2225b359b1f505ee5d7f7a40c90ce1fd,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/tsp/test/NewTSPTest.java,264,25,EC,generate
+afd4c3d174cdefedf82d5b434bad7a688911ebd0c87423ee73e9bc4738dcabaa,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/tsp/test/PQCTSPTest.java,450,24,JCA KeyPairGenerator,generate
+dfc399a7936b0f137eff1b1c92d28b62ef6c6ad39d5e35c690c792b9065e106f,bcgit__bc-java,pkix/src/test/jdk1.3/org/bouncycastle/openssl/test/ParserTest.java,215,15,RSA,generate
+5f553f08f082bba1c0c5f2d87c438f7a0bd8628096abd84299f745396e41260b,bcgit__bc-java,pkix/src/test/jdk1.4/org/bouncycastle/openssl/test/ParserTest.java,230,15,RSA,generate
+9de000656ffb7eff147060bf600ca7e65489938a343417b673224bc91b3a8136,bcgit__bc-java,pkix/src/test/jdk1.4/org/bouncycastle/operator/test/AllTests.java,67,21,RSA,generate
+11f15c4884608bfbddbaae50ec7fe5d942ea75471fbef3501b351f2b0a65da58,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/ClassicalKeyDestructionTest.java,312,15,JCA KeyPairGenerator,generate
+3d13a391f05d62d3896f5170a5409e9cf123a325c667c3eafbdd7dbc4ab620bb,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CompositeMLKEMTest.java,215,12,JCA KeyPairGenerator,generate
+c65249bdcb27d087a6e0c4cea266a632bbfcb60300176d60d04b8647ac1abfa0,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CompositeSignaturesTest.java,289,30,JCA KeyPairGenerator,generate
+90c9923911f8f93dacebd2623f592633d60e53817ed9fe4c3ca33a5b254afa79,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/ECRSAKeyDestructionTest.java,140,21,RSA,generate
+a61be798e4d504636b31750d21d499e89acef8f12569a995273eead431ef7dcc,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/ECRSAKeyDestructionTest.java,52,21,EC,generate
+5b88888e6ef7a6b3a182a7ab8eaf5e4f5ad743badb5c3a30777ecd2568f33e6a,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/GeneralKeyTest.java,265,21,EC,generate
+0338230fef02391a399ec0eb75a2162aabc5a56b30067b9a98454eb5c37ac3f2,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/PQCKeyDestructionTest.java,50,21,JCA KeyPairGenerator,generate
+1c9f92179d102330de785d5d844e6d5cbdbfb4f20443db6b1b53581e441607f3,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/PQCSignatureTest.java,66,25,JCA KeyPairGenerator,generate
+c24fe3aca6c1632c41ed1552a3e5450e625ec37bccbd80b3b0d4f867d6c0c252,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,210,15,JCA Cipher,decrypt
+c6b97a0121b18cc137901c8b6f9417ead98af1f4158bcfeacbc80d9e77481911,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,201,21,JCA Cipher,encrypt
+fbc8068dc9109946ccdd4330601c5fb8c88b37cc200c63b35cc46832c80f16b7,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,192,21,JCA Cipher,encrypt
+a3e2a48ef78061963c75fa1ccf573b184f318ca93d7dc4e3f25dfcb6db7648cb,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,179,21,JCA Cipher,encrypt
+ddf9d85288b0ff6500f3cf799ef6ef40330a84934ee8185ce73b821c7583be02,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,142,12,JCA Cipher,encrypt
+1658b6bcb616ceba0edf89595d994c5e91bf6da4a50c525289ba0dc9f50d7dfb,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/MultiValuedRDNEmailTest.java,112,25,RSA,generate
+befd856088e8884fcb66ac4d46943cb4f89db32379cff9924cf74648e44f2102,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/MultiValuedRDNEmailTest.java,113,24,RSA,generate
+c8929d1144b1b9bc1710755a924883a90b07127d8a83c5a07e778569163db98a,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/MultiValuedRDNEmailTest.java,114,23,RSA,generate
+28c45547df9f62256903f0722a912d6648634b6658b485d8f11e2205e6049299,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECDSA5Test.java,1108,23,EC,generate
+2292d26ea85f34d4f1766098d812e5e1d7599e82d4f63976c210371bcc994016,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECDSA5Test.java,273,25,EC,generate
+f8b83db14991fd277192046922ef1217643d6583e007420b61e176f26830de57,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECDSA5Test.java,217,21,EC,generate
+cf690236d4c5857431cdae39e958f704c6d791966fd533d7e703ad43a91eabfd,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECDSA5Test.java,201,21,EC,generate
+eebc765e8766eda35e19f33fa5a593a3a63ccb712748cc5fd712be93c9ad402f,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECEncodingTest.java,81,21,EC,generate
+d3d2208f3fb67ae1f7b2630df602f38488f67a609025c8ff450f6435ca2b75ee,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECIESTest.java,228,21,EC,generate
+39d0da2a30f313c77bbc9d3701e06d0c782e52183d982bd930a1670713a0bac1,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECIESTest.java,231,22,EC,generate
+375d863f9758dc9554ec7e0b56e1fb7d6d44156307581d4cd167a273d1b6f5e6,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/EdECTest.java,419,15,JCA KeyPairGenerator,generate
+4954034b8cd378415e04d008f3700fda00faf52df8a3eb1805d428718e031028,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/EncryptedPrivateKeyInfoTest.java,132,26,RSA,generate
+9c5f5290177ccf44c4add5b98dd890614d36c0a64b8356f12c5d4091c4ece9f7,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/EncryptedPrivateKeyInfoTest.java,39,30,RSA,generate
+4c3b49fb92c63fda043d1403a692995549aba9321c70778c4eece24c49683439,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/KeyStoreTest.java,196,31,RSA,generate
+86e0f67af690274af4b423d818a172b171fed112d5319976867218215c075143,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/NamedCurveTest.java,375,21,EC,generate
+cdd4bcd635b088410e90297a851a3bf7b5001a51dde88f4f073f0f018e4724d2,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/NamedCurveTest.java,321,21,EC,generate
+1544fae5ffaeb49680620b9e18627ba13467fa963ec7348a0df6233946b46f5f,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/PKCS12SecretKeyStoreTest.java,237,30,JCA Cipher,encrypt
+8360afed5f3d31a61111a1ab28c25a718e3b9abe4678fbd5027ffbe26be77b47,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/PKCS12SecretKeyStoreTest.java,264,35,JCA Cipher,encrypt
+de5698e88ebb9308978d5b4b13f3b14c05d645a9c25f27c1b8d5e7dccefcb0db,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/PKCS12StoreTest.java,1545,21,RSA,generate
+4c429c5488fc3fd9fce739e7a60bdb2e7c587256b059133438740c911c7dafb6,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/RSATest.java,623,21,RSA,generate
+5a661cbc8aeb83a0516b2168992b4451b760b4d95101abdbdc612a01b4b9afaa,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SM9EncodingTest.java,910,27,JCA KeyPairGenerator,generate
+7ea38ef602fadd343392868652b11a59c359812283b3153d787cf3d9287b96bf,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SM9EncodingTest.java,911,28,JCA KeyPairGenerator,generate
+0e88dfac7f422d7b31d3ebb6d60a137195d00e2557d8b9c74367d586adc19ea8,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SM9EncodingTest.java,177,27,JCA KeyPairGenerator,generate
+78b4065217ad0853f6aaae027aefc041e45094d7ecabb83a203c682a1c5c7624,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SerialisationTest.java,234,21,RSA,generate
+36d7ec875bca3484f06e741c34729b3c3f9d083b653912ad83756f85da9f9efb,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SigTest.java,419,25,RSA/NONE/NOPADDING,encrypt
+06f41b8c204b312028be0f2a6171c63af5c1ab36423ffbbe863edb76413c2e13,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/TestUtils.java,200,15,RSA,generate
+12ff86fa495bfcad3f6b5f100388cf78bded5819c198ba28e9e33e9402cf978e,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ValidityModelTest.java,85,17,RSA,generate
+32e87cdddf7394749d5e2311fbf114618c0ef57f0acd77e7592d31360fc59f8e,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ValidityModelTest.java,86,18,RSA,generate
+f0139128f180844fd87f4a302d91dc2a46fab65a55ce43cbf540ad807605113d,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ValidityModelTest.java,87,15,RSA,generate
+2d2fbb5da9553bd0823f4f2b53fcccb1ce150da523b7e0326d9b17ee5419cb1d,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/WrapTest.java,31,30,RSA,generate
+f6fcea2bebf9b5cd188e3fc6406275e1f4063a5aec4fca802ce9bcd4d5bf0841,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/AIMerTest.java,371,21,JCA KeyPairGenerator,generate
+5aef07ff97833726ed0bf8a1043178836036cbc045807659704e32c02b1f4f39,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/AIMerTest.java,156,25,JCA KeyPairGenerator,generate
+5f558b80a994b18edf65354daf2a3bf2bb908f2b7bb714ffc787f70680e22038,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/AIMerTest.java,136,25,JCA KeyPairGenerator,generate
+0ca14657a10b8e61d2b2cdb7800d9cbf22f4ed8be9b7d10ecc0790689fef2458,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/DeprecatedHashBasedKeyInterfaceTest.java,102,15,JCA KeyPairGenerator,generate
+f9dde71cb886a89b806d2b1426deb90682bcff175ae03948a61d352748ba52c4,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/FaestTest.java,295,21,JCA KeyPairGenerator,generate
+7baa6252a396bee0d52f55925eb549e977bf82c9c59bdc50d15cd95a5385f791,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/FalconTest.java,288,21,JCA KeyPairGenerator,generate
+3521bc8eaa2b74ec80d00330fc328b0510a02c1ed62e7b29603d2cb14325b769,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/HQCKeyPairGeneratorTest.java,72,25,JCA KeyPairGenerator,generate
+45571494e73b88d054b72251ca0eac1950020f1c049929557770305c3834c8a8,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/HaetaeTest.java,277,21,JCA KeyPairGenerator,generate
+317986e6627a59fa62a9ea163ec22ac12e55a0ee94c974ff33b7bfbf2c325f12,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLDSAKeyPairGeneratorTest.java,71,25,JCA KeyPairGenerator,generate
+e85ffa612bcaf22ef99331b83555490f59e51d8b79ace87ecc73707757662ab1,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLDSATest.java,608,21,JCA KeyPairGenerator,generate
+11ae674855e52cbaab7994272dd28733aa25e15d3f87f2f8215ef0b0c520a391,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMKeyPairGeneratorTest.java,65,25,JCA KeyPairGenerator,generate
+1249d42c07730f5cad5de3d9b6cec6fe0516a5f7702244554e7051604a5cef0e,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMTest.java,493,23,EC,generate
+100c18ab042ac3f24e56fe5cd6b6a4aa4d7ae4e2e89f0db0bc28ff836918fc72,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMTest.java,431,25,JCA KeyPairGenerator,generate
+68539a5b028583322a3bd7ab639bb2c62bed621e82c478d0dbb9b6dcaa750dd7,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMTest.java,373,21,JCA KeyPairGenerator,generate
+2419eb4e00bb3d33cd54e22381da0440722dd9349f00544bad309667ea634a2f,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMTest.java,339,21,JCA KeyPairGenerator,generate
+6d8240226ea7b7be3fc2995822481a45dc54a4c8b83806473188e4733a52a30c,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MQOMTest.java,283,15,JCA KeyPairGenerator,generate
+856e609c3005b98768d1d45de07f9e7a74c80222ee80acb680f0d912f85f6a41,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MayoKeyPairGeneratorTest.java,87,25,JCA KeyPairGenerator,generate
+8a439c0665bccef5dad40df2cf9cedfad1671d35a13af1e9a3e8794f525b4201,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MayoTest.java,228,21,JCA KeyPairGenerator,generate
+5862eb8a45c90bc85ca219168c56a43a0a67e1752f7a0ac2baa784b2832d63e2,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/NTRUPlusTest.java,265,12,JCA KeyPairGenerator,generate
+863c1c4a51176abf3daf37649384099a962a2736377522b2d01405b0bfe1d540,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/NamedKeyPairGeneratorTest.java,61,29,JCA KeyPairGenerator,generate
+91f741346f3896f35ae507c1d4aa5c7773b54e5f3532fabbbc8721e319f9b531,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/PQCDefaultRandomTest.java,138,16,JCA KeyPairGenerator,generate
+a5dfe35af40b2e504cabb292137707844896108d2da9f16ba5bb8c880c0debbc,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/PQCDefaultRandomTest.java,132,16,JCA KeyPairGenerator,generate
+43fb3c59e559d3d62dbf68c40f649b1afbd6190a4cc1b69ec065625fe898d7dc,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/PQCDefaultRandomTest.java,71,12,JCA KeyPairGenerator,generate
+ae53b005748d6cb678f284e478e380e7b9f5219a609c5fec5a79f444aed5997f,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/ParameterSpecRoundTripTest.java,151,21,JCA KeyPairGenerator,generate
+9c57ccd6b6b4c361ce5c0c6ef26302d910f11bf529180c96fbf1bc616c230292,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/QRUOVTest.java,260,21,JCA KeyPairGenerator,generate
+1a2b6fa89d13c1501c14820bcf38f0535a1edd3f4a466790358f1d05af4de73c,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SLHDSAKeyPairGeneratorTest.java,252,25,JCA KeyPairGenerator,generate
+52e8fdf9d3debc3168f0070e0065203dd765bd899e0cf9870a50cdc1126a7613,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SLHDSATest.java,196,25,JCA KeyPairGenerator,generate
+5999be8e22a8c04f996ec8e71d8864fbfc3392df73aa2dd9b4c9a87aa6ad26ea,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SQIsignTest.java,134,25,JCA KeyPairGenerator,generate
+9410d5fde85185be37b6740523403136cce6bc271b119901956d69232897570e,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SnovaTest.java,407,25,JCA KeyPairGenerator,generate
+ec7733bf98c1a899862682507bb5a11758092c1ac1a4f4e8441da2dc65e7bba6,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SnovaTest.java,356,21,JCA KeyPairGenerator,generate
+1ee8ff833bd15bdf7f83a606ed565bbae9b2c25fb8a8a009ba9357138f4a8425,bcgit__bc-java,prov/src/test/jdk1.11/org/bouncycastle/jcajce/provider/test/XDHKeyTest.java,259,15,JCA KeyPairGenerator,generate
+64e33c7e3d9700b42d254d941372ba2dfe690058d253014de0b07ad577a7cf41,bcgit__bc-java,prov/src/test/jdk1.15/org/bouncycastle/jcajce/provider/test/EdDSA15Test.java,246,15,JCA KeyPairGenerator,generate
+aa0de6e25ce7a3c15143eaf1cf010e317c2285158a1ed685406479f0ca117ae6,bcgit__bc-java,prov/src/test/jdk1.4/org/bouncycastle/jce/provider/test/RSATest.java,375,21,RSA,generate
+a2390dac5bac81546b31411dd4296d203aa0e3ca5c263e00af2260b8aeb132ac,bcgit__bc-java,prov/src/test/jdk17/org/bouncycastle/pqc/jcajce/provider/test/NTRULPRimeKEM17Test.java,56,15,JCA KeyPairGenerator,generate
+98f44763820c5ec890a16f6ad65da4410b73760d5a004165ee221f8bd5b77dbf,bcgit__bc-java,prov/src/test/jdk17/org/bouncycastle/pqc/jcajce/provider/test/NTRUPlusKEM17Test.java,56,15,JCA KeyPairGenerator,generate
+d76a3708e9ae23c0249383e05b57905fcefbfceaa82ba166423a54cc7a27182e,bcgit__bc-java,prov/src/test/jdk17/org/bouncycastle/pqc/jcajce/provider/test/SmaugTKEM17Test.java,56,15,JCA KeyPairGenerator,generate
+e08bf66f3c0d1585600ba29ee5c41175d5e0d0fa55af870d552e213917b0441a,bcgit__bc-java,prov/src/test/jdk25/org/bouncycastle/pqc/jcajce/provider/test/PQCNamedKeyParamsMRTest.java,90,25,JCA KeyPairGenerator,generate
+5bf9d508ea3621ed58c7ac4007c5bc61568656b6f2897deedad3c2c688434d51,bcgit__bc-java,test/src/test/java/org/bouncycastle/test/est/TestCACertsFetch.java,1565,21,RSA,generate
+4877ef4118f33ec341b223b53ac53a0d9ddc536055d3b91aafe9943cfd073496,bcgit__bc-java,test/src/test/java/org/bouncycastle/test/est/TestCACertsFetch.java,1469,21,RSA,generate
+c3f37566fe1aabf677dbf8dcd4ac694bc0ad05ff2e21a9683961ff843842e977,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/OcspStapleCacheTest.java,542,15,EC,generate
+0f16207253d78f0a683aaa6b462f0a981269ee38286e1a3920886b973ba755d8,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/OcspStapleHttpFetcherTest.java,222,15,EC,generate
+a54e3f17c9fce02224594d4ebb3f26136a5504e01f6d0b3a15e2aad5d7a954c7,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/test/OcspStaplingTest.java,735,15,RSA,generate
+0562f0a10bb12819c89e00cb6a3fb1e9d583d37af8b9c397257486d2499c68ea,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/test/TestUtils.java,325,15,EC,generate
+5ad49fc9fae2d68b6ed22468b559cf61bf43b977aea1f126bf14de7cf088ae1f,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/test/TestUtils.java,296,15,RSA,generate
+cdbd24e67dfc90d4e165f40cbedbe3e70e4e53fdbe1fa6d7aa81226f8c856df0,bcgit__bc-java,tls/src/test/java/org/bouncycastle/tls/test/TestOCSPCertServer.java,91,23,RSA,generate
+df56db192efc856b4eb0a9d96be1a01b035275745c2b088375f9a53a58740591,go-jose__go-jose,jose-util/generator/utils.go,52,14,X.509 (Go stdlib),parse
+f41c1acfdeba5c4b218a257d325d93bf8aab81c4c5c574a8e222dd95c19f32d9,go-jose__go-jose,jose-util/generator/utils.go,57,15,X.509 (Go stdlib),parse
+ae0bbd692efc9f4e180c2c363443918f6bd6b1772e76c50143548b06e8d28b90,go-jose__go-jose,jose-util/generator/utils.go,80,15,X.509 (Go stdlib),parse
+64db96b1f63fccc6482eda59289ddda23235b85114536a738769cf9fb5ba5e66,go-jose__go-jose,jose-util/generator/utils.go,85,15,X.509 (Go stdlib),parse
+46ce7f6f8ca80fc786a7064ca4469da3a23bc2cc4aaf0059a09cba5f2430c44b,go-jose__go-jose,jose-util/generator/utils.go,90,15,X.509 (Go stdlib),parse
+d66753b3a865b40a3e9263a4230a7c4f5956690a49fdd1e907449b84514d50d4,go-jose__go-jose,jwt/builder_test.go,391,13,X.509 (Go stdlib),parse
+4aedc54c28609efe01c915ece96d860a35e01c5d01bc808f6563646446c2f562,go-jose__go-jose,jwt/example_test.go,320,13,X.509 (Go stdlib),parse
+3c902d85245d663cf16ecd6977c205dc880542c6cb6b1a5f87cffa47e02127f9,go-jose__go-jose,shared.go,492,16,X.509 (Go stdlib),parse
+e0db0791ff517cf9884776f81df9951fee6b25813d3cf3d724855df920e8a6c5,golang-jwt__jwt,ecdsa_utils.go,27,21,X.509 (Go stdlib),parse
+a42a2bcbbe4b2c040dc48fb75fc4f1af23aa69501e108d90584f8cfa7b2d00c2,golang-jwt__jwt,ecdsa_utils.go,28,22,X.509 (Go stdlib),parse
+faba198914fe5e34cf81932fcfe95d0bb423e07121031d613ade3a7ebc88f392,golang-jwt__jwt,ecdsa_utils.go,54,21,X.509 (Go stdlib),parse
+dc329258a804b3b10de905ce902b48b6ed102033be548fc441b335b2a1d2242c,golang-jwt__jwt,ecdsa_utils.go,55,18,X.509 (Go stdlib),parse
+144be0c9b4af52296bc57b12dd1d79e4534436dac78a14d340d7d0349b9b75c8,golang-jwt__jwt,ed25519_utils.go,28,21,X.509 (Go stdlib),parse
+7c6e0b1259f86dd1bc5adf64f017f48169b4c784fd515525c6a26d8793dce413,golang-jwt__jwt,ed25519_utils.go,53,21,X.509 (Go stdlib),parse
+0e3670fe282eae2fba67750cac06d908afee47c09bc6d0fee5b91ab7012184df,golang-jwt__jwt,rsa_utils.go,27,21,X.509 (Go stdlib),parse
+1ea0d741b878d8e0a104b6cc9225a3f2df5168b0c7c3b38a4dfa7d1e7988abd3,golang-jwt__jwt,rsa_utils.go,28,22,X.509 (Go stdlib),parse
+a152207298eb2cf1e277ad990b5979dcde0d364dc40e2785530d0070c4e3b3d5,golang-jwt__jwt,rsa_utils.go,63,21,X.509 (Go stdlib),parse
+21e95d7b167646beccd2ae79f60cf07bdcb626311b579ee44fb8d33e333b1add,golang-jwt__jwt,rsa_utils.go,64,22,X.509 (Go stdlib),parse
+005765321693a29ca7d603c4cbc9eedf0702ca387560905a9e29195b480ca39a,golang-jwt__jwt,rsa_utils.go,90,21,X.509 (Go stdlib),parse
+c7d4185a3740d333377d06e690d4e395bbd101cf83b814d74222d380d900978e,golang-jwt__jwt,rsa_utils.go,91,18,X.509 (Go stdlib),parse
+e811ea7651624988129a4ce7d307c11120e77106d5b12739e13249daca50dda0,golang-jwt__jwt,rsa_utils.go,94,23,X.509 (Go stdlib),parse
+a6be8ae522ab30452ce4f07440aa47318e5a9d2c5fcc59dc5fb543669ae5c27a,panva__jose,src/lib/key_management.ts,317,14,RSA-OAEP,decrypt
+e7d5b36bf0efb1b91ee8b22d7ca4f3bf4b79a01cb71bc146f55b2322c2fffde8,panva__jose,src/lib/key_management.ts,446,14,RSA-OAEP,encrypt
+626a9e043f6ec3f9c5d560270057ef3fa46bd44c7b9c7816e1f75d4b94e0e4d6,panva__jose,test-d/api.ts,46,9,Node crypto,parse
+49a768f0b97e939ff887a4631a4602025d513c29f6a48eaf920b275f3e50ccd8,panva__jose,test/jwe/compact.encrypt.test.ts,14,12,RSA,generate
+bc7cc1e52a799504836aaaeafa83ea1818c674829d3443edcae33db5efd91660,panva__jose,test/jwe/zip.test.ts,154,38,RSA,generate
+c98202ea24c5328097d47168aea396057cc6e939fed3272fa21ffff6a5809757,panva__jose,test/jwe/zip.test.ts,164,25,RSA,encrypt
+d5b0dc076ae93b80ddac016e86640034397f2dbb6ffea59bccbaac2c41cde2d4,panva__jose,test/jwk/key_input.test.ts,234,59,Node crypto,parse
+20361eda236de836aa378443984ba412a14b51a3682befc3fa2be65bf735b854,panva__jose,test/jwk/key_input.test.ts,239,74,Node crypto,parse
+66bade0cc5e9c52d2c3f76b1f69b6184bab69f4537a5688180d4d5f496fb7d70,panva__jose,test/jwk/key_input.test.ts,342,38,EC,generate
+56abe432c3719e7c039920040a563ee8afa8e6db41da12a80627ac294b2650de,hashicorp__vault,builtin/credential/aws/path_config_certificate.go,165,20,X.509 (Go stdlib),parse
+87410f27cb40ec354021534eab517f07b6a7206ca49822b6a960eae29a456a1d,hashicorp__vault,builtin/credential/cert/backend_test.go,3943,19,X.509 (Go stdlib),parse
+aa694075f898f066bbef8c312d8347e45e48ed5c82449058dc7f7a7244164dbf,hashicorp__vault,builtin/logical/database/rollback.go,240,13,X.509 (Go stdlib),parse
+3d4b310f81c10f97fe4109341509a52b2b6f89355d2e08f8f8250d44d28e41bd,hashicorp__vault,builtin/logical/pki/acme_billing_test.go,338,18,X.509 (Go stdlib),parse
+cbb262d4c451bebea016a8b555598c683aca7d9a8aa2c7920a5e3d02478d95fa,hashicorp__vault,builtin/logical/pki/cert_util.go,609,16,X.509 (Go stdlib),parse
+b926c923b582be6e1eb7df7664c5eb52aea98c5e6d7c2590c75d2224f8a464bd,hashicorp__vault,builtin/logical/pki/cert_util.go,611,16,X.509 (Go stdlib),parse
+84ae3110bcbbbeb2f03f77085c37be742ae22ec05d6ac5b9bc7d9b15a35a2aa5,hashicorp__vault,builtin/logical/pki/cert_util.go,613,12,X.509 (Go stdlib),parse
+cc938d53397e12d49b8cda545df6cd2b91400fe8f71d6e485c74f8102e3fa455,hashicorp__vault,builtin/logical/pki/chain_test.go,323,13,X.509 (Go stdlib),parse
+467f4ddada82e63176e88fe0ca07a6030679bbd416a631b44777e2aaedf410a6,hashicorp__vault,builtin/logical/pki/export_crypto.go,212,14,X.509 (Go stdlib),parse
+f86cb2bd2d67231336d6d4569730d0cb58981b682039fe1a7da5dd031dae3744,hashicorp__vault,builtin/logical/pki/export_crypto.go,409,18,X.509 (Go stdlib),parse
+542481f02e2816a8b7a4ae65d97c779b483d077fbf098b57f0acbdeb6247058b,hashicorp__vault,builtin/logical/pki/integration_test.go,684,15,X.509 (Go stdlib),parse
+c02c686825fdfabc2c05cb240941747bae96cfd3f12da55f0edd1406dab76259,hashicorp__vault,builtin/logical/pki/integration_test.go,691,17,X.509 (Go stdlib),parse
+17b6841032461b372ef923faa2f59d5b5d2152b62362966237ac7ab1bffc997d,hashicorp__vault,builtin/logical/pki/ocsp/ocsp.go,603,25,X.509 (Go stdlib),parse
+662e3c31ae8fe8ece7019112c445cbf014a52149fc5b8ccb8c54c7ee7ea18882,hashicorp__vault,builtin/logical/pki/ocsp/ocsp_test.go,124,16,X.509 (Go stdlib),parse
+8d48fc130cba78c8d356cd90662b75bc07e78d941cf2be6843eb45eed9f51755,hashicorp__vault,builtin/logical/pki/ocsp/ocsp_test.go,339,16,X.509 (Go stdlib),parse
+51bfe58cb0ae9fc7c9a8ab96fc865f67e5b9f64989cc604b90a9bb9ed32a4ff6,hashicorp__vault,builtin/logical/pki/ocsp/ocsp_test.go,345,19,X.509 (Go stdlib),parse
+13d6f2336bbed330905c4162bbac4300901af558195cb694472327656ab5aeae,hashicorp__vault,builtin/logical/pki/ocsp/ocsp_test.go,351,29,X.509 (Go stdlib),parse
+c0be9fd7382fa48d44606306f6309637d8182a0ef9d62115729af3e80ae88848,hashicorp__vault,builtin/logical/pki/parsing/certificate.go,45,14,X.509 (Go stdlib),parse
+205ada72e1622ecec7638828f688869cec9cf3aa98fcd24b5a03b970cd6438bf,hashicorp__vault,builtin/logical/pki/parsing/certificate.go,63,14,X.509 (Go stdlib),parse
+5e27e9ee017746340caf93b346a34fabf222f3aedda805aed94fb10bc8f3ab36,hashicorp__vault,builtin/logical/pki/path_acme_order.go,188,14,X.509 (Go stdlib),parse
+1a46912d40af467105f4a7a9d3b26aba013c1050019deb9c8a0ec267d67a7c82,hashicorp__vault,builtin/logical/pki/path_acme_order_test.go,519,14,X.509 (Go stdlib),parse
+b55a9229df6d504c7e44b362ceb11977a12e0d8e02d05a79dc5fe20667f7cff3,hashicorp__vault,builtin/logical/pki/path_acme_revoke.go,62,14,X.509 (Go stdlib),parse
+4ef38700671531f40016a0c17df1ebbd18f16242fbb186c1fe4695805b16227b,hashicorp__vault,builtin/logical/pki/path_acme_test.go,1618,18,X.509 (Go stdlib),parse
+29996cbc1e8bff1df75ca8675d2208466d460a6be2b7061b103200d52ad4e4ec,hashicorp__vault,builtin/logical/pki/path_acme_test.go,1674,19,X.509 (Go stdlib),parse
+7685d7b6ce67171eafc8caa48534010f5876d48daf805ea1e38b5543ed7da216,hashicorp__vault,builtin/logical/pki/path_acme_test.go,1708,18,X.509 (Go stdlib),parse
+225420d0786b779f377510cef85298a446807856fafc498f46bbcf49d6c232a7,hashicorp__vault,builtin/logical/pki/path_manage_issuers_test.go,400,16,X.509 (Go stdlib),parse
+e5924f416b0abfa1bf9d420d65f8397efc378bab20d26fc0421dcc9243a46a1f,hashicorp__vault,builtin/logical/pki/path_manage_keys_test.go,193,13,X.509 (Go stdlib),parse
+e0ccfa8e8188cea092e59c46c2f7a93533ce7567151b3b348f0b6e6ab23e4483,hashicorp__vault,builtin/logical/pki/path_manage_keys_test.go,231,14,X.509 (Go stdlib),parse
+8f878d48ad3ea0c0d0e72860895c95676a041b5364da500a6e289dad42bc68f2,hashicorp__vault,builtin/logical/pki/path_revoke.go,375,30,X.509 (Go stdlib),parse
+64661aad6c9e0cbfc0fb85a4a599d588e3c4da257277d9dde25c3f2ff880a2ec,hashicorp__vault,builtin/logical/pki/path_revoke.go,622,15,X.509 (Go stdlib),parse
+e703ad133f75dabf6d16bcd3a1ac024eb345256b0865191ba5f1020d9b056832,hashicorp__vault,builtin/logical/pki/path_secure_export_key_test.go,86,16,X.509 (Go stdlib),parse
+9082b68dd539a371e68f44aed4777e3f2abc886bef1c1328cd6a01e73e771c81,hashicorp__vault,builtin/logical/pki/path_secure_export_key_test.go,461,19,X.509 (Go stdlib),parse
+6d02a51e8005198491f84fb14538592cc89907d016416baf4618ad186d4e3f59,hashicorp__vault,builtin/logical/pki/test_helpers.go,148,14,X.509 (Go stdlib),parse
+d23e99c1d79273ccb8c0e702cf4418527683cd8a832957aad0775f153c8e3444,hashicorp__vault,builtin/logical/pki/test_helpers.go,250,17,X.509 (Go stdlib),parse
+e3c067e4f09cf8c17298ac2baf57096293bdef076c5bfa1f37dae10fed5904eb,hashicorp__vault,builtin/logical/pki/test_helpers.go,254,18,X.509 (Go stdlib),parse
+da93235ead184231fde4f4320e07cb5ce20ce08799081fef8241fac7b5c56a61,hashicorp__vault,builtin/logical/pkiext/pkiext_binary/acme_test.go,768,18,X.509 (Go stdlib),parse
+07c128e9ecf753ac21e6775d64b6fa42ddaefa54ea85e803843cc84274b16af2,hashicorp__vault,builtin/logical/pkiext/pkiext_binary/acme_test.go,1104,10,X.509 (Go stdlib),parse
+24e656c92e624f54b7aff8eb64a8c22d2ff8fef1968b8554095cba7f5b8982ae,hashicorp__vault,builtin/logical/pkiext/test_helpers.go,57,14,X.509 (Go stdlib),parse
+18a6403ae8d584c586c66feaa7debfc8d93fbfcc17904554d0aea805ba289112,hashicorp__vault,builtin/logical/transit/backend_test.go,2514,16,X.509 (Go stdlib),parse
+566a6e79fec975a89bf309a2747cc92a464d260cb188d63307ca40309b92c49d,hashicorp__vault,builtin/logical/transit/backend_test.go,2847,26,X.509 (Go stdlib),parse
+7d27c2ba4e9d8cef528984e936ce2260341f5cdb0c63f904fc2a516a0746845a,hashicorp__vault,builtin/logical/transit/path_export_test.go,613,24,X.509 (Go stdlib),parse
+7c8eb998bca6e8be671d2ba3b50d46c0f9823c3b94f626f4a98335711ebf4c06,hashicorp__vault,builtin/logical/transit/path_wrapping_key_test.go,50,19,X.509 (Go stdlib),parse
+c827d4786a4133f2cca0fc6593f35f477cb117942ae5bc8bdf3e8e4880beacc4,hashicorp__vault,command/client/agent/testing.go,38,13,X.509 (Go stdlib),parse
+fb026dab381db65e984e4a71a34088e814441c96d772806b27d331c1c1e1d113,hashicorp__vault,command/server/healthcheck/pki.go,59,14,X.509 (Go stdlib),parse
+047c93fa2bb665d16fb1fe6eff8a6a9608b3da3eb9f95645a7598b66805730aa,hashicorp__vault,helper/forwarding/util.go,160,16,X.509 (Go stdlib),parse
+84027b35bc44390d250bb40293c2b089441885d70ce0f2e42bc89646bede8b8b,hashicorp__vault,helper/pkcs7/pkcs7_test.go,276,27,X.509 (Go stdlib),parse
+a258cac07a2d44099a85718e0ce3b2726b3cddbc85e6ffa5c381144851807b9e,hashicorp__vault,helper/pkcs7/pkcs7_test.go,278,26,X.509 (Go stdlib),parse
+1aeed069d1645734952ba645ada792a0cd0c3aeddcf34816d197d880daf1284c,hashicorp__vault,helper/pkcs7/sign_test.go,125,20,X.509 (Go stdlib),parse
+443851c13f975280b8c1e81f6552aaf83f71a47600678816fb2f49e147b76901,hashicorp__vault,helper/pkcs7/x509_workaround_ce.go,15,8,X.509 (Go stdlib),parse
+7486033897c3a120d3c686ba2f8b5e7b0719adf9863a781bc43a65e15ebc2a65,hashicorp__vault,http/handler.go,850,19,X.509 (Go stdlib),parse
+69cbd8670f494ec96e7fe6e7bd63a1f49bcb9acdbbcd0b30d3162edf1e71027b,hashicorp__vault,http/handler.go,858,19,X.509 (Go stdlib),parse
+e6511383153a6a75173fe1387705cc5c71fd31eaf917f79f9954533deeb288ff,hashicorp__vault,physical/raft/streamlayer.go,229,21,X.509 (Go stdlib),parse
+17c1b29e9198485a12f038776a4e10ada4784a4fac5889f328fbaf05e09ee4c8,hashicorp__vault,sdk/helper/certutil/cert_verification.go,39,15,X.509 (Go stdlib),parse
+6da191cf8222e82cea590121ddca7d398ecf3ed72cd9f83980a9da66ed2f36aa,hashicorp__vault,sdk/helper/certutil/cert_verification.go,77,14,X.509 (Go stdlib),parse
+226aea5197fee123368fc15ac5fffa1edb6932f22852a9376b86412920e86a8e,hashicorp__vault,sdk/helper/certutil/helpers.go,243,25,X.509 (Go stdlib),parse
+416492f439a59617af9035896248360a8215ef8abcf11458a1a11225dcd90e05,hashicorp__vault,sdk/helper/certutil/helpers.go,249,26,X.509 (Go stdlib),parse
+c9dc81270fa0d6b062de782da045837a077c79e78e0409afc17744f8d1ef614f,hashicorp__vault,sdk/helper/certutil/helpers.go,256,25,X.509 (Go stdlib),parse
+fa1e33f998cb44109ecb0c107055ca4e5b0919d734e0524525fc7a66b3bde895,hashicorp__vault,sdk/helper/certutil/helpers.go,319,33,X.509 (Go stdlib),parse
+15d2574264b3009045965e3b0b11a1be66dc6104dff4a3f48fea56f0980582f1,hashicorp__vault,sdk/helper/certutil/helpers.go,573,19,X.509 (Go stdlib),parse
+9e9893312a48b4c5eb7f855776849a16945579b5fc69928a6310a51ef1920ed1,hashicorp__vault,sdk/helper/certutil/helpers.go,574,19,X.509 (Go stdlib),parse
+86e77ff49c4e72ebd5d3c75b932db12031a273cb547a2507765c7a674fee69f0,hashicorp__vault,sdk/helper/certutil/helpers.go,1137,27,X.509 (Go stdlib),parse
+11db74ba558d0c049645ef1d83bf48fac4b5d04515673faa0d6c5cc28f6a451b,hashicorp__vault,sdk/helper/certutil/helpers.go,1542,27,X.509 (Go stdlib),parse
+6d816d78c9ce13967fe13392d585de079cbf6f317d4a0e23baa11b17e1a39f84,hashicorp__vault,sdk/helper/certutil/types.go,241,28,X.509 (Go stdlib),parse
+918dd89084edd4b78cf8c73dcb085a8c1851e8b18dfbc36982aa2dffaa255572,hashicorp__vault,sdk/helper/certutil/types.go,254,22,X.509 (Go stdlib),parse
+54920bfd1e134fb93c87cb20e99d2525b86cb6daefa245699f4c18bcf27985db,hashicorp__vault,sdk/helper/certutil/types.go,273,21,X.509 (Go stdlib),parse
+486dcbc1fe7f61762e59a3c766bd4540cd41cf19f89dbea4d4e80ff6f7a6a78e,hashicorp__vault,sdk/helper/certutil/types.go,430,16,X.509 (Go stdlib),parse
+f9f1d0b759f8a7ac9830b9c0c6b7ccf1c7b55f19898a1cda85666bad1e2e5aa4,hashicorp__vault,sdk/helper/certutil/types.go,436,16,X.509 (Go stdlib),parse
+0d34cebd0336ec1bac6e83fbaec2448c3af09571db7a76ca80f10794460b22c1,hashicorp__vault,sdk/helper/certutil/types.go,442,15,X.509 (Go stdlib),parse
+64b1f57bcd8b61f6235959ba50685475d7e3d4e087798a87fe729f692091ebd4,hashicorp__vault,sdk/helper/certutil/types.go,465,11,X.509 (Go stdlib),parse
+ebe33b34403e32cb359866352b5ea938cf28c59ab3a0881a994646cbd2ab746f,hashicorp__vault,sdk/helper/certutil/types.go,505,16,X.509 (Go stdlib),parse
+d4cf955e685f26fe140e7d738fdce4bbeecac1958b67b96232a24bef6a1775a2,hashicorp__vault,sdk/helper/certutil/types.go,508,23,X.509 (Go stdlib),parse
+72d4493afc3b872a5eb96d70871fdf0c98e74023bfb9ad8e3c90d77992d2daad,hashicorp__vault,sdk/helper/certutil/types.go,511,25,X.509 (Go stdlib),parse
+90231bf5ec0ad315a456ab17aa0aa538c4ccd3fe5d86f050541b61ed71e74666,hashicorp__vault,sdk/helper/certutil/types.go,600,16,X.509 (Go stdlib),parse
+078e39c00318afffce0fd27d549b8acbf5a0508acfba69c5924d6782b45f4c6e,hashicorp__vault,sdk/helper/certutil/types.go,606,16,X.509 (Go stdlib),parse
+fed091bf2d48a528d74124515a22f9e49a57e30c7009a92b8d2e0f772dbc687b,hashicorp__vault,sdk/helper/certutil/types.go,612,18,X.509 (Go stdlib),parse
+444f654271975ecbcdd4cea802dd0050b6e0166eb0499d3e70a719cb4932f841,hashicorp__vault,sdk/helper/certutil/types.go,619,18,X.509 (Go stdlib),parse
+3eb8c344dbb998f9990ecbd56215bc194d4240fb4a70b2a5465da1e9bce1363f,hashicorp__vault,sdk/helper/certutil/x509verify/verify_test.go,594,8,X.509 (Go stdlib),parse
+2f9a4e14856bf0058495269f3084eff7af468b5193e99d954df17588594b1ee8,hashicorp__vault,sdk/helper/certutil/x509verify/verify_test.go,699,15,X.509 (Go stdlib),parse
+401edadf655d1bf7f53ef21e300c9bf4622a9c08cf9e1fafc51a70439bc1cc7d,hashicorp__vault,sdk/helper/certutil/x509verify/verify_test.go,1600,12,X.509 (Go stdlib),parse
+a3f7f128f658daee81972fce0e5af0a517c983b43d3923be5a7a0159b259adcf,hashicorp__vault,sdk/helper/keysutil/policy.go,1803,20,X.509 (Go stdlib),parse
+dac526718ecbb03a848c50d6744ad46943c781f3f2fe1df0128b68d738c5d6c1,hashicorp__vault,sdk/helper/keysutil/policy.go,1831,20,X.509 (Go stdlib),parse
+5baa8d1235a46f2dbc1e58c483853dff7a6dabd2145827c66d13ae1c0ecb8020,hashicorp__vault,sdk/helper/keysutil/policy.go,2593,26,X.509 (Go stdlib),parse
+faaa8a50b816a51a4a180d464486865b68daf67d08e290e983b4cd3cd8b96313,hashicorp__vault,sdk/helper/keysutil/policy.go,2623,20,X.509 (Go stdlib),parse
+795211edbed180bbb4f9fc5e52844d543349e8490fe7454d3c1c27b5b684070a,hashicorp__vault,sdk/helper/keysutil/policy_test.go,1170,20,X.509 (Go stdlib),parse
+ea5ea69dec87d1be5477423014b29dd228d9956e9b5508bc5b97ad7534891eb0,hashicorp__vault,sdk/helper/keysutil/policy_test.go,1238,20,X.509 (Go stdlib),parse
+2da10dd03ea18c2728deec84c27df781b7edfe2c8866654b73d9c616a54f7398,hashicorp__vault,sdk/helper/keysutil/policy_test.go,1315,20,X.509 (Go stdlib),parse
+5734a070e3b430a1444fb70accfe01ee56861d7bec57f837ef0e2c1d2af29bea,hashicorp__vault,sdk/helper/keysutil/util.go,145,12,X.509 (Go stdlib),parse
+f74d4d8be4c67a4e01d75ff3cdedb04d5bc3916f5ce3f0fdce5aa11e5a46c1ab,hashicorp__vault,sdk/helper/ldaputil/config.go,587,11,X.509 (Go stdlib),parse
+7dc7ee4a31338399dc1f4629cc88be7936d58c703e1cc0e9dc3fe9f7a40d7262,hashicorp__vault,sdk/helper/testcluster/docker/environment.go,310,16,X.509 (Go stdlib),parse
+43b6fc63a1005d334cd0350f2528838f66157bf4dd178578c5aca6d643aaef14,hashicorp__vault,sdk/helper/testcluster/docker/environment.go,372,21,X.509 (Go stdlib),parse
+b4a5bc9d33fa5b32da9eb3ccd5ed786dc1e455ad1a7591d0825867b49af711b5,hashicorp__vault,sdk/helper/tpm/attestation.go,570,14,X.509 (Go stdlib),parse
+0c37ecf7f5c784c6df937b7ee43f64c9e39e803c879a0eb6541a27eb6588c4eb,hashicorp__vault,sdk/plugin/pb/translation.go,852,8,X.509 (Go stdlib),parse
+e20c247fe3a31e146bb3ba5f5f592c2959509c00076c0a6784ddfb387d76b632,hashicorp__vault,vault/cluster.go,152,14,X.509 (Go stdlib),parse
+4f068d5414f6fc291c3e36d6f51c5297816e1c94b7ece3c24cbced489df9b5e0,auth0__node-jwa,test/jwa.test.js,57,22,Node crypto,parse
+3e552f62628294d715aaf99e6edc172595325b7a13b623e20ffc515af89b87c8,auth0__node-jwa,test/jwa.test.js,109,35,Node crypto,parse
+5a78963d41050d784deda22206c65448f0efa760444ce6c97ef401b65bb7b014,auth0__node-jwa,test/jwa.test.js,110,35,Node crypto,parse
+c30438bdbd361897e8882b227cdcaa9d7eeaf6922554ac1c07545b6e1910e24d,auth0__node-jwa,test/jwa.test.js,111,38,Node crypto,parse
+f8c3335afc9ccbfc1a02a69fd161f1c7157606283d9c27c82acc71e7cc3dbf97,auth0__node-jwa,test/jwa.test.js,145,37,Node crypto,parse
+4278b8ea56859b4391486ff0f22ce61c5e038a80f5496811c0d176d876ad85ed,auth0__node-jwa,test/jwa.test.js,146,37,Node crypto,parse
+45066a4d497898b430afe228e625637768959514a080d088487d0b2b33f5328c,auth0__node-jwa,test/jwa.test.js,147,40,Node crypto,parse
+eee6d907c8ec6849c92ac0e200e6a13e0de0bd335268a41ffe2ad4ffa405ae79,auth0__node-jwa,test/jwa.test.js,158,27,Node crypto,parse
+a2b8554f9aea34e5c802eb2dab59c2fa47f18051c765d5bbd43d5a003f670189,auth0__node-jwa,test/jwa.test.js,161,37,Node crypto,parse
+4336d87b7ec23c844382ccf7650fb506c61183286e85e7342d2146642fcaf669,auth0__node-jwa,test/jwa.test.js,241,35,Node crypto,parse
+83132fb269836a23a8b2654f980d0fc765d730dad671c9bdd9156b098a55e60d,auth0__node-jwa,test/jwa.test.js,242,35,Node crypto,parse
+5073fe083e2b3d2dfd754062e026eedf522cd2547c8359e76996681927a83d66,auth0__node-jwa,test/jwa.test.js,243,38,Node crypto,parse
+3a91c894fd88e105e3450f9a6be4839d818f0c1f000e040b7e6fefbe4ccb849f,auth0__node-jwks-rsa,src/utils.js,44,24,jose,parse
+90f65ded3ae44073a0bf12e72cbad8bf8baf2a2a0eac2f5b7d6823a93c046087,auth0__node-jwks-rsa,tests/mocks/tokens.js,4,9,jsonwebtoken,sign
+d9a0c95e93d971be04e88551144c66a389b6b92bfb73c9f73ba13a586a544be2,auth0__node-jwks-rsa,tests/mocks/tokens.js,8,9,jsonwebtoken,sign
+fc5dd0bb64e1e9efb8262c6651b8a7af69dd8159c7a9c3822cf2386b54793bdf,golang__oauth2,internal/oauth2.go,25,19,X.509 (Go stdlib),parse
+c1f4620ea65d2d7830765e6805d4e66bd84afea86f003444ce28feda63e04e06,golang__oauth2,internal/oauth2.go,27,19,X.509 (Go stdlib),parse
+b2eeb408f6437f9721b7b7109674d0be332dbef5279ac34a8d4521c9dbbcbac1,google__go-tpm,examples/tpm-sign/verify.go,64,16,X.509 (Go stdlib),parse
+58d02d07bead85c6b302a8f0ce93680006ed7905828e8f5ac69135f639d70507,google__go-tpm,examples/tpm2-ekcert/main.go,94,14,X.509 (Go stdlib),parse
+c720955d1859c69f71674d6175747f2b3b9320e133c66499d99becc8c9a5d370,google__go-tpm,legacy/tpm2/credactivation/credential_activation_test.go,77,17,X.509 (Go stdlib),parse
+2b882731145521f1477b093f0e36ac8dbe91f45dc5996d1f7669abd1cce67ce9,google__go-tpm,tpm/tpm_test.go,162,18,X.509 (Go stdlib),parse
+57d1f0322657ba3c17500bcdea1c060b67eaf50c50ba454179271b2c3224274f,google__tink,go/hybrid/subtle/elliptic_curves_test.go,507,14,X.509 (Go stdlib),parse
+1c7831d30159c6632218c77b1c01555017c983e88aaf383c3bf12b110c454e3d,google__tink,java_src/src/main/java/com/google/crypto/tink/hybrid/subtle/RsaKemHybridDecrypt.java,70,26,RSA/ECB/NOPADDING,decrypt
+2e9bf289dae591d9d99d23bea019fc66a74632c1b3ef005d8f27471a08328acc,google__tink,java_src/src/main/java/com/google/crypto/tink/hybrid/subtle/RsaKemHybridEncrypt.java,64,19,RSA/ECB/NOPADDING,encrypt
+263cd144a64fe24f6cb05501b8d765e7f58e93b7e3f5dcacc4ea7ebcb9a8c352,google__tink,java_src/src/main/java/com/google/crypto/tink/testing/TestUtil.java,476,22,EC,generate
+225b416c00d40cdaf1299e8616391e7537a051d13f46ca92f63eed671087d424,google__tink,java_src/src/main/java/com/google/crypto/tink/testing/TestUtil.java,373,22,EC,generate
+f800f4e841cf3d47ea846401c06cff8eb684bc9109ec867ad608bc730ee78eac,google__tink,java_src/src/test/java/com/google/crypto/tink/internal/LegacyKeyManagerImplTest.java,86,22,EC,generate
+180fe106ae0965117a86355f2cb82a385a3b58c22ff11b2b7af65dddf64b567a,google__tink,java_src/src/test/java/com/google/crypto/tink/signature/EcdsaPrivateKeyTest.java,136,22,EC,generate
+ce27912144516bfd179f80583c7d2512e5a7a4960003c6436270891664e26867,google__tink,java_src/src/test/java/com/google/crypto/tink/signature/EcdsaVerifyKeyManagerTest.java,196,24,EC,generate
+b78d5bed7722abb8594c530f36578ee2877acb3370e0292c8298f32b046f9a17,google__tink,java_src/src/test/java/com/google/crypto/tink/signature/KeyConversionTest.java,58,22,EC,generate
+4454427ae8a4670b876e5d7e05232e4444f2e3bfe8958348e9bdbb2d83d3d71e,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaSignJceTest.java,152,22,EC,generate
+99e92c294d68c3edbeed152d11bcff536fd4a594b93177065f3b6bf4bc1a1c30,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaSignJceTest.java,100,22,EC,generate
+cee5685f54cc94941fdb2674402ea152f43b120cbc4e87cedb7b6b7578105828,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaVerifyJceTest.java,315,22,EC,generate
+7f3e32c8153f890c84b8a8487da482d1fb23f6d0f81d3e5abadf43de88bba4b6,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaVerifyJceTest.java,274,22,EC,generate
+ac0ec4b93c66197ccb153703a45377274041ccd394a396faee460c2ff74470da,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaVerifyJceTest.java,248,24,EC,generate
+8a16227c58360cca1698619c11c60b53cf6b499a4852b00581f9e96f8cdbef32,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaVerifyJceTest.java,164,22,EC,generate
+d34e486d8c0905a6f5e39c67804cf936ed1a1d778cc9c204d9b9e19565ef2be1,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPkcs1SignJceTest.java,176,22,RSA,generate
+535e4fc57660565fe7e3775f6c612f30504f885934171a6e0febada65a89a3bf,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPssSignJceTest.java,159,22,RSA,generate
+340efa9ddee9141a78549194e52a0f7bd62cda0e3e17e58932dc08d389dae14b,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPssSignJceTest.java,127,22,RSA,generate
+5b4723ccc9d503cd8fe513e29c3d5645b37257e214d09d34144cf14beae901e9,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPssSignJceTest.java,97,22,RSA,generate
+fe1537f8542823bd09eb5493d03196aeca24447541fde2a85aebfb2ebf31352d,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/SignatureThreadSafetyTest.java,226,22,EC,generate

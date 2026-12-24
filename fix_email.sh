@@ -1,4 +1,4 @@
-cd /home/ratneshp0411/pqc_migration_tool
+cd "$(dirname "$0")"
 git stash
 git filter-branch -f --env-filter '
 if [ "$GIT_AUTHOR_EMAIL" = "ratneshp0411@pqmigrate" ]; then

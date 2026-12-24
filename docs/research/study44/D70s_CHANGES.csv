@@ -1,0 +1,5 @@
+group,repository,path,line,column,primitive,operation,old,new,confidence,basis
+after,hashicorp__vault,builtin/logical/pki/crl_util.go,951,14,X.509 (Go stdlib),parse,unknown,certificate_identity,inferred,Line 951: x509.ParseCertificate via revokeCert argument 3 at line 956 reads NotAfter at line 1010 resolves to crypto/x509.
+after,hashicorp__vault,builtin/logical/pki/export_crypto.go,427,18,X.509 (Go stdlib),parse,unknown,key_establishment,inferred,"Line 427: x509.ParsePKCS8PrivateKey via typed ECDSA conversions at lines 435, 453 and ECDH at line 458 resolves to crypto/x509."
+after,hashicorp__vault,builtin/logical/pki/export_crypto.go,440,26,X.509 (Go stdlib),parse,unknown,key_establishment,inferred,"Line 440: x509.ParsePKIXPublicKey via typed ECDSA conversions at lines 435, 453 and ECDH at line 458 resolves to crypto/x509."
+after,hashicorp__vault,command/server/transit_import_key.go,208,19,X.509 (Go stdlib),parse,unknown,key_transport,inferred,"Line 208: x509.ParsePKIXPublicKey via fetchWrappingKey return at line 216 to caller line 136, NewKWP key at line 142 carried by EncryptOAEP at line 153 resolves to crypto/x509."

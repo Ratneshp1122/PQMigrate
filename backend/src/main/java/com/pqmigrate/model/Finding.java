@@ -41,5 +41,6 @@ public class Finding {
 
     private boolean requiresManualIntervention;
 
+    @Column(length=4000)
     private String interventionReason;
 }

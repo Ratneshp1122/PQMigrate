@@ -1,0 +1,45 @@
+{
+  "services": {
+    "svc-A": {
+      "owner": "application",
+      "platform": "platform",
+      "provider": "provider-A",
+      "version": "demo-v1",
+      "library": "jwt-adapter",
+      "algorithm": "RS256",
+      "exposure": "external",
+      "retention_days": 7,
+      "rollback": true,
+      "compatible": true,
+      "issuers": [
+        "issuer-A"
+      ],
+      "refs": [
+        "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534"
+      ]
+    },
+    "svc-B": {
+      "owner": "application",
+      "platform": "platform",
+      "provider": "provider-A",
+      "version": "demo-v1",
+      "library": "jwt-adapter",
+      "algorithm": "RS256",
+      "exposure": "external",
+      "retention_days": 7,
+      "rollback": true,
+      "compatible": false,
+      "issuers": [
+        "issuer-A"
+      ],
+      "refs": []
+    }
+  },
+  "issuers": {
+    "issuer-A": {
+      "owner": "vendor",
+      "ready": false,
+      "rollback": false
+    }
+  }
+}

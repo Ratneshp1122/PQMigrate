@@ -1,0 +1,387 @@
+{
+  "observations": [
+    [
+      "jwt-adapter",
+      "provider-A"
+    ],
+    [
+      "svc-A",
+      "issuer-A"
+    ],
+    [
+      "svc-A",
+      "jwt-adapter"
+    ],
+    [
+      "svc-B",
+      "issuer-A"
+    ],
+    [
+      "svc-B",
+      "jwt-adapter"
+    ]
+  ],
+  "matrix": [
+    {
+      "service": "svc-A",
+      "owner": "application",
+      "source": [
+        "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534"
+      ],
+      "runtime": [
+        "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+      ],
+      "observations": 2,
+      "issues": [],
+      "quality": "correlated at service only",
+      "age_days": 1,
+      "exposure": "external",
+      "retention_days": 7,
+      "fingerprint": "fd1a2cbd03e1e25161e7d711a28bb87c872ca099e03dba704ea98b3a08262f4c"
+    },
+    {
+      "service": "svc-B",
+      "owner": "application",
+      "source": [],
+      "runtime": [
+        "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+      ],
+      "observations": 3,
+      "issues": [
+        "no source evidence"
+      ],
+      "quality": "incomplete",
+      "age_days": 1,
+      "exposure": "external",
+      "retention_days": 7,
+      "fingerprint": "aa67e6554345f811e90099f28ee987e5c34388dfa3b4edc3b068209f2df3d072"
+    }
+  ],
+  "plan": {
+    "cycles": [],
+    "order": [
+      "provider/provider-A",
+      "library/svc-A",
+      "config/svc-A",
+      "library/svc-B",
+      "verify/svc-A"
+    ],
+    "edges": [
+      [
+        "config/svc-A",
+        "verify/svc-A"
+      ],
+      [
+        "config/svc-B",
+        "verify/svc-B"
+      ],
+      [
+        "library/svc-A",
+        "config/svc-A"
+      ],
+      [
+        "library/svc-B",
+        "config/svc-B"
+      ],
+      [
+        "provider/provider-A",
+        "library/svc-A"
+      ],
+      [
+        "provider/provider-A",
+        "library/svc-B"
+      ],
+      [
+        "verify/svc-A",
+        "issue/issuer-A"
+      ],
+      [
+        "verify/svc-B",
+        "issue/issuer-A"
+      ]
+    ],
+    "tasks": {
+      "provider/provider-A": {
+        "kind": "provider",
+        "owner": "platform",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f",
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [],
+        "impact": 7,
+        "requires": []
+      },
+      "library/svc-A": {
+        "kind": "dependency",
+        "owner": "application",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+        ],
+        "blockers": [],
+        "impact": 3,
+        "requires": [
+          "provider/provider-A"
+        ]
+      },
+      "config/svc-A": {
+        "kind": "configuration",
+        "owner": "application",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+        ],
+        "blockers": [],
+        "impact": 2,
+        "requires": [
+          "library/svc-A"
+        ]
+      },
+      "verify/svc-A": {
+        "kind": "application",
+        "owner": "application",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+        ],
+        "blockers": [],
+        "impact": 1,
+        "requires": [
+          "config/svc-A"
+        ]
+      },
+      "issue/issuer-A": {
+        "kind": "external coordination",
+        "owner": "vendor",
+        "rollback": false,
+        "issues": [
+          "issuer pending"
+        ],
+        "refs": [
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f",
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [
+          "issuer pending",
+          "rollback required",
+          "blocked by config/svc-B",
+          "blocked by verify/svc-B"
+        ],
+        "impact": 0,
+        "requires": [
+          "verify/svc-A",
+          "verify/svc-B"
+        ]
+      },
+      "library/svc-B": {
+        "kind": "dependency",
+        "owner": "application",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [],
+        "impact": 3,
+        "requires": [
+          "provider/provider-A"
+        ]
+      },
+      "config/svc-B": {
+        "kind": "configuration",
+        "owner": "application",
+        "rollback": true,
+        "issues": [
+          "no source evidence"
+        ],
+        "refs": [
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [
+          "no source evidence"
+        ],
+        "impact": 2,
+        "requires": [
+          "library/svc-B"
+        ]
+      },
+      "verify/svc-B": {
+        "kind": "application",
+        "owner": "application",
+        "rollback": true,
+        "issues": [
+          "client compatibility pending"
+        ],
+        "refs": [
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [
+          "client compatibility pending",
+          "blocked by config/svc-B"
+        ],
+        "impact": 1,
+        "requires": [
+          "config/svc-B"
+        ]
+      }
+    }
+  },
+  "scope": "Synthetic deployment overlay. No live traffic. Static verification candidate has unknown role. TLS state history is a simulation.",
+  "provenance": {
+    "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534": {
+      "repository": "auth0__node-jsonwebtoken",
+      "commit": "b924272f29192e12926b5414546f7c5bfcc9579d",
+      "path": "verify.js",
+      "line": 165,
+      "operation": "verify"
+    }
+  },
+  "events": [
+    {
+      "service": "svc-A",
+      "issuer": "issuer-A",
+      "alg": "RS256",
+      "count": 2,
+      "start": "2026-12-23T09:00:00Z",
+      "end": "2026-12-23T10:00:00Z",
+      "stale": false,
+      "age_days": 1,
+      "ref": "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+    },
+    {
+      "service": "svc-B",
+      "issuer": "issuer-A",
+      "alg": "RS256",
+      "count": 3,
+      "start": "2026-12-23T09:00:00Z",
+      "end": "2026-12-23T10:00:00Z",
+      "stale": false,
+      "age_days": 1,
+      "ref": "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+    }
+  ],
+  "configuration": {
+    "svc-A": {
+      "owner": "application",
+      "platform": "platform",
+      "provider": "provider-A",
+      "version": "demo-v1",
+      "library": "jwt-adapter",
+      "algorithm": "RS256",
+      "exposure": "external",
+      "retention_days": 7,
+      "rollback": true,
+      "compatible": true,
+      "issuers": [
+        "issuer-A"
+      ],
+      "refs": [
+        "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534"
+      ]
+    },
+    "svc-B": {
+      "owner": "application",
+      "platform": "platform",
+      "provider": "provider-A",
+      "version": "demo-v1",
+      "library": "jwt-adapter",
+      "algorithm": "RS256",
+      "exposure": "external",
+      "retention_days": 7,
+      "rollback": true,
+      "compatible": false,
+      "issuers": [
+        "issuer-A"
+      ],
+      "refs": []
+    }
+  },
+  "issuers": {
+    "issuer-A": {
+      "owner": "vendor",
+      "ready": false,
+      "rollback": false
+    }
+  },
+  "history": [
+    {
+      "state": "open",
+      "actor": "simulator",
+      "time": "2026-12-24T12:00:00Z",
+      "reason": "import",
+      "fingerprint": "fd1a2cbd03e1e25161e7d711a28bb87c872ca099e03dba704ea98b3a08262f4c",
+      "test": null,
+      "previous": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "state": "reviewed",
+      "actor": "simulator",
+      "time": "2026-12-24T12:01:00Z",
+      "reason": "manual simulation",
+      "fingerprint": "fd1a2cbd03e1e25161e7d711a28bb87c872ca099e03dba704ea98b3a08262f4c",
+      "test": null,
+      "previous": "3ed4c433ba44e4d0802c700e82f6ab783a62493e9e1c7a61f2719db13716bdc7"
+    },
+    {
+      "state": "verified",
+      "actor": "simulator",
+      "time": "2026-12-24T12:02:00Z",
+      "reason": "local TLS fixture only",
+      "fingerprint": "fd1a2cbd03e1e25161e7d711a28bb87c872ca099e03dba704ea98b3a08262f4c",
+      "test": {
+        "passed": true,
+        "artifact": "0cb36fdcf27512d49dd61e8d480474b838016543beb9c66eed83f1d26c233cf1",
+        "fingerprint": "fd1a2cbd03e1e25161e7d711a28bb87c872ca099e03dba704ea98b3a08262f4c",
+        "time": "2026-12-24T12:02:00Z"
+      },
+      "previous": "665661ac6801f4f8961b6d47d970b94b7b569e8f2d4119101b275c63245572cb"
+    },
+    {
+      "state": "open",
+      "actor": "simulator",
+      "time": "2026-12-24T12:03:00Z",
+      "reason": "provider drift",
+      "fingerprint": "08778c0067e27e72d51209e63e421fa501a0c7ac6870d1357803dcd51a2b82d5",
+      "test": null,
+      "previous": "b7fb2f4b26f728ad081f2fd409868211648b50f08f8b2c717722ea580d9b32a1"
+    }
+  ],
+  "comparison": [
+    {
+      "view": "static",
+      "services": 2,
+      "source_linked": 1,
+      "configured": 0,
+      "observed": 0,
+      "runtime_only": 0
+    },
+    {
+      "view": "with configuration",
+      "services": 2,
+      "source_linked": 1,
+      "configured": 2,
+      "observed": 0,
+      "runtime_only": 0
+    },
+    {
+      "view": "with aggregates",
+      "services": 2,
+      "source_linked": 1,
+      "configured": 2,
+      "observed": 2,
+      "runtime_only": 1
+    }
+  ],
+  "snapshot": "7b14319affbe1dc5935afe3bebc01e3fa29bb53b011c207bfecf1d31ba59e6b9"
+}

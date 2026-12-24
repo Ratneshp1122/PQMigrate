@@ -18,8 +18,12 @@ public class AuthController {
 
     private final AuthService authService;
 
+    @org.springframework.beans.factory.annotation.Value("${live.registration-enabled:true}")
+    private boolean registrationEnabled = true;
+
     @PostMapping("/register")
     public ResponseEntity<AuthResponse> register(@RequestBody RegisterRequest request) {
+        if (!registrationEnabled) return ResponseEntity.status(403).build();
         return ResponseEntity.ok(authService.register(request));
     }
 

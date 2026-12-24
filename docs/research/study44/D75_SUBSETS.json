@@ -1,0 +1,46 @@
+[
+  {
+    "repository": "Cyan4973__xxHash",
+    "path": "lib",
+    "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+    "snapshot": "b27378841e6989bc4ef1fc089b781c84fdf2c7d747d6d5e1a66a5a59345c69fd",
+    "files": {
+      "C": 36
+    },
+    "leads": 0,
+    "errors": [
+      "Out-of-scope for semantic analysis (inventory only): .h",
+      "No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography."
+    ]
+  },
+  {
+    "repository": "jedisct1__libsodium",
+    "path": "src",
+    "commit": "790619c88ac033c66bf3ce2c8e7624897d29aec8",
+    "snapshot": "6e296b257193ab8bf265b5d51df30ff08bcba2250a7453c11b9dd6712331eec1",
+    "files": {
+      "C": 340
+    },
+    "leads": 7,
+    "errors": [
+      "Out-of-scope for semantic analysis (inventory only): .c, .h",
+      "No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography."
+    ]
+  },
+  {
+    "repository": "apple__swift-crypto",
+    "path": "Sources",
+    "commit": "48f63217c98cfbb087ee4b043e40e0af8b54dd28",
+    "snapshot": "f40c8a8039298cda26af338800e18cef7e8708f8bc1500442105f91f465541ad",
+    "files": {
+      "C": 183,
+      "C++": 248,
+      "Swift": 180
+    },
+    "leads": 25,
+    "errors": [
+      "Out-of-scope for semantic analysis (inventory only): .c, .cc, .h, .swift",
+      "No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography."
+    ]
+  }
+]

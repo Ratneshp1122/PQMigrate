@@ -1,0 +1,8 @@
+groups:
+  - name: report-workers
+    rules:
+      - alert: ReportWorkerMissing
+        expr: absent(up{job="pqmigrate"}) or up{job="pqmigrate"} == 0
+        for: 2m
+      - alert: ReportDeadLetter
+        expr: increase(pqmigrate_reports_total{stage="dead"}[10m]) > 0

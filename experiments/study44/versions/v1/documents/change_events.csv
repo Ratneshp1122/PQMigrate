@@ -1,0 +1,11 @@
+date,event_id,issue_id,from_status,to_status,batch,source_snapshot,evidence,notes
+2026-11-02,S44-INIT-S44-001,S44-001,,proposed,,,README.md,Initial backlog; no batch-specific fix claimed
+2026-11-02,S44-INIT-S44-002,S44-002,,proposed,,,README.md,Initial backlog; no batch-specific fix claimed
+2026-11-02,S44-INIT-S44-003,S44-003,,source_confirmed,,,README.md,Initial backlog; no batch-specific fix claimed
+2026-11-02,S44-INIT-S44-004,S44-004,,proposed,,,README.md,Initial backlog; no batch-specific fix claimed
+2026-11-02,S44-INIT-S44-005,S44-005,,proposed,,,README.md,Initial backlog; no batch-specific fix claimed
+2026-11-02,S44-INIT-S44-006,S44-006,,proposed,,,README.md,Initial backlog; no batch-specific fix claimed
+2026-11-02,S44-INIT-S44-007,S44-007,,proposed,,,README.md,Initial backlog; no batch-specific fix claimed
+2026-11-02,S44-INIT-S44-008,S44-008,,proposed,,,README.md,Initial backlog; no batch-specific fix claimed
+2026-11-02,S44-INIT-S44-009,S44-009,,proposed,,,README.md,Initial backlog; no batch-specific fix claimed
+2026-11-02,S44-INIT-S44-010,S44-010,,proposed,,,README.md,Initial backlog; no batch-specific fix claimed

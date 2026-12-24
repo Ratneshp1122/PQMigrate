@@ -57,6 +57,10 @@ def _component(record: dict[str, Any], root) -> dict[str, Any]:
         _property("finding-id", finding.get("id")),
         _property("role", finding.get("role")),
         _property("operation", finding.get("operation")),
+        _property("source-sha256",(record.get("source_evidence") or {}).get("file_sha256")),
+        _property("language",(record.get("operation_ir") or {}).get("language")),
+        _property("site",(record.get("operation_ir") or {}).get("site")),
+        _property("role-eligible",(record.get("operation_ir") or {}).get("eligible")) ,
         _property("status", finding.get("status")),
         _property("confidence", finding.get("confidence")),
         _property("detection-type", finding.get("detection_type")),
@@ -118,4 +122,10 @@ def build_cbom(report: dict[str, Any]) -> dict[str, Any]:
             ),
         ],
     }
+    if report.get("role_coverage"):
+        for key in ("eligible","answered"):
+            document["properties"].append(_property("coverage-"+key,report["role_coverage"][key]))
+    for edge in report.get("evidence_graph",[]):
+        if edge["relation"] in {"declared_provider","configured_certificate","inventory_metadata","declared_dependency"}:
+            document["properties"].append(_property("edge-"+edge["relation"],edge["source"]+" -> "+edge["target"]))
     return document

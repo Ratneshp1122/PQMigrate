@@ -1,0 +1,355 @@
+{
+  "scope": "Developer-authored synthetic pilot. Four parse failures excluded. Advisory research only.",
+  "seed": 75,
+  "torch": "2.9.1+cpu",
+  "scores": {
+    "correct": 40,
+    "total": 68,
+    "answered": 52,
+    "correct_answers": 34,
+    "false_on_controls": 10,
+    "macro_f1": 0.583
+  },
+  "predictions": [
+    {
+      "id": "sig-direct-001",
+      "prediction": "signature",
+      "fold": 0
+    },
+    {
+      "id": "sig-direct-002",
+      "prediction": "encryption",
+      "fold": 0
+    },
+    {
+      "id": "sig-direct-003",
+      "prediction": "signature",
+      "fold": 0
+    },
+    {
+      "id": "sig-direct-005",
+      "prediction": "encryption",
+      "fold": 0
+    },
+    {
+      "id": "sig-direct-007",
+      "prediction": "signature",
+      "fold": 0
+    },
+    {
+      "id": "sig-direct-008",
+      "prediction": "encryption",
+      "fold": 0
+    },
+    {
+      "id": "sig-direct-009",
+      "prediction": "signature",
+      "fold": 0
+    },
+    {
+      "id": "sig-direct-011",
+      "prediction": "encryption",
+      "fold": 0
+    },
+    {
+      "id": "sig-jwt-004",
+      "prediction": "signature",
+      "fold": 0
+    },
+    {
+      "id": "sig-jwt-008",
+      "prediction": "signature",
+      "fold": 0
+    },
+    {
+      "id": "encryption-004",
+      "prediction": "encryption",
+      "fold": 0
+    },
+    {
+      "id": "encryption-008",
+      "prediction": "encryption",
+      "fold": 0
+    },
+    {
+      "id": "negative-001",
+      "prediction": "signature",
+      "fold": 0
+    },
+    {
+      "id": "negative-008",
+      "prediction": "unknown",
+      "fold": 0
+    },
+    {
+      "id": "negative-009",
+      "prediction": "signature",
+      "fold": 0
+    },
+    {
+      "id": "negative-016",
+      "prediction": "unknown",
+      "fold": 0
+    },
+    {
+      "id": "transport-002",
+      "prediction": "key_transport",
+      "fold": 1
+    },
+    {
+      "id": "transport-003",
+      "prediction": "unknown",
+      "fold": 1
+    },
+    {
+      "id": "transport-004",
+      "prediction": "unknown",
+      "fold": 1
+    },
+    {
+      "id": "transport-006",
+      "prediction": "key_transport",
+      "fold": 1
+    },
+    {
+      "id": "transport-007",
+      "prediction": "unknown",
+      "fold": 1
+    },
+    {
+      "id": "transport-008",
+      "prediction": "unknown",
+      "fold": 1
+    },
+    {
+      "id": "transport-010",
+      "prediction": "key_transport",
+      "fold": 1
+    },
+    {
+      "id": "transport-011",
+      "prediction": "unknown",
+      "fold": 1
+    },
+    {
+      "id": "transport-012",
+      "prediction": "unknown",
+      "fold": 1
+    },
+    {
+      "id": "encryption-001",
+      "prediction": "encryption",
+      "fold": 1
+    },
+    {
+      "id": "encryption-005",
+      "prediction": "encryption",
+      "fold": 1
+    },
+    {
+      "id": "negative-004",
+      "prediction": "signature",
+      "fold": 1
+    },
+    {
+      "id": "negative-006",
+      "prediction": "signature",
+      "fold": 1
+    },
+    {
+      "id": "negative-012",
+      "prediction": "signature",
+      "fold": 1
+    },
+    {
+      "id": "negative-014",
+      "prediction": "signature",
+      "fold": 1
+    },
+    {
+      "id": "unsupported-valid-002",
+      "prediction": "signature",
+      "fold": 1
+    },
+    {
+      "id": "unsupported-valid-006",
+      "prediction": "signature",
+      "fold": 1
+    },
+    {
+      "id": "unsupported-valid-008",
+      "prediction": "signature",
+      "fold": 1
+    },
+    {
+      "id": "unsupported-valid-012",
+      "prediction": "signature",
+      "fold": 1
+    },
+    {
+      "id": "transport-001",
+      "prediction": "key_transport",
+      "fold": 2
+    },
+    {
+      "id": "transport-005",
+      "prediction": "key_transport",
+      "fold": 2
+    },
+    {
+      "id": "transport-009",
+      "prediction": "key_transport",
+      "fold": 2
+    },
+    {
+      "id": "encryption-002",
+      "prediction": "encryption",
+      "fold": 2
+    },
+    {
+      "id": "encryption-006",
+      "prediction": "encryption",
+      "fold": 2
+    },
+    {
+      "id": "negative-002",
+      "prediction": "unknown",
+      "fold": 2
+    },
+    {
+      "id": "negative-005",
+      "prediction": "signature",
+      "fold": 2
+    },
+    {
+      "id": "negative-007",
+      "prediction": "key_transport",
+      "fold": 2
+    },
+    {
+      "id": "negative-010",
+      "prediction": "unknown",
+      "fold": 2
+    },
+    {
+      "id": "negative-013",
+      "prediction": "signature",
+      "fold": 2
+    },
+    {
+      "id": "negative-015",
+      "prediction": "key_transport",
+      "fold": 2
+    },
+    {
+      "id": "unsupported-valid-001",
+      "prediction": "signature",
+      "fold": 2
+    },
+    {
+      "id": "unsupported-valid-003",
+      "prediction": "encryption",
+      "fold": 2
+    },
+    {
+      "id": "unsupported-valid-004",
+      "prediction": "signature",
+      "fold": 2
+    },
+    {
+      "id": "unsupported-valid-007",
+      "prediction": "signature",
+      "fold": 2
+    },
+    {
+      "id": "unsupported-valid-009",
+      "prediction": "encryption",
+      "fold": 2
+    },
+    {
+      "id": "unsupported-valid-010",
+      "prediction": "signature",
+      "fold": 2
+    },
+    {
+      "id": "sig-direct-004",
+      "prediction": "signature",
+      "fold": 3
+    },
+    {
+      "id": "sig-direct-006",
+      "prediction": "signature",
+      "fold": 3
+    },
+    {
+      "id": "sig-direct-010",
+      "prediction": "signature",
+      "fold": 3
+    },
+    {
+      "id": "sig-direct-012",
+      "prediction": "signature",
+      "fold": 3
+    },
+    {
+      "id": "sig-jwt-001",
+      "prediction": "unknown",
+      "fold": 3
+    },
+    {
+      "id": "sig-jwt-002",
+      "prediction": "unknown",
+      "fold": 3
+    },
+    {
+      "id": "sig-jwt-003",
+      "prediction": "signature",
+      "fold": 3
+    },
+    {
+      "id": "sig-jwt-005",
+      "prediction": "unknown",
+      "fold": 3
+    },
+    {
+      "id": "sig-jwt-006",
+      "prediction": "unknown",
+      "fold": 3
+    },
+    {
+      "id": "sig-jwt-007",
+      "prediction": "signature",
+      "fold": 3
+    },
+    {
+      "id": "encryption-003",
+      "prediction": "encryption",
+      "fold": 3
+    },
+    {
+      "id": "encryption-007",
+      "prediction": "encryption",
+      "fold": 3
+    },
+    {
+      "id": "negative-003",
+      "prediction": "unknown",
+      "fold": 3
+    },
+    {
+      "id": "negative-011",
+      "prediction": "unknown",
+      "fold": 3
+    },
+    {
+      "id": "unsupported-valid-005",
+      "prediction": "signature",
+      "fold": 3
+    },
+    {
+      "id": "unsupported-valid-011",
+      "prediction": "signature",
+      "fold": 3
+    }
+  ]
+}

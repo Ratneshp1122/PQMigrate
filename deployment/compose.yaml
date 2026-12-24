@@ -1,0 +1,70 @@
+services:
+  frontend:
+    build: ../frontend
+    ports: ["127.0.0.1:${LIVE_UI_PORT:-5174}:8080"]
+    depends_on: [api]
+    restart: unless-stopped
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: pqmigrate
+      POSTGRES_USER: pqmigrate
+      POSTGRES_PASSWORD: ${DATABASE_PASSWORD:?Set DATABASE_PASSWORD}
+    volumes: ["postgres-data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pqmigrate"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  rabbitmq:
+    image: rabbitmq:4-management-alpine
+    environment:
+      RABBITMQ_DEFAULT_USER: pqmigrate
+      RABBITMQ_DEFAULT_PASS: ${RABBIT_PASSWORD:?Set RABBIT_PASSWORD}
+    volumes: ["rabbit-data:/var/lib/rabbitmq"]
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+  api:
+    build: ../backend
+    ports: ["127.0.0.1:${LIVE_API_PORT:-8080}:8080"]
+    environment:
+      SPRING_PROFILES_ACTIVE: microservices
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET}
+      WORKER_TOKEN: ${WORKER_TOKEN:?Set WORKER_TOKEN}
+      DATABASE_PASSWORD: ${DATABASE_PASSWORD}
+      RABBIT_PASSWORD: ${RABBIT_PASSWORD}
+      TARGETS_FILE: /app/deployment/targets.json
+    volumes: ["./targets.docker.json:/app/deployment/targets.json:ro"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      rabbitmq: {condition: service_healthy}
+    restart: unless-stopped
+  worker:
+    build:
+      context: ..
+      dockerfile: worker/Dockerfile
+    environment:
+      API_URL: http://api:8080
+      ANALYSIS_TIMEOUT_SECONDS: ${ANALYSIS_TIMEOUT_SECONDS:-300}
+      WORKER_TOKEN: ${WORKER_TOKEN}
+      TARGETS_FILE: /app/deployment/targets.json
+      AMQP_URL: amqp://pqmigrate:${RABBIT_PASSWORD}@rabbitmq:5672/%2F
+    volumes:
+      - ./targets.docker.json:/app/deployment/targets.json:ro
+      - ../demo/live_review:/sources/fixtures:ro
+      - ${STUDY_SCOPES_DIR:?Set absolute STUDY_SCOPES_DIR}:/sources/study:ro
+      - worker-artifacts:/app/runtime/artifacts
+    depends_on: [api]
+    mem_limit: 1g
+    cpus: 1.0
+    init: true
+    restart: unless-stopped
+volumes:
+  postgres-data:
+  rabbit-data:
+  worker-artifacts:

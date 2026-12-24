@@ -22,7 +22,7 @@
 External release evidence is preserved at:
 
 ```text
-/home/ratneshp0411/pqmigrate-release-evidence/bcfb5e4/
+/home/user/pqmigrate-release-evidence/bcfb5e4/
 ├── clean-readiness.json
 ├── run1/
 │   ├── validation.log

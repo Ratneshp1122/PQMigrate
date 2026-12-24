@@ -1,30 +1,18 @@
 package com.pqmigrate.controller;
-
-import com.pqmigrate.dto.DashboardStats;
-import com.pqmigrate.model.ScanRecord;
 import com.pqmigrate.service.DashboardService;
+import com.pqmigrate.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
-import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
-
-import java.util.List;
-
-@RestController
-@RequestMapping("/api/dashboard")
-@RequiredArgsConstructor
+import org.springframework.security.core.Authentication;
+import org.springframework.web.bind.annotation.*;
+import org.springframework.web.server.ResponseStatusException;
+import org.springframework.http.HttpStatus;
+@RestController @RequestMapping("/api/dashboard") @RequiredArgsConstructor
 public class DashboardController {
-
-    private final DashboardService dashboardService;
-
-    @GetMapping("/stats")
-    public ResponseEntity<DashboardStats> getStats() {
-        return ResponseEntity.ok(dashboardService.getStats());
+    private final DashboardService dashboard;
+    private final UserRepository users;
+    private Long owner(Authentication auth) {
+        return users.findByEmail(auth.getName()).orElseThrow(()->new ResponseStatusException(HttpStatus.UNAUTHORIZED)).getId();
     }
-
-    @GetMapping("/recent")
-    public ResponseEntity<List<ScanRecord>> getRecentScans() {
-        return ResponseEntity.ok(dashboardService.getRecentScans());
-    }
+    @GetMapping("/stats") public Object stats(Authentication auth){ return dashboard.getStats(owner(auth)); }
+    @GetMapping("/recent") public Object recent(Authentication auth){ return dashboard.getRecentScans(owner(auth)); }
 }

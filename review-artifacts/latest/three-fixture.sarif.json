@@ -257,7 +257,7 @@
       ],
       "originalUriBaseIds": {
         "%SRCROOT%": {
-          "uri": "file:///home/ratneshp0411/pqc_migration_tool/tests/fixtures/review/"
+          "uri": "file:///home/user/pqc_migration_tool/tests/fixtures/review/"
         }
       }
     }

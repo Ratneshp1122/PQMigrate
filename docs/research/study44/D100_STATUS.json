@@ -1,0 +1,70 @@
+{
+  "release": "HOLD",
+  "candidate": "v1.0.0-rc.1 (proposed only)",
+  "attempts": 57,
+  "status": {
+    "matched": 44,
+    "partial": 10,
+    "blocked_size_limit": 3
+  },
+  "distinct_repositories": 56,
+  "languages": [
+    "go",
+    "java",
+    "javascript",
+    "python",
+    "rust",
+    "typescript"
+  ],
+  "original": [
+    314,
+    623
+  ],
+  "deduplicated": [
+    1922,
+    2372
+  ],
+  "independent_evaluation": {
+    "passed": false,
+    "checks": {
+      "cases": false,
+      "role_precision": false,
+      "recall": false,
+      "original_coverage": false,
+      "independent_families": false,
+      "false_advice": false
+    },
+    "results": null
+  },
+  "reasons": [
+    "No independent unseen evaluation",
+    "Original role coverage below 70%",
+    "Security review outstanding",
+    "Deployment not accepted",
+    "Patch approval missing",
+    "D99 corpus and test breadth below target"
+  ],
+  "matrix": {
+    "duck/matched": 256,
+    "other/matched": 256,
+    "shadow/matched": 256,
+    "typed/abstained": 192,
+    "typed/matched": 64
+  },
+  "graph": {
+    "scope": "Static inventory paths only. No production load or service-level inference.",
+    "nodes": 3093,
+    "edges": 5371,
+    "families": 74,
+    "queries": 740,
+    "median_us": 9.8,
+    "p95_us": 128.24,
+    "worst_us": 13062.1,
+    "engine": "networkx 3.5"
+  },
+  "external_outcomes": {
+    "reported": 27,
+    "partial": 3,
+    "failed": 6
+  }
+}

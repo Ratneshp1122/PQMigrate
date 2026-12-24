@@ -52,6 +52,48 @@ def check(condition: bool, name: str, detail: str = ""):
         _failures += 1
 
 
+def test_python_signature_roles_require_bound_key_types(tmp_path):
+    from pqc_migration_tool.report.generator import build_project_report
+
+    source = tmp_path / "signature.py"
+    source.write_text(
+        """
+from typing import TypeAlias, Union
+from cryptography.hazmat.primitives.asymmetric.ec import ECDSA, EllipticCurvePrivateKey
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
+from cryptography.hazmat.primitives.asymmetric.ed448 import Ed448PrivateKey, Ed448PublicKey
+
+Keys: TypeAlias = Union[Ed25519PrivateKey, Ed25519PublicKey, Ed448PrivateKey, Ed448PublicKey]
+
+def sign(key: EllipticCurvePrivateKey, data, digest):
+    return key.sign(data, ECDSA(digest))
+
+def verify(key: Keys, sig, data):
+    public = key.public_key() if isinstance(key, (Ed25519PrivateKey, Ed448PrivateKey)) else key
+    return public.verify(sig, data)
+
+def lookalike(key, sig, data):
+    return key.verify(sig, data)
+
+def rebound(key: Ed25519PrivateKey, other, data):
+    key = other
+    return key.sign(data)
+
+def missing_branch(key: Keys, flag, sig, data):
+    if flag:
+        public = key.public_key() if isinstance(key, (Ed25519PrivateKey, Ed448PrivateKey)) else key
+    return public.verify(sig, data)
+""",
+        encoding="utf-8",
+    )
+    report = build_project_report(score_system(str(tmp_path), scan_file(str(source)), 1))
+    observed = {
+        (row.finding.location.line_number, row.finding.operation.value, row.finding.role.value)
+        for row in report.records if row.finding.detection_type == "linked_operation"
+    }
+    assert observed == {(10, "sign", "signature"), (14, "verify", "signature")}
+
+
 # ─────────────────────────────────────────────────────────────────────────────
 # Test Group 1: Python scanner — fixture detection
 # ─────────────────────────────────────────────────────────────────────────────

@@ -57,8 +57,8 @@ Every classical rule also includes an allowed security-status predicate. This pr
 ## Verification
 
 ```bash
-cd /home/ratneshp0411
-/home/ratneshp0411/venv/bin/python3 -m pytest -q \
+cd /home/user
+/home/user/venv/bin/python3 -m pytest -q \
   pqc_migration_tool/tests/test_knowledge_base.py
 ```
 

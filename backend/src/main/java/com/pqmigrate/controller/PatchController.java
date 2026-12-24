@@ -13,12 +13,12 @@ public class PatchController {
     @PostMapping("/{scanId}")
     public ResponseEntity<?> applyPatch(@PathVariable Long scanId) {
         // Placeholder for calling python patcher
-        return ResponseEntity.ok(Map.of("message", "Patch applied for scan " + scanId));
+        return ResponseEntity.status(409).body(Map.of("message", "Advisory-only: automatic patch application is disabled"));
     }
 
     @PostMapping("/{scanId}/rollback")
     public ResponseEntity<?> rollbackPatch(@PathVariable Long scanId) {
         // Placeholder for calling python rollback
-        return ResponseEntity.ok(Map.of("message", "Patch rolled back for scan " + scanId));
+        return ResponseEntity.status(409).body(Map.of("message", "No automatic patch was applied; rollback is unavailable"));
     }
 }

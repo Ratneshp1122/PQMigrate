@@ -393,7 +393,7 @@ Source snippets are excluded from SARIF and CBOM exports.
 ### Show commands
 
 ```bash
-cd /home/ratneshp0411/pqc_migration_tool
+cd "$(dirname "$0")"
 ../venv/bin/python3 cli.py
 ```
 
@@ -447,14 +447,14 @@ scripts/run_benchmark.sh
 ### Audit patch logic
 
 ```bash
-cd /home/ratneshp0411
+cd /home/user
 venv/bin/python3 -m pqc_migration_tool.patcher.policy_audit
 ```
 
 ### Validate all D0–D11 evidence
 
 ```bash
-cd /home/ratneshp0411/pqc_migration_tool
+cd "$(dirname "$0")"
 scripts/validate_d0_d11.sh
 ```
 

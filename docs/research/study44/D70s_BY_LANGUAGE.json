@@ -1,0 +1,62 @@
+{
+  ".go": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "role_tp": 3,
+    "role_fp": 1,
+    "role_fn": 1,
+    "unsupported": 1,
+    "cases": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "role_precision": 0.75,
+    "role_recall": 0.75
+  },
+  ".java": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 3,
+    "tn": 2,
+    "role_tp": 3,
+    "role_fp": 0,
+    "role_fn": 3,
+    "unsupported": 0,
+    "cases": 12,
+    "precision": 1.0,
+    "recall": 0.7,
+    "role_precision": 1.0,
+    "role_recall": 0.5
+  },
+  ".js": {
+    "tp": 11,
+    "fp": 0,
+    "fn": 1,
+    "tn": 3,
+    "role_tp": 11,
+    "role_fp": 0,
+    "role_fn": 1,
+    "unsupported": 0,
+    "cases": 15,
+    "precision": 1.0,
+    "recall": 0.9166666666666666,
+    "role_precision": 1.0,
+    "role_recall": 0.9166666666666666
+  },
+  ".rs": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 1,
+    "tn": 2,
+    "role_tp": 7,
+    "role_fp": 0,
+    "role_fn": 1,
+    "unsupported": 0,
+    "cases": 10,
+    "precision": 1.0,
+    "recall": 0.875,
+    "role_precision": 1.0,
+    "role_recall": 0.875
+  }
+}

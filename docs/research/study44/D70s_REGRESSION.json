@@ -1,0 +1,514 @@
+{
+  "tp": 33,
+  "fp": 0,
+  "fn": 5,
+  "tn": 9,
+  "role_tp": 24,
+  "role_fp": 1,
+  "role_fn": 6,
+  "unsupported": 1,
+  "cases": 47,
+  "errors": [],
+  "targets": [
+    {
+      "path": "item001/fixture.rs",
+      "line": "4",
+      "operation": "verify",
+      "role": "signature",
+      "predictions": [
+        [
+          "verify",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item002/fixture.js",
+      "line": "2",
+      "operation": "verify",
+      "role": "signature",
+      "predictions": [
+        [
+          "verify",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item003/fixture.rs",
+      "line": "3",
+      "operation": "none",
+      "role": "none",
+      "predictions": []
+    },
+    {
+      "path": "item004/fixture.rs",
+      "line": "2",
+      "operation": "hash",
+      "role": "hash",
+      "predictions": [
+        [
+          "hash",
+          "hash"
+        ]
+      ]
+    },
+    {
+      "path": "item005/fixture.go",
+      "line": "5",
+      "operation": "none",
+      "role": "none",
+      "predictions": []
+    },
+    {
+      "path": "item006/fixture.go",
+      "line": "6",
+      "operation": "parse",
+      "role": "unknown",
+      "predictions": [
+        [
+          "parse",
+          "unknown"
+        ]
+      ]
+    },
+    {
+      "path": "item007/fixture.rs",
+      "line": "3",
+      "operation": "verify",
+      "role": "signature",
+      "predictions": [
+        [
+          "verify",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item008/fixture.js",
+      "line": "2",
+      "operation": "none",
+      "role": "none",
+      "predictions": []
+    },
+    {
+      "path": "item009/fixture.go",
+      "line": "6",
+      "operation": "parse",
+      "role": "certificate_identity",
+      "predictions": [
+        [
+          "parse",
+          "certificate_identity"
+        ]
+      ]
+    },
+    {
+      "path": "item010/fixture.java",
+      "line": "8",
+      "operation": "generate",
+      "role": "signature",
+      "predictions": [
+        [
+          "generate",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item011/fixture.js",
+      "line": "3",
+      "operation": "sign",
+      "role": "signature",
+      "predictions": [
+        [
+          "sign",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item012/fixture.java",
+      "line": "9",
+      "operation": "generate",
+      "role": "unknown",
+      "predictions": [
+        [
+          "generate",
+          "unknown"
+        ]
+      ]
+    },
+    {
+      "path": "item013/fixture.js",
+      "line": "2",
+      "operation": "sign",
+      "role": "signature",
+      "predictions": [
+        [
+          "sign",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item014/fixture.js",
+      "line": "2",
+      "operation": "sign",
+      "role": "signature",
+      "predictions": [
+        [
+          "sign",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item015/fixture.java",
+      "line": "8",
+      "operation": "generate",
+      "role": "key_establishment",
+      "predictions": [
+        [
+          "generate",
+          "unknown"
+        ]
+      ]
+    },
+    {
+      "path": "item016/fixture.js",
+      "line": "2",
+      "operation": "hash",
+      "role": "hash",
+      "predictions": [
+        [
+          "hash",
+          "hash"
+        ]
+      ]
+    },
+    {
+      "path": "item017/fixture.java",
+      "line": "8",
+      "operation": "generate",
+      "role": "signature",
+      "predictions": [
+        [
+          "generate",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item018/fixture.rs",
+      "line": "3",
+      "operation": "hash",
+      "role": "hash",
+      "predictions": [
+        [
+          "hash",
+          "hash"
+        ]
+      ]
+    },
+    {
+      "path": "item019/fixture.java",
+      "line": "7",
+      "operation": "generate",
+      "role": "unknown",
+      "predictions": []
+    },
+    {
+      "path": "item020/fixture.java",
+      "line": "7",
+      "operation": "generate",
+      "role": "signature",
+      "predictions": []
+    },
+    {
+      "path": "item021/fixture.java",
+      "line": "8",
+      "operation": "generate",
+      "role": "key_establishment",
+      "predictions": [
+        [
+          "generate",
+          "key_establishment"
+        ]
+      ]
+    },
+    {
+      "path": "item022/fixture.java",
+      "line": "5",
+      "operation": "none",
+      "role": "none",
+      "predictions": []
+    },
+    {
+      "path": "item023/fixture.rs",
+      "line": "3",
+      "operation": "hash",
+      "role": "hash",
+      "predictions": [
+        [
+          "hash",
+          "hash"
+        ]
+      ]
+    },
+    {
+      "path": "item024/fixture.go",
+      "line": "6",
+      "operation": "parse",
+      "role": "unknown",
+      "predictions": [
+        [
+          "parse",
+          "unknown"
+        ]
+      ]
+    },
+    {
+      "path": "item025/fixture.rs",
+      "line": "3",
+      "operation": "hash",
+      "role": "hash",
+      "predictions": [
+        [
+          "hash",
+          "hash"
+        ]
+      ]
+    },
+    {
+      "path": "item026/fixture.go",
+      "line": "6",
+      "operation": "parse",
+      "role": "certificate_identity",
+      "predictions": [
+        [
+          "parse",
+          "unknown"
+        ]
+      ]
+    },
+    {
+      "path": "item027/fixture.go",
+      "line": "6",
+      "operation": "parse",
+      "role": "unknown",
+      "predictions": [
+        [
+          "parse",
+          "unknown"
+        ]
+      ]
+    },
+    {
+      "path": "item028/fixture.js",
+      "line": "3",
+      "operation": "verify",
+      "role": "signature",
+      "predictions": [
+        [
+          "verify",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item029/fixture.js",
+      "line": "3",
+      "operation": "hash",
+      "role": "hash",
+      "predictions": []
+    },
+    {
+      "path": "item030/fixture.js",
+      "line": "2",
+      "operation": "hash",
+      "role": "hash",
+      "predictions": [
+        [
+          "hash",
+          "hash"
+        ]
+      ]
+    },
+    {
+      "path": "item031/fixture.go",
+      "line": "6",
+      "operation": "parse",
+      "role": "unknown",
+      "predictions": [
+        [
+          "parse",
+          "certificate_identity"
+        ]
+      ]
+    },
+    {
+      "path": "item032/fixture.java",
+      "line": "8",
+      "operation": "generate",
+      "role": "unknown",
+      "predictions": [
+        [
+          "generate",
+          "unknown"
+        ]
+      ]
+    },
+    {
+      "path": "item033/fixture.js",
+      "line": "3",
+      "operation": "verify",
+      "role": "signature",
+      "predictions": [
+        [
+          "verify",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item034/fixture.go",
+      "line": "6",
+      "operation": "parse",
+      "role": "certificate_identity",
+      "predictions": [
+        [
+          "parse",
+          "certificate_identity"
+        ]
+      ]
+    },
+    {
+      "path": "item035/fixture.js",
+      "line": "2",
+      "operation": "none",
+      "role": "none",
+      "predictions": []
+    },
+    {
+      "path": "item036/fixture.js",
+      "line": "2",
+      "operation": "none",
+      "role": "none",
+      "predictions": []
+    },
+    {
+      "path": "item037/fixture.java",
+      "line": "2",
+      "operation": "none",
+      "role": "none",
+      "predictions": []
+    },
+    {
+      "path": "item038/fixture.js",
+      "line": "4",
+      "operation": "sign",
+      "role": "signature",
+      "predictions": [
+        [
+          "sign",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item039/fixture.rs",
+      "line": "3",
+      "operation": "hash",
+      "role": "hash",
+      "predictions": []
+    },
+    {
+      "path": "item040/fixture.java",
+      "line": "10",
+      "operation": "generate",
+      "role": "key_establishment",
+      "predictions": []
+    },
+    {
+      "path": "item041/fixture.go",
+      "line": "4",
+      "operation": "none",
+      "role": "none",
+      "predictions": []
+    },
+    {
+      "path": "item042/fixture.rs",
+      "line": "3",
+      "operation": "none",
+      "role": "none",
+      "predictions": []
+    },
+    {
+      "path": "item043/fixture.js",
+      "line": "2",
+      "operation": "verify",
+      "role": "signature",
+      "predictions": [
+        [
+          "verify",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item044/fixture.go",
+      "line": "6",
+      "operation": "parse",
+      "role": "certificate_identity",
+      "predictions": [
+        [
+          "parse",
+          "certificate_identity"
+        ]
+      ]
+    },
+    {
+      "path": "item045/fixture.rs",
+      "line": "3",
+      "operation": "sign",
+      "role": "signature",
+      "predictions": [
+        [
+          "sign",
+          "signature"
+        ]
+      ]
+    },
+    {
+      "path": "item046/fixture.java",
+      "line": "8",
+      "operation": "generate",
+      "role": "unknown",
+      "predictions": [
+        [
+          "generate",
+          "unknown"
+        ]
+      ]
+    },
+    {
+      "path": "item047/fixture.js",
+      "line": "1",
+      "operation": "hash",
+      "role": "hash",
+      "predictions": [
+        [
+          "hash",
+          "hash"
+        ]
+      ]
+    }
+  ],
+  "precision": 1.0,
+  "recall": 0.868421052631579,
+  "role_precision": 0.96,
+  "role_recall": 0.8,
+  "engine": "27b5f45cc161644f9d4c650971426431a0fe8c77d36efdb72a255f8029c7536d",
+  "scope": "Exposed regression cases. No independent D70 accuracy claim."
+}

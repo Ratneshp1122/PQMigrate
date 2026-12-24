@@ -1,0 +1,312 @@
+{
+  "semgrep": "1.183.0",
+  "cryptoscan": "1.5.0",
+  "rules": {
+    "experiments/semgrep-discovery.yml": "5813119634e0a3b17aa034e51fa93500344f0f69becf004ce5e02c2fba07cc5a",
+    "experiments/study44/semgrep-multilingual-discovery.yml": "6fc42b94a22b79665f58246a57b13e3f2a939e9058dc6fe0659af2372cf23b1f"
+  },
+  "timeout_seconds": 300,
+  "unit": "distinct candidate source lines, inventory only",
+  "results": [
+    {
+      "repository": "jpadilla__pyjwt",
+      "commit": "16231abfd1d8eab4953e8779b3017b859c88565e",
+      "files": 26,
+      "manifest": "886d00be2b63d6f354e78d87fcb1d692c517b64303c96b510fb10a39343e2fee",
+      "pqmigrate_lines": 23,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 10.44,
+        "scanned": 26,
+        "errors": 0,
+        "lines": 53,
+        "common_lines": 8
+      },
+      "cryptoscan": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 1.25,
+        "scanned": null,
+        "errors": 0,
+        "lines": 234,
+        "common_lines": 7
+      }
+    },
+    {
+      "repository": "auth0__node-jsonwebtoken",
+      "commit": "b924272f29192e12926b5414546f7c5bfcc9579d",
+      "files": 46,
+      "manifest": "0efd7511ed0920a897b67bf88f3a13ba86586c9557c3546fa1181049ef0ea571",
+      "pqmigrate_lines": 25,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 3.34,
+        "scanned": 46,
+        "errors": 0,
+        "lines": 0,
+        "common_lines": 0
+      },
+      "cryptoscan": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 0.65,
+        "scanned": null,
+        "errors": 0,
+        "lines": 175,
+        "common_lines": 6
+      }
+    },
+    {
+      "repository": "golang-jwt__jwt",
+      "commit": "9a618efd06fc5036c19970cdbb1af8d0f802cc49",
+      "files": 46,
+      "manifest": "cbf587f95a842a703ee7abe196d20bb250c89a57d7ef4deb55f7168fb5fe23f9",
+      "pqmigrate_lines": 39,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 4.26,
+        "scanned": 46,
+        "errors": 0,
+        "lines": 4,
+        "common_lines": 4
+      },
+      "cryptoscan": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 0.84,
+        "scanned": null,
+        "errors": 0,
+        "lines": 182,
+        "common_lines": 34
+      }
+    },
+    {
+      "repository": "paramiko__paramiko",
+      "commit": "0e9ccb91e0f9a68f2587233d523ad7fe46e730fe",
+      "files": 70,
+      "manifest": "5cd6296e2feb705afde8e93d5c8e8d631790b7c2f9ab0dbec0f65386c00607cd",
+      "pqmigrate_lines": 22,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 4.3,
+        "scanned": 70,
+        "errors": 0,
+        "lines": 8,
+        "common_lines": 1
+      },
+      "cryptoscan": {
+        "status": "failed",
+        "exit": 1,
+        "seconds": 3.51,
+        "scanned": null,
+        "errors": 0,
+        "lines": null,
+        "common_lines": null
+      }
+    },
+    {
+      "repository": "go-jose__go-jose",
+      "commit": "59611a121c781925dee4b9706bd75408b470a596",
+      "files": 73,
+      "manifest": "d317ea2ab7102c0eaf0bc5425baa6be11a751c0a5e6134d715debc8fcbea9e14",
+      "pqmigrate_lines": 125,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 3.01,
+        "scanned": 73,
+        "errors": 0,
+        "lines": 8,
+        "common_lines": 8
+      },
+      "cryptoscan": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 2.85,
+        "scanned": null,
+        "errors": 0,
+        "lines": 746,
+        "common_lines": 85
+      }
+    },
+    {
+      "repository": "panva__jose",
+      "commit": "c9b739c8d3ef22303cf4c02968d8765ae770ed91",
+      "files": 136,
+      "manifest": "6c81438414794c05d3c3deeb088dfdd874487309ff7643920978e5756cbf7486",
+      "pqmigrate_lines": 19,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 4.85,
+        "scanned": 136,
+        "errors": 0,
+        "lines": 38,
+        "common_lines": 11
+      },
+      "cryptoscan": {
+        "status": "failed",
+        "exit": 1,
+        "seconds": 3.12,
+        "scanned": null,
+        "errors": 0,
+        "lines": null,
+        "common_lines": null
+      }
+    },
+    {
+      "repository": "rustls__rustls",
+      "commit": "8dca43ed9ed13f8b4507a3febcb55e2a7bfb02f0",
+      "files": 172,
+      "manifest": "f44d3f90049d68484215ecc7a62fe8344dc2fb42f912591589a1d78e8708c3ee",
+      "pqmigrate_lines": 4,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 5.45,
+        "scanned": 172,
+        "errors": 0,
+        "lines": 47,
+        "common_lines": 0
+      },
+      "cryptoscan": {
+        "status": "failed",
+        "exit": 1,
+        "seconds": 9.88,
+        "scanned": null,
+        "errors": 0,
+        "lines": null,
+        "common_lines": null
+      }
+    },
+    {
+      "repository": "briansmith__ring",
+      "commit": "840167e18e4fa837eb48de46500454a616a15a6e",
+      "files": 214,
+      "manifest": "09d035e0d06203d47122cab6d7a4d4c2ee0dda35a47f01049e5070c56847ce6f",
+      "pqmigrate_lines": 8,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 2.99,
+        "scanned": 214,
+        "errors": 0,
+        "lines": 39,
+        "common_lines": 0
+      },
+      "cryptoscan": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 2.59,
+        "scanned": null,
+        "errors": 0,
+        "lines": 244,
+        "common_lines": 2
+      }
+    },
+    {
+      "repository": "pyca__cryptography",
+      "commit": "c940529ac2f232f22b7d5fe92e7b35324f1bb484",
+      "files": 358,
+      "manifest": "2950ebd8358cce20b2fc696aeec7f0e560525edce61a40b207e35beb53ca62da",
+      "pqmigrate_lines": 62,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 10.07,
+        "scanned": 358,
+        "errors": 0,
+        "lines": 885,
+        "common_lines": 6
+      },
+      "cryptoscan": {
+        "status": "failed",
+        "exit": 1,
+        "seconds": 13.86,
+        "scanned": null,
+        "errors": 0,
+        "lines": null,
+        "common_lines": null
+      }
+    },
+    {
+      "repository": "jwtk__jjwt",
+      "commit": "fb71496164c71442d08adec4571d9616ed5e1b8d",
+      "files": 407,
+      "manifest": "d48721ca193a4ee3a896f4e4b9db0bb1c8c7048e48f13995a646b0de44db8400",
+      "pqmigrate_lines": 12,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 3.79,
+        "scanned": 407,
+        "errors": 0,
+        "lines": 6,
+        "common_lines": 6
+      },
+      "cryptoscan": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 3.35,
+        "scanned": null,
+        "errors": 0,
+        "lines": 387,
+        "common_lines": 2
+      }
+    },
+    {
+      "repository": "hashicorp__vault",
+      "commit": "1dbd3f21bceca24be1b451bdc071e2d8711686a3",
+      "files": 4993,
+      "manifest": "4a165fa5bb722315dbec694f3b4fa0732683df0113f833029d3b3fc54a3314dc",
+      "pqmigrate_lines": 790,
+      "semgrep": {
+        "status": "reported",
+        "exit": 0,
+        "seconds": 40.47,
+        "scanned": 4993,
+        "errors": 0,
+        "lines": 15,
+        "common_lines": 5
+      },
+      "cryptoscan": {
+        "status": "failed",
+        "exit": 1,
+        "seconds": 222.34,
+        "scanned": null,
+        "errors": 0,
+        "lines": null,
+        "common_lines": null
+      }
+    },
+    {
+      "repository": "bcgit__bc-java",
+      "commit": "1c8066db560603a241cef944819deac207eef666",
+      "files": 8301,
+      "manifest": "a7f15717a5466c979bcb705c633ebb5ef328a50d8f103ee9287701bfac424805",
+      "pqmigrate_lines": 3306,
+      "semgrep": {
+        "status": "partial",
+        "exit": 0,
+        "seconds": 64.37,
+        "scanned": 8300,
+        "errors": 0,
+        "lines": 2868,
+        "common_lines": 1373
+      },
+      "cryptoscan": {
+        "status": "failed",
+        "exit": 1,
+        "seconds": 145.69,
+        "scanned": null,
+        "errors": 0,
+        "lines": null,
+        "common_lines": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+group,repository,path,line,column,primitive,operation,old,new,confidence,basis
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,4229,23,EC,generate,unknown,signature,inferred,Line 4229: ecKpg.generateKeyPair using KeyPairGenerator configured at line 4225; inferred from initSign at line 4264 (EC)

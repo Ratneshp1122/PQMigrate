@@ -1,0 +1,22 @@
+# Custom development baseline; not a claim about all Semgrep rules.
+rules:
+  - id: python-crypto-method-candidate
+    languages: [python]
+    severity: INFO
+    message: Method-name candidate requiring independent receiver and role review.
+    pattern-either:
+      - pattern: $KEY.sign(...)
+      - pattern: $KEY.verify(...)
+      - pattern: $KEY.encrypt(...)
+      - pattern: $KEY.decrypt(...)
+  - id: go-rsa-call-candidate
+    languages: [go]
+    severity: INFO
+    message: RSA operation candidate requiring independent review.
+    pattern-either:
+      - pattern: rsa.SignPKCS1v15(...)
+      - pattern: rsa.SignPSS(...)
+      - pattern: rsa.VerifyPKCS1v15(...)
+      - pattern: rsa.VerifyPSS(...)
+      - pattern: rsa.EncryptOAEP(...)
+      - pattern: rsa.DecryptOAEP(...)

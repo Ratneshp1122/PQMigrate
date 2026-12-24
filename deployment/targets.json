@@ -1,0 +1,7 @@
+{
+  "targets": [
+    {"id":"review-fixtures","name":"Review fixtures","path":"../demo/live_review","description":"Developer-authored fixtures; includes unsupported and malformed cases. Not real-world accuracy evidence."},
+    {"id":"paramiko","name":"Paramiko source snapshot","path":"../../study44-workspace/scopes/paramiko__paramiko","description":"Real staged source used in development. Content hashes are captured per scan; not a held-out evaluation."},
+    {"id":"pyjwt","name":"PyJWT source snapshot","path":"../../study44-workspace/scopes/jpadilla__pyjwt","description":"Real staged source used in development; acquisition manifest retained."}
+  ]
+}

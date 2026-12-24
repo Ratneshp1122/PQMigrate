@@ -1,0 +1,38 @@
+repository,commit,status,files,operations,answers,leads,errors,engine
+apple__swift-crypto,48f63217c98cfbb087ee4b043e40e0af8b54dd28,failure,0,0,0,0,CalledProcessError (see scan.log),
+auth0__node-jwa,fe652576bd4dafcc72042e1f0e022098c713decd,complete,7,12,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+auth0__node-jwks-rsa,527d44fa803bce5376a0397ef4407b01b81af2c2,complete,39,3,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+auth0__node-jws,44e90947915a238c5bca6bf66d5d7d36edb656a6,complete,6,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+bcrypt-ruby__bcrypt-ruby,cf9e1d6af02245533bd67d6f19e36ae72e3f8d38,complete,2,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+bitwiseshiftleft__sjcl,35b0641709cbefccb0b58b39b2862152a4f4f428,complete,99,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+certifi__python-certifi,bf6a4859116b0cba96673893e394298bbe529b1f,complete,6,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+Cyan4973__xxHash,2ec67caeb18ec15ae60c0853174331089acddfc0,failure,0,0,0,0,CalledProcessError (see scan.log),
+dart-lang__crypto,255edfb5ab8d01e7bb2302b97a7f5124ef82fd1b,partial,0,0,0,8,"Out-of-scope for semantic analysis (inventory only): .dart | No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography.",a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+dchest__tweetnacl-js,e6141a20553498697e9e7d92fbc4517994caff52,complete,42,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+firebase__php-jwt,3fa0862d301f0a84395ae359332315206ae64bf3,partial,0,0,0,5,"Out-of-scope for semantic analysis (inventory only): .php | No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography.",a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+go-chi__chi,7a71d40988a63728d8a700c0667325ed29fd3933,complete,91,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+golang__oauth2,0f01e8215572819016fac21b005f5f32ba407798,complete,93,3,1,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+google__go-tpm,c395998989d76dcb7ed4af1d09be587ed130fe22,complete,136,9,5,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+google__gson,e44a74aa314719656369f5f6773fe0d358f8a8cd,complete,271,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+google__tink,1f4cd38874ec0be85f5aa55ba86d95d18c3fd965,complete,1569,66,39,6,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+google__uuid,2d3c2a9cc518326daf99a383f07c4d3c44317e4d,complete,23,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+gorilla__securecookie,eae3c1840ec4adda88a4af683ad0f60bb690e7c2,complete,3,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+gorilla__sessions,bb4cd60c952a9ce48ea0dc6cc7b282ff79c38263,complete,9,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+jedisct1__libsodium,790619c88ac033c66bf3ce2c8e7624897d29aec8,failure,0,0,0,0,CalledProcessError (see scan.log),
+jwt-dotnet__jwt,ee1e3c8a50b1fd5f993b7cbe5345cdcf70cac457,partial,0,0,0,40,"Out-of-scope for semantic analysis (inventory only): .cs | No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography. | src/JWT/JWT.csproj: unsupported or invalid dependency manifest | src/JWT.Extensions.AspNetCore/JWT.Extensions.AspNetCore.csproj: unsupported or invalid dependency manifest | tests/JWT.Tests.NativeAot/JWT.Tests.NativeAot.csproj: unsupported or invalid dependency manifest | tests/JWT.Tests.ReflectionDisabled/JWT.Tests.ReflectionDisabled.csproj: unsupported or invalid dependency manifest",a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+jwt__ruby-jwt,3b9042330f2e6d8b21b3e92a3155c23d0f2d9eb0,partial,0,0,0,19,"Out-of-scope for semantic analysis (inventory only): .rb | No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography.",a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+krzyzanowskim__CryptoSwift,c7987723fe4452dec9ad9e46ff3283d661f1ea4e,partial,0,0,0,2,"Out-of-scope for semantic analysis (inventory only): .h, .swift | No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography.",a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+lcobucci__jwt,d124929fbdc021eaf53986b067265dff3b5d74fc,partial,0,0,0,13,"Out-of-scope for semantic analysis (inventory only): .php | No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography.",a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+lepture__authlib,fad2222c193c8efdbb39bc9c78dc2fbcc76b13f8,complete,421,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+open-source-parsers__jsoncpp,b4599d326dc9a7657b864ed5e84af199e2f48757,complete,14,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+pallets__itsdangerous,672971d66a2ef9f85151e53283113f33d642dabd,complete,15,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+phpseclib__phpseclib,b960d0b4010693c786f1a21fbfda3e65caa89b07,partial,0,0,0,37,"Out-of-scope for semantic analysis (inventory only): .php | No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography.",a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+pyca__bcrypt,d69b5026582f014cccbfe1cb3ba9e513fe540973,complete,5,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+pyca__pyopenssl,edd41a01e7853958afe578df97198400fc13c80f,complete,18,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+pyotp__pyotp,f1bb10af791fcfb240a8d002deaf22b5933d3908,complete,11,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+ruby__openssl,be6d82898c45a28dd79de575f0bd0aba6375461c,partial,0,0,0,81,"Out-of-scope for semantic analysis (inventory only): .c, .h, .rb | No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography.",a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+rustls__rustls-native-certs,60dafb3ad664f5c1aba851b719e91cc8cd17b0c8,complete,9,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+rustls__webpki,7b4e6fc5025a6b8b2062291aeb67c962307fa56b,complete,40,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+square__go-jose,1e6643185afd422151c31d805734a083cf66af0b,partial,0,0,0,0,"No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography.",a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+theskumar__python-dotenv,4fbc6ff07215367ece731006855e732d1405992c,complete,20,0,0,0,,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d
+uuidjs__uuid,4337511b5539394296d45d1ce3e07daa51ce968a,partial,76,2,2,0,examples/node-esmodules/package.mjs: syntax error | src/index.ts: syntax error,a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d

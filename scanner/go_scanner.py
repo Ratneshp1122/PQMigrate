@@ -49,6 +49,8 @@ from pathlib import Path
 from .python_scanner import Finding  # reuse same Finding dataclass
 from .go_patterns import GO_IMPORT_PATTERNS, GO_CALL_PATTERNS
 from .patterns import RISK_ORDER
+from ..resolver.go_semantic import GoRoleAnalyzer, go_semantic_parser_available, infer_go_rsa_operations
+from ..resolver.go_recipient_flow import infer_recipient_operations
 
 
 # ── Compiled regex patterns for Go import syntax ──────────────────────────────
@@ -116,6 +118,47 @@ def scan_go_file(filepath: str) -> list[Finding]:
                             pattern=pattern,
                         ))
 
+    # Keep the import as an inventory lead and each proven operation as its
+    # own observation.  A regex call candidate is never promoted by proximity.
+    if go_semantic_parser_available() and any(f'"crypto/{name}"' in content
+            for name in ("ed25519", "ecdh", "x509", "ecdsa")):
+        analyzer = GoRoleAnalyzer(content, filepath)
+        operations = list(analyzer.additional_operations())
+        if '"crypto/ecdsa"' in content:
+            operations.extend(("crypto/ecdsa", result) for result in analyzer.infer_ecdsa_operations())
+        from dataclasses import replace
+        callers = analyzer.wrapper_callers(operations)
+        for package, result in operations:
+            refs = callers.get((result.evidence_line, result.evidence_col))
+            if refs:
+                summary = ", ".join(refs[:10])
+                if len(refs) > 10:
+                    summary += f" (+{len(refs)-10} more)"
+                result = replace(result, evidence=f"{result.evidence} Same-file wrapper calls: {summary}.")
+            findings.append(Finding(
+                filepath=filepath,
+                line=result.evidence_line,
+                col=result.evidence_col,
+                match_type="linked_call",
+                match_text=result.call_text,
+                pattern=GO_IMPORT_PATTERNS[package],
+                inference=result,
+            ))
+
+    if '"crypto/rsa"' in content:
+        rsa_pattern = GO_IMPORT_PATTERNS["crypto/rsa"]
+        for result in infer_go_rsa_operations(content, filepath):
+            if result.evidence_line is None or result.evidence_col is None:
+                continue
+            findings.append(Finding(
+                filepath=filepath,
+                line=result.evidence_line,
+                col=result.evidence_col,
+                match_type="linked_call",
+                match_text=result.call_text or "RSA call",
+                pattern=rsa_pattern,
+            ))
+
     return sorted(findings,
                   key=lambda f: (RISK_ORDER[f.pattern.risk], f.line))
 
@@ -124,6 +167,8 @@ def scan_go_directory(
     root:          str,
     exclude_dirs:  set[str] | None = None,
     max_files:     int = 50_000,
+    progress=None,
+    cache=None,
 ) -> list[Finding]:
     """
     Recursively scan all .go files under root.
@@ -142,6 +187,7 @@ def scan_go_directory(
         ".tox", "dist", "build",
     }
     all_findings: list[Finding] = []
+    sources: dict[str, str] = {}
     count = 0
 
     for dirpath, dirnames, filenames in os.walk(root):
@@ -151,13 +197,39 @@ def scan_go_directory(
             if not fname.endswith(".go"):
                 continue
             fpath    = os.path.join(dirpath, fname)
-            findings = scan_go_file(fpath)
+            findings = cache.read(fpath, scan_go_file) if cache else scan_go_file(fpath)
             all_findings.extend(findings)
+            if progress:
+                progress.update(fpath, len(findings))
+            try:
+                sources[fpath] = Path(fpath).read_text(encoding="utf-8", errors="replace")
+            except OSError:
+                pass
             count += 1
             if count >= max_files:
                 break
         if count >= max_files:
             break
+
+    recipient_roles = infer_recipient_operations(sources)
+    for finding in all_findings:
+        if finding.match_type == "linked_call" and finding.inference is None:
+            finding.inference = recipient_roles.get((finding.filepath, finding.line, finding.col))
+
+    if go_semantic_parser_available() and count < max_files:
+        from pqc_migration_tool.resolver.go_callers import attach_go_callers
+        from .patterns import Pattern, Family, Risk
+
+        def add_field(path, package, result):
+            pattern = (GO_IMPORT_PATTERNS[package] if package != "crypto" else
+                       Pattern("Go crypto.Signer", Family.SIG, Risk.HIGH, False,
+                               "Review", "Identify the concrete key before migration."))
+            finding = Finding(path, result.evidence_line, result.evidence_col,
+                              "linked_call", result.call_text, pattern, result)
+            all_findings.append(finding)
+            return finding
+
+        attach_go_callers(sources, all_findings, add_field)
 
     return sorted(all_findings,
                   key=lambda f: (RISK_ORDER[f.pattern.risk], f.filepath, f.line))
@@ -174,15 +246,7 @@ def count_go_files(root: str, exclude_dirs: set[str] | None = None) -> int:
 
 
 def detect_primary_language(root: str) -> str:
-    """
-    Detect whether a repo is primarily Python, Go, or mixed.
-    Returns "python", "go", or "mixed".
-
-    WHY:
-      Lets the scanner auto-configure without explicit --lang flags.
-      A Go repo shouldn't waste time looking for .py files; a Python
-      repo shouldn't waste time looking for .go files.
-    """
+    """Dispatch both supported languages whenever both are present."""
     py_count = go_count = 0
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = [d for d in dirnames
@@ -195,9 +259,9 @@ def detect_primary_language(root: str) -> str:
 
     if py_count == 0 and go_count == 0:
         return "unknown"
-    if go_count > py_count * 3:
+    if py_count == 0:
         return "go"
-    if py_count > go_count * 3:
+    if go_count == 0:
         return "python"
     return "mixed"
 

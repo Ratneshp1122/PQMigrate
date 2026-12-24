@@ -15,7 +15,7 @@ import java.io.File;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.time.LocalDateTime;
+import java.time.Instant;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
@@ -81,7 +81,7 @@ public class ScannerBridge {
             }
         }
 
-        scan.setCompletedAt(LocalDateTime.now());
+        scan.setCompletedAt(Instant.now());
         return scanRecordRepository.save(scan);
     }
 

@@ -1,0 +1,5 @@
+{"targets":[
+  {"id":"review-fixtures","name":"Review fixtures","path":"/sources/fixtures","description":"Developer-authored regression fixtures; not real-world accuracy evidence."},
+  {"id":"paramiko","name":"Paramiko source snapshot","path":"/sources/study/paramiko__paramiko","description":"Real staged development source; content hashes captured per scan."},
+  {"id":"pyjwt","name":"PyJWT source snapshot","path":"/sources/study/jpadilla__pyjwt","description":"Real staged development source; not held-out evaluation."}
+]}

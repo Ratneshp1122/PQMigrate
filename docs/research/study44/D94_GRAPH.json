@@ -1,0 +1,11 @@
+{
+  "scope": "Static inventory paths only. No production load or service-level inference.",
+  "nodes": 3093,
+  "edges": 5371,
+  "families": 74,
+  "queries": 740,
+  "median_us": 9.8,
+  "p95_us": 128.24,
+  "worst_us": 13062.1,
+  "engine": "networkx 3.5"
+}

@@ -1,0 +1,19 @@
+{
+  "scan": 25,
+  "status": "COMPLETE",
+  "coverage": {
+    "linked": 219,
+    "answered": 114,
+    "configurations": 0,
+    "inventory": 555,
+    "candidates": 16
+  },
+  "records": 790,
+  "extra": 0,
+  "missing": 0,
+  "files": 4993,
+  "errors": [],
+  "source_commit": "1dbd3f21bceca24be1b451bdc071e2d8711686a3",
+  "analyzer_tree_sha256": "bea72d73c79d8a49c6d793e71c79024362f09fd573bd0e6a45c1de9f8adc6b7c",
+  "snapshot_sha256": "ebd00d084d3fa259a728f041abe992c5e753745a55c95af0078cce6f3ea37506"
+}

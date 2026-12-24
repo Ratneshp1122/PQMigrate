@@ -31,7 +31,7 @@ Required tools:
 - Node.js 20 and npm
 
 ```bash
-cd /home/ratneshp0411
+cd /home/user
 git clone https://github.com/Ratneshp1122/PQMigrate.git pqc_migration_tool
 python3 -m venv venv
 source venv/bin/activate
@@ -45,7 +45,7 @@ Maven downloads its declared dependencies during the first test run. After Pytho
 ## 2. One-command validation
 
 ```bash
-cd /home/ratneshp0411/pqc_migration_tool
+cd "$(dirname "$0")"
 scripts/validate_d0_d11.sh
 echo $?
 ```
@@ -133,7 +133,7 @@ Generated JSON evidence is refreshed by validation and may make the worktree dir
 ## 6. Individual checks for debugging
 
 ```bash
-cd /home/ratneshp0411/pqc_migration_tool
+cd "$(dirname "$0")"
 
 # D0
 ../venv/bin/python3 tests/d0_registry_audit.py \
@@ -141,11 +141,11 @@ cd /home/ratneshp0411/pqc_migration_tool
   --output /tmp/d0-current-registry-audit.json
 
 # D2–D8, D10, D11 unit/integration contracts
-cd /home/ratneshp0411
+cd /home/user
 venv/bin/python3 -m pytest -q pqc_migration_tool/tests
 
 # D7 rules
-cd /home/ratneshp0411/pqc_migration_tool
+cd "$(dirname "$0")"
 ../venv/bin/python3 cli.py list-rules
 
 # D9 benchmark
@@ -160,12 +160,12 @@ set -e
   --format cbom --output /tmp/review.cdx.json
 
 # D11 mathematical audit
-cd /home/ratneshp0411
+cd /home/user
 venv/bin/python3 -m pqc_migration_tool.patcher.policy_audit
 
 # Backend and frontend
-cd /home/ratneshp0411/pqc_migration_tool/backend && mvn test
-cd /home/ratneshp0411/pqc_migration_tool/frontend && npm run build
+cd "$(dirname "$0")"/backend && mvn test
+cd "$(dirname "$0")"/frontend && npm run build
 ```
 
 ## 7. Claims you may make after a successful run

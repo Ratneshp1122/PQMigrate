@@ -1,0 +1,451 @@
+group,repository,path,line,column,primitive,operation,original_site
+batch,auth0__node-jsonwebtoken,sign.js,116,27,Node crypto,parse,True
+batch,auth0__node-jsonwebtoken,sign.js,119,29,Node crypto,parse,True
+batch,auth0__node-jsonwebtoken,sign.js,246,20,JWS,sign,True
+batch,auth0__node-jsonwebtoken,test/async_sign.tests.js,64,29,RSA,generate,True
+batch,auth0__node-jsonwebtoken,test/async_sign.tests.js,73,29,RSA,generate,True
+batch,auth0__node-jsonwebtoken,test/jwt.hs.tests.js,12,29,RSA,generate,True
+batch,auth0__node-jsonwebtoken,test/jwt.hs.tests.js,71,20,JWS,sign,True
+batch,auth0__node-jsonwebtoken,test/jwt.hs.tests.js,82,20,JWS,sign,True
+batch,auth0__node-jsonwebtoken,test/jwt.malicious.tests.js,19,6,RSA,generate,True
+batch,auth0__node-jsonwebtoken,test/rsa-public-key.tests.js,19,27,RSA,generate,True
+batch,auth0__node-jsonwebtoken,test/rsa-public-key.tests.js,29,27,RSA,generate,True
+batch,auth0__node-jsonwebtoken,test/validateAsymmetricKey.tests.js,11,9,Node crypto,parse,True
+batch,auth0__node-jsonwebtoken,test/verify.tests.js,37,19,JWS,sign,True
+batch,auth0__node-jsonwebtoken,test/verify.tests.js,53,19,JWS,sign,True
+batch,auth0__node-jsonwebtoken,test/verify.tests.js,69,19,JWS,sign,True
+batch,auth0__node-jsonwebtoken,verify.js,122,28,Node crypto,parse,True
+batch,auth0__node-jsonwebtoken,verify.js,125,30,Node crypto,parse,True
+batch,auth0__node-jsonwebtoken,verify.js,165,14,JWS,verify,True
+batch,bcgit__bc-java,mail/src/test/java/org/bouncycastle/mail/smime/test/JournalingSecureRandomEncryptTest.java,78,22,RSA,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/cades/examples/CAdESLongTermExample.java,191,15,RSA,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/cades/examples/CAdESSignatureTimestampExample.java,149,15,RSA,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/cbor/c509/examples/C509CertificationRequestExample.java,63,28,EC,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/cbor/c509/examples/C509Example.java,47,23,EC,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/cbor/c509/examples/C509Example.java,48,23,EC,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/cms/examples/AuthenticodeTimeStampExample.java,222,15,RSA,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/jcajce/examples/HybridMLKEMECDHExample.java,51,26,EC,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/jcajce/examples/HybridMLKEMECDHExample.java,52,24,EC,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/openpgp/examples/PublicKeyByteArrayHandler.java,242,21,RSA,generate,True
+batch,bcgit__bc-java,misc/src/main/java/org/bouncycastle/tls/examples/OCSPStaplingServerExample.java,144,32,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/api/test/JceExternalPublicKeyDataDecryptorFactoryBuilderTest.java,215,21,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/BcPGPKeyRingTest.java,2219,24,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/BcPGPKeyRingTest.java,2005,24,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/JcaECDSAKeyConverterTest.java,96,15,EC,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/OperatorBcTest.java,304,21,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/OperatorJcajceTest.java,401,21,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/OperatorJcajceTest.java,276,21,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,3693,21,EC,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,3221,26,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,3174,21,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,3019,34,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,2618,34,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPRSATest.java,1254,40,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPRSATest.java,902,24,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPRSATest.java,806,24,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/java/org/bouncycastle/openpgp/test/PGPRSATest.java,691,24,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/jdk1.1/org/bouncycastle/openpgp/test/BcPGPKeyRingTest.java,2217,34,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/jdk1.1/org/bouncycastle/openpgp/test/BcPGPKeyRingTest.java,2003,34,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/jdk1.1/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,2694,21,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/jdk1.1/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,2566,34,RSA,generate,True
+batch,bcgit__bc-java,pg/src/test/jdk1.1/org/bouncycastle/openpgp/test/PGPKeyRingTest.java,2176,34,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/c509/test/C509CertTest.java,74,15,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/cmp/test/AllTests.java,499,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/cmp/test/AllTests.java,381,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,777,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,680,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,656,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,464,27,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,391,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,282,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,248,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,203,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/crmf/test/AllTests.java,169,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/path/test/CertPathValidationRulesTest.java,89,17,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/path/test/CertPathValidationRulesTest.java,90,15,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/path/test/CertPathValidationRulesTest.java,91,15,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/path/test/CertPathValidationRulesTest.java,92,18,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/plants/test/JcajceOperatorsTest.java,334,15,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/plants/test/MTCNewFeaturesTest.java,177,29,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,5313,30,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,4419,23,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,4068,21,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,3851,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,3304,23,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,3173,23,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,3024,23,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/CertTest.java,2043,24,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/DeltaCertTest.java,309,22,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/DeltaCertTest.java,324,23,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/DeltaCertTest.java,246,22,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/DeltaCertTest.java,252,22,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/ExternalKeyTest.java,76,21,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/ExternalKeyTest.java,52,21,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/GOSTR3410_2012_256GenerateCertificate.java,57,30,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/IndirectCRLSerialCollisionTest.java,84,16,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/PKCS10Test.java,481,23,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/PQCCertTest.java,228,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/RelatedCertificateTest.java,300,15,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/X509CertificateReviewerTest.java,233,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cert/test/X509CertificateReviewerTest.java,212,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/KEMAuthEnvelopedDataTest.java,238,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/KEMUkmEnvelopedDataTest.java,186,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/NewEnvelopedDataTest.java,5132,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/NewEnvelopedDataTest.java,5133,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/NewEnvelopedDataTest.java,1853,24,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/NewEnvelopedDataTest.java,1818,24,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/NullProviderTest.java,247,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/cms/test/SunProviderTest.java,250,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/eac/test/AllTests.java,298,35,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/its/test/ETSIEncryptedDataTest.java,269,21,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/its/test/ETSIEncryptedDataTest.java,232,21,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/its/test/ETSIEncryptedDataTest.java,193,21,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/its/test/ETSIEncryptedDataTest.java,125,21,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/openssl/test/CompositeKeyTest.java,348,23,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/openssl/test/JcaPrivateKeyReaderTest.java,57,23,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/openssl/test/ParserTest.java,453,21,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/openssl/test/ParserTest.java,244,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/operator/test/AllTests.java,867,35,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/operator/test/AllTests.java,736,21,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkcs/test/PKCS10Test.java,226,25,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkcs/test/PKCS10Test.java,202,25,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/jcajce/CrlCacheTest.java,115,23,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/CheckNameConstraintsTest.java,425,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/CrlReasonCodeTest.java,65,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/IDPRelativeNameTest.java,122,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/PKIXCertPathReviewerCrlScopeTest.java,329,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/PKIXCertPathReviewerPolicyTreeTest.java,153,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/QcStatementReviewerTest.java,59,25,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/RevocationTest.java,267,22,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/RevocationTest.java,268,19,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/RevocationTest.java,269,19,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/TrustAnchorNameConstraintsTest.java,65,17,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/pkix/test/TrustAnchorNameConstraintsTest.java,66,16,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/tsp/test/NewTSPTest.java,264,25,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/java/org/bouncycastle/tsp/test/PQCTSPTest.java,450,24,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/jdk1.1/org/bouncycastle/cert/test/PKCS10Test.java,285,23,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/jdk1.1/org/bouncycastle/cert/test/PKCS10Test.java,107,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/jdk1.3/org/bouncycastle/cert/test/PKCS10Test.java,422,23,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/jdk1.3/org/bouncycastle/cert/test/PKCS10Test.java,113,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,pkix/src/test/jdk1.3/org/bouncycastle/openssl/test/ParserTest.java,215,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/jdk1.3/org/bouncycastle/pkcs/test/PKCS10Test.java,220,25,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/jdk1.3/org/bouncycastle/pkcs/test/PKCS10Test.java,196,25,EC,generate,True
+batch,bcgit__bc-java,pkix/src/test/jdk1.4/org/bouncycastle/openssl/test/ParserTest.java,230,15,RSA,generate,True
+batch,bcgit__bc-java,pkix/src/test/jdk1.4/org/bouncycastle/operator/test/AllTests.java,67,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/ClassicalKeyDestructionTest.java,312,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CompositeMLKEMTest.java,215,12,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CompositeSignaturesTest.java,616,23,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CompositeSignaturesTest.java,574,23,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CompositeSignaturesTest.java,494,23,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CompositeSignaturesTest.java,449,23,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CompositeSignaturesTest.java,289,30,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CryptoServiceConstraintsTest.java,107,24,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/CryptoServiceConstraintsTest.java,110,23,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/ECRSAKeyDestructionTest.java,140,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/ECRSAKeyDestructionTest.java,52,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/GeneralKeyTest.java,265,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/LEATest.java,90,24,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/LEATest.java,94,24,JCA Cipher,decrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/PQCKeyDestructionTest.java,50,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/PQCSignatureTest.java,66,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,210,15,JCA Cipher,decrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,201,21,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,192,21,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,179,21,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jcajce/provider/test/RFC3211WrapTest.java,142,12,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/MultiValuedRDNEmailTest.java,112,25,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/MultiValuedRDNEmailTest.java,113,24,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/MultiValuedRDNEmailTest.java,114,23,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/BCFKSStoreTest.java,465,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/BCFKSStoreTest.java,292,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ChaCha20Poly1305Test.java,89,21,JCA Cipher,decrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/DHTest.java,1110,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/DHTest.java,247,24,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/DSTU4145Test.java,52,26,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECDSA5Test.java,1108,23,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECDSA5Test.java,273,25,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECDSA5Test.java,217,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECDSA5Test.java,201,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECEncodingTest.java,81,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECIESTest.java,397,15,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECIESTest.java,398,15,JCA Cipher,decrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECIESTest.java,228,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECIESTest.java,231,22,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ECIESVectorTest.java,218,15,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/EdECTest.java,823,22,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/EdECTest.java,824,22,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/EdECTest.java,419,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/EncryptedPrivateKeyInfoTest.java,132,26,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/EncryptedPrivateKeyInfoTest.java,39,30,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/JcajceParameterSpecTest.java,201,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/KeyStoreTest.java,196,31,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/NamedCurveTest.java,375,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/NamedCurveTest.java,321,21,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/PBETest.java,335,25,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/PKCS10CertRequestTest.java,415,23,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/PKCS12SecretKeyStoreTest.java,237,30,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/PKCS12SecretKeyStoreTest.java,264,35,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/PKCS12StoreTest.java,1545,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/PSSTest.java,668,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/RSAKEMCipherTest.java,38,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/RSATest.java,974,27,JCA Cipher,decrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/RSATest.java,929,27,RSA/NONE/OAEPWITHSHA1ANDMGF1PADDING,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/RSATest.java,850,21,RSA/NONE/OAEPPADDING,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/RSATest.java,206,22,RSA,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/RSATest.java,623,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SM9EncodingTest.java,910,27,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SM9EncodingTest.java,911,28,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SM9EncodingTest.java,177,27,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SerialisationTest.java,234,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SigTest.java,419,25,RSA/NONE/NOPADDING,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SignatureTest.java,197,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/SignatureTest.java,70,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/TestUtils.java,200,15,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ValidityModelTest.java,85,17,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ValidityModelTest.java,86,18,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/ValidityModelTest.java,87,15,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/WrapTest.java,31,30,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/XIESTest.java,196,15,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/jce/provider/test/XIESTest.java,197,15,JCA Cipher,decrypt,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/AIMerTest.java,371,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/AIMerTest.java,233,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/AIMerTest.java,156,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/AIMerTest.java,136,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/DeprecatedHashBasedKeyInterfaceTest.java,102,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/FaestTest.java,295,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/FalconTest.java,288,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/HQCKeyPairGeneratorTest.java,72,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/HaetaeTest.java,277,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLDSAKeyPairGeneratorTest.java,71,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLDSATest.java,608,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMKeyPairGeneratorTest.java,65,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMTest.java,627,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMTest.java,493,23,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMTest.java,431,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMTest.java,373,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MLKEMTest.java,339,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MQOMTest.java,283,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MayoKeyPairGeneratorTest.java,87,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/MayoTest.java,228,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/NTRUPlusTest.java,265,12,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/NamedKeyPairGeneratorTest.java,61,29,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/PQCDefaultRandomTest.java,138,16,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/PQCDefaultRandomTest.java,132,16,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/PQCDefaultRandomTest.java,71,12,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/ParameterSpecRoundTripTest.java,151,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/QRUOVTest.java,260,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SLHDSAKeyPairGeneratorTest.java,252,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SLHDSATest.java,196,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SQIsignTest.java,134,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SnovaTest.java,407,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/SnovaTest.java,356,21,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/java/org/bouncycastle/pqc/jcajce/provider/test/UOVTest.java,232,23,EC,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.11/org/bouncycastle/jcajce/provider/test/XDHKeyAgreementMRTest.java,80,26,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.11/org/bouncycastle/jcajce/provider/test/XDHKeyAgreementMRTest.java,81,26,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.11/org/bouncycastle/jcajce/provider/test/XDHKeyTest.java,259,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.15/org/bouncycastle/jcajce/provider/test/EdDSA15Test.java,246,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.1/org/bouncycastle/jce/provider/test/KeyStoreTest.java,49,35,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.1/org/bouncycastle/jce/provider/test/NetscapeCertRequestTest.java,68,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.1/org/bouncycastle/jce/provider/test/PKCS10CertRequestTest.java,40,25,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.1/org/bouncycastle/jce/provider/test/RSATest.java,96,26,RSA//NOPADDING,encrypt,True
+batch,bcgit__bc-java,prov/src/test/jdk1.1/org/bouncycastle/jce/provider/test/SignatureTest.java,64,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.4/org/bouncycastle/jce/provider/test/ECIESTest.java,359,15,JCA Cipher,encrypt,True
+batch,bcgit__bc-java,prov/src/test/jdk1.4/org/bouncycastle/jce/provider/test/ECIESTest.java,360,15,JCA Cipher,decrypt,True
+batch,bcgit__bc-java,prov/src/test/jdk1.4/org/bouncycastle/jce/provider/test/EdECTest.java,517,22,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.4/org/bouncycastle/jce/provider/test/EdECTest.java,518,22,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk1.4/org/bouncycastle/jce/provider/test/RSATest.java,129,22,RSA,encrypt,True
+batch,bcgit__bc-java,prov/src/test/jdk1.4/org/bouncycastle/jce/provider/test/RSATest.java,375,21,RSA,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk17/org/bouncycastle/pqc/jcajce/provider/test/NTRULPRimeKEM17Test.java,56,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk17/org/bouncycastle/pqc/jcajce/provider/test/NTRUPlusKEM17Test.java,376,24,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk17/org/bouncycastle/pqc/jcajce/provider/test/NTRUPlusKEM17Test.java,56,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk17/org/bouncycastle/pqc/jcajce/provider/test/SmaugTKEM17Test.java,375,24,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk17/org/bouncycastle/pqc/jcajce/provider/test/SmaugTKEM17Test.java,56,15,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,prov/src/test/jdk25/org/bouncycastle/pqc/jcajce/provider/test/PQCNamedKeyParamsMRTest.java,90,25,JCA KeyPairGenerator,generate,True
+batch,bcgit__bc-java,test/src/test/java/org/bouncycastle/test/est/TestCACertsFetch.java,1565,21,RSA,generate,True
+batch,bcgit__bc-java,test/src/test/java/org/bouncycastle/test/est/TestCACertsFetch.java,1469,21,RSA,generate,True
+batch,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/OcspStapleCacheTest.java,542,15,EC,generate,True
+batch,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/OcspStapleHttpFetcherTest.java,222,15,EC,generate,True
+batch,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/test/OcspStaplingTest.java,735,15,RSA,generate,True
+batch,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/test/TestUtils.java,325,15,EC,generate,True
+batch,bcgit__bc-java,tls/src/test/java/org/bouncycastle/jsse/provider/test/TestUtils.java,296,15,RSA,generate,True
+batch,bcgit__bc-java,tls/src/test/java/org/bouncycastle/tls/crypto/test/JcaTlsRSAPSSAltProviderTest.java,41,21,RSA,generate,True
+batch,bcgit__bc-java,tls/src/test/java/org/bouncycastle/tls/test/SM2Tls13Test.java,228,30,EC,generate,True
+batch,bcgit__bc-java,tls/src/test/java/org/bouncycastle/tls/test/SM2Tls13Test.java,179,30,EC,generate,True
+batch,bcgit__bc-java,tls/src/test/java/org/bouncycastle/tls/test/TestOCSPCertServer.java,91,23,RSA,generate,True
+batch,go-jose__go-jose,jose-util/generator/utils.go,52,14,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jose-util/generator/utils.go,57,15,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jose-util/generator/utils.go,80,15,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jose-util/generator/utils.go,85,15,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jose-util/generator/utils.go,90,15,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jwe_test.go,567,23,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jws_test.go,362,22,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jws_test.go,428,22,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jws_test.go,467,25,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jws_test.go,471,25,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jws_test.go,475,25,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jwt/builder_test.go,391,13,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,jwt/example_test.go,320,13,X.509 (Go stdlib),parse,True
+batch,go-jose__go-jose,shared.go,492,16,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,ecdsa_utils.go,27,21,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,ecdsa_utils.go,28,22,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,ecdsa_utils.go,54,21,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,ecdsa_utils.go,55,18,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,ed25519_utils.go,28,21,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,ed25519_utils.go,53,21,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,rsa_utils.go,27,21,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,rsa_utils.go,28,22,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,rsa_utils.go,63,21,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,rsa_utils.go,64,22,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,rsa_utils.go,90,21,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,rsa_utils.go,91,18,X.509 (Go stdlib),parse,True
+batch,golang-jwt__jwt,rsa_utils.go,94,23,X.509 (Go stdlib),parse,True
+batch,panva__jose,src/lib/key_management.ts,317,14,RSA-OAEP,decrypt,True
+batch,panva__jose,src/lib/key_management.ts,446,14,RSA-OAEP,encrypt,True
+batch,panva__jose,test-d/api.ts,46,9,Node crypto,parse,True
+batch,panva__jose,test/jwe/compact.encrypt.test.ts,14,12,RSA,generate,True
+batch,panva__jose,test/jwe/zip.test.ts,154,38,RSA,generate,True
+batch,panva__jose,test/jwe/zip.test.ts,164,25,RSA,encrypt,True
+batch,panva__jose,test/jwk/key_input.test.ts,234,59,Node crypto,parse,True
+batch,panva__jose,test/jwk/key_input.test.ts,239,74,Node crypto,parse,True
+batch,panva__jose,test/jwk/key_input.test.ts,342,38,EC,generate,True
+after,hashicorp__vault,builtin/credential/aws/path_config_certificate.go,165,20,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/credential/cert/backend_test.go,3943,19,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/database/rollback.go,240,13,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/acme_billing_test.go,338,18,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/cert_util.go,609,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/cert_util.go,611,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/cert_util.go,613,12,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/chain_test.go,323,13,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/export_crypto.go,212,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/export_crypto.go,409,18,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/integration_test.go,684,15,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/integration_test.go,691,17,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/ocsp/ocsp.go,603,25,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/ocsp/ocsp_test.go,124,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/ocsp/ocsp_test.go,339,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/ocsp/ocsp_test.go,345,19,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/ocsp/ocsp_test.go,351,29,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/parsing/certificate.go,45,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/parsing/certificate.go,63,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_acme_order.go,188,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_acme_order_test.go,519,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_acme_revoke.go,62,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_acme_test.go,1618,18,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_acme_test.go,1674,19,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_acme_test.go,1708,18,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_manage_issuers_test.go,400,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_manage_keys_test.go,193,13,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_manage_keys_test.go,231,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_revoke.go,375,30,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_revoke.go,622,15,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_secure_export_key_test.go,86,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/path_secure_export_key_test.go,461,19,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/test_helpers.go,148,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/test_helpers.go,250,17,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pki/test_helpers.go,254,18,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pkiext/pkiext_binary/acme_test.go,768,18,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pkiext/pkiext_binary/acme_test.go,1104,10,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/pkiext/test_helpers.go,57,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/transit/backend_test.go,2514,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/transit/backend_test.go,2847,26,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/transit/path_export_test.go,613,24,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,builtin/logical/transit/path_wrapping_key_test.go,50,19,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,command/client/agent/testing.go,38,13,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,command/server/healthcheck/pki.go,59,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,helper/forwarding/util.go,160,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,helper/pkcs7/pkcs7_test.go,276,27,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,helper/pkcs7/pkcs7_test.go,278,26,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,helper/pkcs7/sign_test.go,125,20,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,helper/pkcs7/x509_workaround_ce.go,15,8,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,http/handler.go,850,19,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,http/handler.go,858,19,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,physical/raft/streamlayer.go,229,21,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/cert_verification.go,39,15,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/cert_verification.go,77,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/helpers.go,243,25,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/helpers.go,249,26,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/helpers.go,256,25,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/helpers.go,319,33,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/helpers.go,573,19,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/helpers.go,574,19,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/helpers.go,1137,27,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/helpers.go,1542,27,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,241,28,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,254,22,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,273,21,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,430,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,436,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,442,15,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,465,11,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,505,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,508,23,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,511,25,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,600,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,606,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,612,18,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/types.go,619,18,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/x509verify/verify_test.go,594,8,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/x509verify/verify_test.go,699,15,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/certutil/x509verify/verify_test.go,1600,12,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/keysutil/policy.go,1803,20,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/keysutil/policy.go,1831,20,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/keysutil/policy.go,2593,26,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/keysutil/policy.go,2623,20,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/keysutil/policy_test.go,1170,20,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/keysutil/policy_test.go,1238,20,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/keysutil/policy_test.go,1315,20,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/keysutil/util.go,145,12,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/ldaputil/config.go,587,11,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/testcluster/docker/environment.go,310,16,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/testcluster/docker/environment.go,372,21,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/helper/tpm/attestation.go,570,14,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,sdk/plugin/pb/translation.go,852,8,X.509 (Go stdlib),parse,True
+after,hashicorp__vault,vault/cluster.go,152,14,X.509 (Go stdlib),parse,True
+extra,auth0__node-jwa,test/jwa.test.js,57,22,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,109,35,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,110,35,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,111,38,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,145,37,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,146,37,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,147,40,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,158,27,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,161,37,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,241,35,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,242,35,Node crypto,parse,False
+extra,auth0__node-jwa,test/jwa.test.js,243,38,Node crypto,parse,False
+extra,auth0__node-jwks-rsa,src/utils.js,44,24,jose,parse,False
+extra,auth0__node-jwks-rsa,tests/mocks/tokens.js,4,9,jsonwebtoken,sign,False
+extra,auth0__node-jwks-rsa,tests/mocks/tokens.js,8,9,jsonwebtoken,sign,False
+extra,golang__oauth2,internal/oauth2.go,25,19,X.509 (Go stdlib),parse,False
+extra,golang__oauth2,internal/oauth2.go,27,19,X.509 (Go stdlib),parse,False
+extra,google__go-tpm,examples/tpm-sign/verify.go,64,16,X.509 (Go stdlib),parse,False
+extra,google__go-tpm,examples/tpm2-ekcert/main.go,94,14,X.509 (Go stdlib),parse,False
+extra,google__go-tpm,legacy/tpm2/credactivation/credential_activation_test.go,77,17,X.509 (Go stdlib),parse,False
+extra,google__go-tpm,tpm/tpm_test.go,162,18,X.509 (Go stdlib),parse,False
+extra,google__tink,go/hybrid/subtle/elliptic_curves_test.go,507,14,X.509 (Go stdlib),parse,False
+extra,google__tink,java_src/src/main/java/com/google/crypto/tink/hybrid/subtle/RsaKemHybridDecrypt.java,70,26,RSA/ECB/NOPADDING,decrypt,False
+extra,google__tink,java_src/src/main/java/com/google/crypto/tink/hybrid/subtle/RsaKemHybridEncrypt.java,64,19,RSA/ECB/NOPADDING,encrypt,False
+extra,google__tink,java_src/src/main/java/com/google/crypto/tink/testing/TestUtil.java,476,22,EC,generate,False
+extra,google__tink,java_src/src/main/java/com/google/crypto/tink/testing/TestUtil.java,373,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/internal/LegacyKeyManagerImplTest.java,86,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/signature/EcdsaPrivateKeyTest.java,136,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/signature/EcdsaVerifyKeyManagerTest.java,196,24,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/signature/EcdsaVerifyKeyManagerTest.java,159,24,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/signature/KeyConversionTest.java,58,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaSignJceTest.java,152,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaSignJceTest.java,117,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaSignJceTest.java,100,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaSignJceTest.java,77,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaVerifyJceTest.java,315,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaVerifyJceTest.java,274,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaVerifyJceTest.java,248,24,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaVerifyJceTest.java,221,24,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/EcdsaVerifyJceTest.java,164,22,EC,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPkcs1SignJceTest.java,176,22,RSA,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPkcs1SignJceTest.java,142,22,RSA,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPkcs1SignJceTest.java,116,22,RSA,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPkcs1SignJceTest.java,93,22,RSA,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPssSignJceTest.java,159,22,RSA,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPssSignJceTest.java,127,22,RSA,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/RsaSsaPssSignJceTest.java,97,22,RSA,generate,False
+extra,google__tink,java_src/src/test/java/com/google/crypto/tink/subtle/SignatureThreadSafetyTest.java,226,22,EC,generate,False

@@ -1,0 +1,15 @@
+id,priority,status,feature,acceptance_criteria,batch,source_evidence,implementation_evidence,verification_evidence,owner
+S44-001,P0,proposed,Common file and call-span accounting,"All engines receive identical files; one-to-one operation matching; duplicates, failures and exclusions retained",,,,,unassigned
+S44-002,P0,proposed,Pinned source and environment snapshots,Include dirty/untracked implementation; no dependence on HEAD alone; clean replay before publication,,,,,unassigned
+S44-003,P0,source_confirmed,Random payload is not necessarily key transport,Paired key-material and non-key random payload tests; preserve uncertain purpose instead of unjustified advice,,Existing pilot diagnostic and resolver heuristic; confirm batch examples before changing,,,unassigned
+S44-004,P1,proposed,Broader Semgrep and CryptoScan comparison,Pin versions/rules; validate controls; preserve output; distinguish custom rules from product claims,,,,,unassigned
+S44-005,P1,proposed,Go baseline parity,Independent Go discovery baselines with explicit unsupported cells and matching accounting,,,,,unassigned
+S44-006,P1,proposed,Wrapper and imported-key identity coverage,Add only source-confirmed cases; scope-aware positive/negative regression tests,,,,,unassigned
+S44-007,P1,proposed,ECC and other primitive roles,Per-language support matrix; signatures distinct from agreement; hashes not mapped to KEM,,,,,unassigned
+S44-008,P0,proposed,Adjudicated gold and advice labels,Preserve A/B originals; resolve disagreements; independently label advice prerequisites and blockers,,,,,unassigned
+S44-009,P2,proposed,Bounded PQC interoperability,Specified ML-DSA and ML-KEM interfaces; cross-provider and negative application tests,,,,,unassigned
+S44-010,P0,proposed,Process-tree timeout and scan coverage gate,Kill complete engine process trees; fail incomplete scans; tests for partial output and missing engine,,,,,unassigned
+S44-011,P1,proposed,Java discovery and semantic mapping,"Resolve JCA/JCE, Bouncy Castle and wrappers with independently reviewed positive/negative fixtures",1-4,"User-authorized multilingual scope, 2026-11-02",,,unassigned
+S44-012,P1,proposed,JavaScript/TypeScript discovery and semantic mapping,"Separate WebCrypto/Node APIs and JOSE wrappers; validate imports, aliases and async call evidence",1-4,"User-authorized multilingual scope, 2026-11-02",,,unassigned
+S44-013,P1,proposed,Rust discovery and semantic mapping,"Resolve crate/import aliases, trait calls and wrappers within declared scope; preserve unresolved dispatch",1-4,"User-authorized multilingual scope, 2026-11-02",,,unassigned
+S44-014,P0,proposed,Multilingual baseline and denominator parity,Validate rule/engine language matrix; shared files and unsupported/parse-failure counts; report per-language results,1-4,"User-authorized multilingual scope, 2026-11-02",,,unassigned

@@ -1,0 +1,210 @@
+path,line,column,test_suffix,old,new,evidence,rule
+api/auth/cert/cert_test.go,312,16,True,unknown,certificate_identity,Line 312: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 308 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/aws/path_config_certificate.go,165,20,False,unknown,unknown,Line 165: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,106,16,True,unknown,certificate_identity,Line 106: x509.ParseCertificate via x509.CreateCertificate parent at line 135 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,509,16,True,unknown,certificate_identity,Line 509: x509.ParseCertificate via x509.CreateCertificate parent at line 541 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,774,16,True,unknown,certificate_identity,Line 774: x509.ParseCertificate via x509.CreateCertificate parent at line 839 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,844,20,True,unknown,certificate_identity,Line 844: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 839 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,1484,16,True,unknown,certificate_identity,Line 1484: x509.ParseCertificate via x509.CreateCertificate parent at line 1518 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,1522,20,True,unknown,certificate_identity,Line 1522: x509.ParseCertificate via certificate.SerialNumber at line 1563 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,1770,16,True,unknown,certificate_identity,Line 1770: x509.ParseCertificate via AddCert at line 1799 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,1991,16,True,unknown,certificate_identity,Line 1991: x509.ParseCertificate via AddCert at line 2020 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,2074,16,True,unknown,certificate_identity,Line 2074: x509.ParseCertificate via AddCert at line 2103 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,3943,19,True,unknown,unknown,Line 3943: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,3968,16,True,unknown,certificate_identity,Line 3968: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 3965 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,3996,16,True,unknown,certificate_identity,Line 3996: x509.ParseCertificate via x509.CreateCertificate parent at line 4035 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,4038,18,True,unknown,certificate_identity,Line 4038: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 4035 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/backend_test.go,4102,16,True,unknown,certificate_identity,Line 4102: x509.ParseCertificate via TLS leaf certificate at line 4138 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/path_crls_test.go,85,16,True,unknown,certificate_identity,Line 85: x509.ParseCertificate via x509.CreateCertificate parent at line 119 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/path_login.go,993,15,False,unknown,unknown,Line 993: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/path_login_test.go,622,18,True,unknown,certificate_identity,Line 622: x509.ParseCertificate via x509.CreateCertificate parent at line 634 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/path_login_test.go,636,23,True,unknown,certificate_identity,Line 636: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 627 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/path_login_test.go,705,18,True,unknown,certificate_identity,Line 705: x509.ParseCertificate via AddCert at line 711 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/path_login_test.go,707,26,True,unknown,certificate_identity,Line 707: x509.ParseCertificate via AddCert at line 712 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/path_login_test.go,787,18,True,unknown,certificate_identity,Line 787: x509.ParseCertificate via AddCert at line 793 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/credential/cert/path_login_test.go,789,26,True,unknown,certificate_identity,Line 789: x509.ParseCertificate via AddCert at line 794 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/database/rollback.go,240,13,False,unknown,unknown,Line 240: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_billing_test.go,338,18,True,unknown,unknown,Line 338: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_challenges_test.go,435,15,True,unknown,certificate_identity,Line 435: x509.ParseCertificate via X.509 certificate chain literal at line 440 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_challenges_test.go,471,19,True,unknown,certificate_identity,Line 471: x509.ParseCertificate via x509.CreateCertificate parent at line 504 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_challenges_test.go,506,15,True,unknown,certificate_identity,Line 506: x509.ParseCertificate via X.509 certificate chain literal at line 511 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_challenges_test.go,555,15,True,unknown,certificate_identity,Line 555: x509.ParseCertificate via X.509 certificate chain literal at line 560 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_challenges_test.go,604,15,True,unknown,certificate_identity,Line 604: x509.ParseCertificate via X.509 certificate chain literal at line 609 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_challenges_test.go,654,15,True,unknown,certificate_identity,Line 654: x509.ParseCertificate via X.509 certificate chain literal at line 659 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_challenges_test.go,699,15,True,unknown,certificate_identity,Line 699: x509.ParseCertificate via X.509 certificate chain literal at line 704 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_challenges_test.go,732,15,True,unknown,certificate_identity,Line 732: x509.ParseCertificate via X.509 certificate chain literal at line 737 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/acme_challenges_test.go,768,19,True,unknown,certificate_identity,Line 768: x509.ParseCertificate via X.509 certificate chain literal at line 773 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/backend_test.go,3103,17,True,unknown,certificate_identity,Line 3103: x509.ParseCertificate via certificate.Subject at line 3113 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/backend_test.go,3301,13,True,unknown,certificate_identity,Line 3301: x509.ParseCertificate via certificate.IPAddresses at line 3305 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/backend_test.go,3389,13,True,unknown,certificate_identity,Line 3389: x509.ParseCertificate via certificate.IPAddresses at line 3393 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/backend_test.go,3419,13,True,unknown,certificate_identity,Line 3419: x509.ParseCertificate via certificate.IPAddresses at line 3423 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/backend_test.go,3455,13,True,unknown,certificate_identity,Line 3455: x509.ParseCertificate via certificate.IPAddresses at line 3459 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/backend_test.go,3558,13,True,unknown,certificate_identity,Line 3558: x509.ParseCertificate via certificate.Subject at line 3562 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/backend_test.go,3579,13,True,unknown,certificate_identity,Line 3579: x509.ParseCertificate via certificate.Subject at line 3583 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/backend_test.go,3666,14,True,unknown,certificate_identity,Line 3666: x509.ParseCertificate via certificate.URIs at line 3674 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/backend_test.go,8150,14,True,unknown,certificate_identity,Line 8150: x509.ParseCertificate via certificate.Extensions at line 8155 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/cert_util.go,609,16,False,unknown,unknown,Line 609: x509.ParsePKCS1PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/cert_util.go,611,16,False,unknown,unknown,Line 611: x509.ParseECPrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/cert_util.go,613,12,False,unknown,unknown,Line 613: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/chain_test.go,323,13,True,unknown,unknown,Line 323: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/crl_util.go,951,14,False,unknown,unknown,Line 951: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/crl_util.go,1919,22,False,unknown,certificate_identity,Line 1919: x509.ParseCertificate via certificate DER equality at line 1941 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/export_crypto.go,212,14,False,unknown,unknown,Line 212: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/export_crypto.go,409,18,False,unknown,unknown,Line 409: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/export_crypto.go,427,18,False,unknown,unknown,Line 427: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/export_crypto.go,440,26,False,unknown,unknown,Line 440: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/integration_test.go,554,14,True,unknown,certificate_identity,Line 554: x509.ParseCertificate via certificate.CRLDistributionPoints at line 557 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/integration_test.go,684,15,True,unknown,unknown,Line 684: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/integration_test.go,691,17,True,unknown,unknown,Line 691: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/ocsp/ocsp.go,603,25,False,unknown,unknown,Line 603: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/ocsp/ocsp_test.go,124,16,True,unknown,unknown,Line 124: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/ocsp/ocsp_test.go,137,14,True,unknown,certificate_identity,Line 137: x509.ParseCertificate via certificate.SerialNumber at line 192 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/ocsp/ocsp_test.go,143,16,True,unknown,certificate_identity,Line 143: x509.ParseCertificate via certificate.RawSubject at line 181 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/ocsp/ocsp_test.go,333,14,True,unknown,certificate_identity,Line 333: x509.ParseCertificate via certificate.SerialNumber at line 369 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/ocsp/ocsp_test.go,339,16,True,unknown,unknown,Line 339: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/ocsp/ocsp_test.go,345,19,True,unknown,unknown,Line 345: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/ocsp/ocsp_test.go,351,29,True,unknown,unknown,Line 351: x509.ParsePKCS1PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/parsing/certificate.go,45,14,False,unknown,unknown,Line 45: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/parsing/certificate.go,63,14,False,unknown,unknown,Line 63: x509.ParseCertificates resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_order.go,188,14,False,unknown,unknown,Line 188: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_order_test.go,519,14,True,unknown,unknown,Line 519: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_revoke.go,62,14,False,unknown,unknown,Line 62: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_test.go,870,18,True,unknown,certificate_identity,Line 870: x509.ParseCertificate via certificate.NotAfter at line 873 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_test.go,940,18,True,unknown,certificate_identity,Line 940: x509.ParseCertificate via certificate.ExtKeyUsage at line 943 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_test.go,968,17,True,unknown,certificate_identity,Line 968: x509.ParseCertificate via certificate.ExtKeyUsage at line 971 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_test.go,1224,18,True,unknown,certificate_identity,Line 1224: x509.ParseCertificate via certificate.Extensions at line 1228 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_test.go,1470,18,True,unknown,certificate_identity,Line 1470: x509.ParseCertificate via certificate.CheckSignatureFrom at line 1478 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_test.go,1618,18,True,unknown,unknown,Line 1618: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_test.go,1674,19,True,unknown,unknown,Line 1674: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_acme_test.go,1708,18,True,unknown,unknown,Line 1708: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_intermediate_test.go,240,22,True,unknown,unknown,Line 240: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_issue_sign_test.go,142,18,True,unknown,unknown,Line 142: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_manage_issuers.go,673,22,False,unknown,certificate_identity,Line 673: x509.ParseCertificate via certificate DER equality at line 683 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_manage_issuers_test.go,400,16,True,unknown,unknown,Line 400: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_manage_keys_test.go,193,13,True,unknown,unknown,Line 193: x509.ParseECPrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_manage_keys_test.go,231,14,True,unknown,unknown,Line 231: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_revoke.go,345,23,False,unknown,certificate_identity,Line 345: x509.ParseCertificate via certificate.CheckSignatureFrom at line 415 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_revoke.go,375,30,False,unknown,unknown,Line 375: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_revoke.go,622,15,False,unknown,unknown,Line 622: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_roles_test.go,1174,21,True,unknown,certificate_identity,Line 1174: x509.ParseCertificate via certificate.Policies at line 1178 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_roles_test.go,1188,21,True,unknown,certificate_identity,Line 1188: x509.ParseCertificate via certificate.Extensions at line 1192 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_root_test.go,207,14,True,unknown,certificate_identity,Line 207: x509.ParseCertificate via certificate.IsCA at line 211 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_secure_export_key_test.go,86,16,True,unknown,unknown,Line 86: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_secure_export_key_test.go,461,19,True,unknown,unknown,Line 461: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_tidy.go,892,15,False,unknown,certificate_identity,Line 892: x509.ParseCertificate via certificate.NotAfter at line 897 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_tidy.go,980,22,False,unknown,certificate_identity,Line 980: x509.ParseCertificate via certificate.NotAfter at line 1005 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/path_tidy_test.go,944,18,True,unknown,certificate_identity,Line 944: x509.ParseCertificate via certificate.NotAfter at line 977 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/periodic.go,321,14,False,unknown,certificate_identity,Line 321: x509.ParseCertificate via certificate.NotAfter at line 339 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/secret_certs.go,74,14,False,unknown,certificate_identity,Line 74: x509.ParseCertificate via certificate.IsCA at line 80 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/test_helpers.go,148,14,False,unknown,unknown,Line 148: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/test_helpers.go,250,17,False,unknown,unknown,Line 250: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/test_helpers.go,254,18,False,unknown,unknown,Line 254: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/test_helpers.go,259,15,False,unknown,unknown,Line 259: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/test_helpers.go,287,15,False,unknown,unknown,Line 287: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pki/test_helpers.go,313,14,False,unknown,certificate_identity,Line 313: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 309 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pkiext/pkcs12_openssl_validator_test.go,376,16,True,unknown,certificate_identity,Line 376: x509.ParseCertificate via x509.CreateCertificate parent at line 400 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pkiext/pkcs12_openssl_validator_test.go,405,18,True,unknown,certificate_identity,Line 405: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 400 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pkiext/pkiext_binary/acme_test.go,768,18,True,unknown,unknown,Line 768: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pkiext/pkiext_binary/acme_test.go,1104,10,True,unknown,unknown,Line 1104: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/pkiext/test_helpers.go,57,14,False,unknown,unknown,Line 57: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/backend_test.go,2514,16,True,unknown,unknown,Line 2514: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/backend_test.go,2557,18,True,unknown,certificate_identity,Line 2557: x509.ParseCertificate via CheckSignatureFrom at line 2573 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/backend_test.go,2571,18,True,unknown,certificate_identity,Line 2571: x509.ParseCertificate via certificate.CheckSignatureFrom at line 2573 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/backend_test.go,2847,26,True,unknown,unknown,Line 2847: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/path_certificates.go,312,15,False,unknown,unknown,Line 312: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/path_certificates_test.go,216,18,True,unknown,certificate_identity,Line 216: x509.ParseCertificate via CheckSignatureFrom at line 245 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/path_certificates_test.go,242,18,True,unknown,certificate_identity,Line 242: x509.ParseCertificate via certificate.CheckSignatureFrom at line 245 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/path_certificates_test.go,348,18,True,unknown,certificate_identity,Line 348: x509.ParseCertificate via CheckSignatureFrom at line 391 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/path_certificates_test.go,388,18,True,unknown,certificate_identity,Line 388: x509.ParseCertificate via certificate.CheckSignatureFrom at line 391 resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/path_export_test.go,613,24,True,unknown,unknown,Line 613: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+builtin/logical/transit/path_wrapping_key_test.go,50,19,True,unknown,unknown,Line 50: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+command/client/agent/testing.go,38,13,False,unknown,unknown,Line 38: x509.ParseECPrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+command/client/tpm_inspect.go,79,20,False,unknown,certificate_identity,Line 79: x509.ParseCertificate via certificate.Subject at line 88 resolves to crypto/x509.,ABSTAIN-NO-RULE
+command/client/tpm_reattest.go,163,14,False,unknown,certificate_identity,Line 163: x509.ParseCertificate via certificate.Subject at line 169 resolves to crypto/x509.,ABSTAIN-NO-RULE
+command/client/tpm_reattest.go,204,14,False,unknown,certificate_identity,Line 204: x509.ParseCertificate via certificate.Extensions at line 209 resolves to crypto/x509.,ABSTAIN-NO-RULE
+command/server/healthcheck/pki.go,59,14,False,unknown,unknown,Line 59: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+command/server/pki_issue_intermediate_test.go,260,14,True,unknown,certificate_identity,Line 260: x509.ParseCertificate via certificate.Subject at line 262 resolves to crypto/x509.,ABSTAIN-NO-RULE
+command/server/pki_reissue_intermediate_test.go,262,14,True,unknown,certificate_identity,Line 262: x509.ParseCertificate via certificate.Subject at line 264 resolves to crypto/x509.,ABSTAIN-NO-RULE
+command/server/transit_import_key.go,208,19,False,unknown,unknown,Line 208: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+helper/forwarding/util.go,160,16,False,unknown,unknown,Line 160: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+helper/pkcs7/pkcs7_test.go,246,14,True,unknown,unknown,Line 246: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+helper/pkcs7/pkcs7_test.go,276,27,True,unknown,unknown,Line 276: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+helper/pkcs7/pkcs7_test.go,278,26,True,unknown,unknown,Line 278: x509.ParsePKCS1PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+helper/pkcs7/sign_test.go,125,20,True,unknown,unknown,Line 125: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+helper/pkcs7/x509_workaround_ce.go,15,8,False,unknown,unknown,Line 15: x509.ParseCertificates resolves to crypto/x509.,ABSTAIN-NO-RULE
+helper/testhelpers/pki/pkihelper.go,100,14,False,unknown,certificate_identity,Line 100: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 96 resolves to crypto/x509.,ABSTAIN-NO-RULE
+helper/testhelpers/pki/pkihelper.go,191,16,False,unknown,certificate_identity,Line 191: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 187 resolves to crypto/x509.,ABSTAIN-NO-RULE
+http/handler.go,850,19,False,unknown,unknown,Line 850: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+http/handler.go,858,19,False,unknown,unknown,Line 858: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+physical/raft/streamlayer.go,229,21,False,unknown,unknown,Line 229: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+plugins/database/cassandra/tls.go,57,16,False,unknown,certificate_identity,Line 57: x509.ParseCertificate via certificate.IsCA at line 61 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification.go,39,15,False,unknown,unknown,Line 39: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification.go,77,14,False,unknown,unknown,Line 77: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification_test.go,44,18,True,unknown,certificate_identity,Line 44: x509.ParseCertificate via x509.CreateCertificate parent at line 60 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification_test.go,62,26,True,unknown,certificate_identity,Line 62: x509.ParseCertificate via x509.CreateCertificate parent at line 78 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification_test.go,212,18,True,unknown,certificate_identity,Line 212: x509.ParseCertificate via x509.CreateCertificate parent at line 226 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification_test.go,228,17,True,unknown,certificate_identity,Line 228: x509.ParseCertificate via x509.CreateCertificate parent at line 242 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification_test.go,244,20,True,unknown,certificate_identity,Line 244: x509.ParseCertificate via x509.CreateCertificate parent at line 257 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification_test.go,302,18,True,unknown,certificate_identity,Line 302: x509.ParseCertificate via x509.CreateCertificate parent at line 316 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification_test.go,358,18,True,unknown,certificate_identity,Line 358: x509.ParseCertificate via x509.CreateCertificate parent at line 378 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/cert_verification_test.go,420,18,True,unknown,certificate_identity,Line 420: x509.ParseCertificate via x509.CreateCertificate parent at line 437 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/certutil_test.go,696,16,True,unknown,certificate_identity,Line 696: x509.ParseCertificate via x509.CreateCertificate parent at line 727 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/certutil_test.go,731,17,True,unknown,certificate_identity,Line 731: x509.ParseCertificate via x509.CreateCertificate parent at line 781 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/certutil_test.go,1184,16,True,unknown,certificate_identity,Line 1184: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 1180 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/certutil_test.go,1280,16,True,unknown,certificate_identity,Line 1280: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 1276 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/helpers.go,243,25,False,unknown,unknown,Line 243: x509.ParseECPrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/helpers.go,249,26,False,unknown,unknown,Line 249: x509.ParsePKCS1PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/helpers.go,256,25,False,unknown,unknown,Line 256: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/helpers.go,319,33,False,unknown,unknown,Line 319: x509.ParseCertificates resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/helpers.go,573,19,False,unknown,unknown,Line 573: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/helpers.go,574,19,False,unknown,unknown,Line 574: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/helpers.go,1137,27,False,unknown,unknown,Line 1137: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/helpers.go,1542,27,False,unknown,unknown,Line 1542: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/helpers.go,1584,15,False,unknown,unknown,Line 1584: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,241,28,False,unknown,unknown,Line 241: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,254,22,False,unknown,unknown,Line 254: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,273,21,False,unknown,unknown,Line 273: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,430,16,False,unknown,unknown,Line 430: x509.ParseECPrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,436,16,False,unknown,unknown,Line 436: x509.ParsePKCS1PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,442,15,False,unknown,unknown,Line 442: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,465,11,False,unknown,unknown,Line 465: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,505,16,False,unknown,unknown,Line 505: x509.ParseECPrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,508,23,False,unknown,unknown,Line 508: x509.ParsePKCS1PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,511,25,False,unknown,unknown,Line 511: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,600,16,False,unknown,unknown,Line 600: x509.ParseECPrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,606,16,False,unknown,unknown,Line 606: x509.ParsePKCS1PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,612,18,False,unknown,unknown,Line 612: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/types.go,619,18,False,unknown,unknown,Line 619: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/x509verify/verify_test.go,594,8,True,unknown,unknown,Line 594: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/x509verify/verify_test.go,699,15,True,unknown,unknown,Line 699: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/x509verify/verify_test.go,1600,12,True,unknown,unknown,Line 1600: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/certutil/x509verify/verify_test.go,1837,14,True,unknown,certificate_identity,Line 1837: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 1833 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/keysutil/policy.go,1803,20,False,unknown,unknown,Line 1803: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/keysutil/policy.go,1831,20,False,unknown,unknown,Line 1831: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/keysutil/policy.go,2593,26,False,unknown,unknown,Line 2593: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/keysutil/policy.go,2623,20,False,unknown,unknown,Line 2623: x509.ParsePKIXPublicKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/keysutil/policy_test.go,1170,20,True,unknown,unknown,Line 1170: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/keysutil/policy_test.go,1238,20,True,unknown,unknown,Line 1238: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/keysutil/policy_test.go,1315,20,True,unknown,unknown,Line 1315: x509.ParsePKCS8PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/keysutil/util.go,145,12,False,unknown,unknown,Line 145: x509.ParsePKCS1PrivateKey resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/ldaputil/config.go,587,11,False,unknown,unknown,Line 587: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/ocsp/ocsp_test.go,566,16,True,unknown,certificate_identity,Line 566: x509.ParseCertificate via x509.CreateCertificate parent at line 581 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/ocsp/ocsp_test.go,584,18,True,unknown,certificate_identity,Line 584: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 581 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/ocsp/ocsp_test.go,984,16,True,unknown,certificate_identity,Line 984: x509.ParseCertificate via x509.CreateCertificate parent at line 1000 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/ocsp/ocsp_test.go,1003,17,True,unknown,certificate_identity,Line 1003: x509.ParseCertificate via x509.CreateCertificate parent at line 1018 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/ocsp/ocsp_test.go,1021,18,True,unknown,certificate_identity,Line 1021: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 1018 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/pluginutil/tls.go,66,20,False,unknown,certificate_identity,Line 66: x509.ParseCertificate via TLS leaf certificate at line 74 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/testcluster/docker/environment.go,310,16,False,unknown,unknown,Line 310: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/testcluster/docker/environment.go,372,21,False,unknown,unknown,Line 372: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/tpm/attestation.go,356,14,False,unknown,certificate_identity,Line 356: x509.ParseCertificate via certificate.NotBefore at line 367 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/tpm/attestation.go,570,14,False,unknown,unknown,Line 570: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/helper/tpm/tlsconfig.go,31,14,False,unknown,certificate_identity,Line 31: x509.ParseCertificate via TLS leaf certificate at line 45 resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/plugin/pb/translation.go,852,8,False,unknown,unknown,Line 852: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+sdk/plugin/pb/translation_test.go,350,14,True,unknown,certificate_identity,Line 350: x509.ParseCertificate via X.509 certificate chain literal at line 355 resolves to crypto/x509.,ABSTAIN-NO-RULE
+vault/cert_count/cert_count_manager_test.go,44,14,True,unknown,certificate_identity,Line 44: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 41 resolves to crypto/x509.,ABSTAIN-NO-RULE
+vault/cluster.go,152,14,False,unknown,unknown,Line 152: x509.ParseCertificate resolves to crypto/x509.,ABSTAIN-NO-RULE
+vault/cluster.go,270,22,False,unknown,certificate_identity,Line 270: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 264 resolves to crypto/x509.,ABSTAIN-NO-RULE
+vault/diagnose/tls_verification.go,160,15,False,unknown,certificate_identity,Line 160: x509.ParseCertificate via certificate.IsCA at line 166 resolves to crypto/x509.,ABSTAIN-NO-RULE
+vault/external_tests/exactdeny/case_insensitive_bypass_test.go,117,16,True,unknown,certificate_identity,Line 117: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 113 resolves to crypto/x509.,ABSTAIN-NO-RULE
+vault/testing.go,1284,16,False,unknown,certificate_identity,Line 1284: x509.ParseCertificate via x509.CreateCertificate parent at line 1370 resolves to crypto/x509.,ABSTAIN-NO-RULE
+vault/testing.go,1374,15,False,unknown,certificate_identity,Line 1374: x509.ParseCertificate via certificate issuance from x509.CreateCertificate at line 1370 resolves to crypto/x509.,ABSTAIN-NO-RULE

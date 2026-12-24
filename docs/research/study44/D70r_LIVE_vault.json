@@ -1,0 +1,19 @@
+{
+  "scan": 27,
+  "repository": "hashicorp__vault",
+  "coverage": {
+    "linked": 219,
+    "candidates": 16,
+    "inventory": 555,
+    "configurations": 0,
+    "answered": 122
+  },
+  "records": 790,
+  "files": 4993,
+  "status": "COMPLETE",
+  "missing": 0,
+  "extra": 0,
+  "snapshot_sha256": "ebd00d084d3fa259a728f041abe992c5e753745a55c95af0078cce6f3ea37506",
+  "analyzer_tree_sha256": "a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d",
+  "source_commit": "1dbd3f21bceca24be1b451bdc071e2d8711686a3"
+}

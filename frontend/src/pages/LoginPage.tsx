@@ -1,70 +1,10 @@
-import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { ShieldCheck } from 'lucide-react';
-import { login } from '@/api/auth';
-
+import { useState, FormEvent } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import { ArrowLeft, ArrowUpRight, Layers } from 'lucide-react';
+import { login, register } from '@/api/auth';
 export default function LoginPage() {
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
-  const [error, setError] = useState('');
-  const navigate = useNavigate();
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    try {
-      const res = await login(email, password);
-      localStorage.setItem('token', res.token);
-      navigate('/');
-    } catch (err) {
-      setError('Invalid credentials');
-    }
-  };
-
-  return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-950 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPbkVzIj48cGF0aCBkPSJNMCA0MGw0MC00MCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjEiIGZpbGw9Im5vbmUiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjZ3JpZCkiLz48L3N2Zz4=')] opacity-20 pointer-events-none"></div>
-      <div className="z-10 w-full max-w-md p-8 bg-gray-900 border border-gray-800 rounded-xl shadow-2xl">
-        <div className="flex flex-col items-center mb-8">
-          <ShieldCheck className="w-12 h-12 text-blue-500 mb-4" />
-          <h1 className="text-2xl font-bold text-gray-100">PQMigrate</h1>
-          <p className="text-sm text-gray-400 mt-1">Post-Quantum Migration Dashboard</p>
-        </div>
-        
-        {error && (
-          <div className="mb-4 p-3 bg-red-900/50 border border-red-500 rounded text-red-200 text-sm text-center">
-            {error}
-          </div>
-        )}
-        
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <div>
-            <label className="block text-sm font-medium text-gray-300 mb-1">Email</label>
-            <input 
-              type="email" 
-              required
-              className="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-gray-100"
-              value={email}
-              onChange={e => setEmail(e.target.value)}
-            />
-          </div>
-          <div>
-            <label className="block text-sm font-medium text-gray-300 mb-1">Password</label>
-            <input 
-              type="password" 
-              required
-              className="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-gray-100"
-              value={password}
-              onChange={e => setPassword(e.target.value)}
-            />
-          </div>
-          <button 
-            type="submit"
-            className="w-full py-2 px-4 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors"
-          >
-            Sign In
-          </button>
-        </form>
-      </div>
-    </div>
-  );
+  const [email,setEmail]=useState('');const [password,setPassword]=useState('');const [creating,setCreating]=useState(false);
+  const [error,setError]=useState('');const [busy,setBusy]=useState(false);const navigate=useNavigate();
+  async function submit(e:FormEvent){e.preventDefault();setBusy(true);setError('');try{const result=await(creating?register(email,password):login(email,password));localStorage.setItem('token',result.token);navigate('/overview');}catch{setError(creating?'Use a valid email and a password of 12–64 characters. The account may already exist.':'Sign-in was unsuccessful. Check your credentials and try again.');}finally{setBusy(false);}}
+  return <div className="workspace min-h-screen grid place-items-center bg-gray-950 px-6 py-16"><div className="w-full max-w-md"><Link to="/" className="text-xs text-gray-400 inline-flex gap-2 items-center mb-12"><ArrowLeft size={13}/>Back to introduction</Link><div className="border border-gray-800 bg-gray-900 p-9 shadow-sm"><Layers size={27} className="text-cyan-400 mb-7"/><p className="eyebrow">PQMigrate / Workspace access</p><h1 className="text-3xl mt-3 mb-3">{creating?'Create an account':'Welcome back.'}</h1><p className="text-sm text-gray-400 leading-relaxed mb-8">Access your analyses, inspect source evidence and review migration recommendations.</p>{error&&<p role="alert" className="border border-red-900 bg-red-950 text-red-300 p-3 text-xs mb-5">{error}</p>}<form onSubmit={submit} className="space-y-5"><div><label htmlFor="email" className="block text-xs text-gray-300 mb-2">Email address</label><input id="email" type="email" autoComplete="email" required value={email} onChange={e=>setEmail(e.target.value)} className="w-full border border-gray-700 bg-white p-3 text-sm"/></div><div><label htmlFor="password" className="block text-xs text-gray-300 mb-2">Password</label><input id="password" type="password" autoComplete={creating?'new-password':'current-password'} minLength={creating?12:undefined} maxLength={64} required value={password} onChange={e=>setPassword(e.target.value)} className="w-full border border-gray-700 bg-white p-3 text-sm"/></div><button disabled={busy} className="w-full flex justify-between items-center px-4 py-3 bg-cyan-500 text-white text-xs disabled:opacity-50">{busy?'Please wait…':creating?'Create account':'Sign in'}<ArrowUpRight size={15}/></button></form><button onClick={()=>{setCreating(!creating);setError('');}} className="text-xs text-cyan-400 mt-6">{creating?'Already registered? Sign in':'Create a local review account'}</button></div><p className="text-xs text-gray-500 mt-5 text-center">Source evidence. Versioned decisions. Human review.</p></div></div>;
 }

@@ -1,0 +1,13 @@
+services:
+  api:
+    environment:
+      LIVE_REGISTRATION_ENABLED: "false"
+      LIVE_PRIVATE_ONLY: "true"
+    volumes:
+      - ${PRIVATE_CATALOG_FILE:?Set PRIVATE_CATALOG_FILE}:/app/deployment/targets.json:ro
+  worker:
+    environment:
+      PRIVATE_ONLY: "true"
+    volumes:
+      - ${PRIVATE_CATALOG_FILE:?Set PRIVATE_CATALOG_FILE}:/app/deployment/targets.json:ro
+      - ${PRIVATE_CHECKOUT_DIR:?Set PRIVATE_CHECKOUT_DIR}:/sources/private:ro

@@ -87,4 +87,4 @@ Known issues identified in D0 audit:
            Fix: Needs coverage/skip ledger in output schema
 
 
-Full audit saved → /home/ratneshp0411/pqc_migration_tool/tests/../docs/scan-logs/registry-audit-full.json
+Full audit saved → /home/user/pqc_migration_tool/tests/../docs/scan-logs/registry-audit-full.json

@@ -1,0 +1,74 @@
+[
+  [
+    "item001/fixture.rs",
+    "missing call"
+  ],
+  [
+    "item010/fixture.java",
+    "missing call"
+  ],
+  [
+    "item012/fixture.java",
+    "missing call"
+  ],
+  [
+    "item015/fixture.java",
+    "missing call"
+  ],
+  [
+    "item017/fixture.java",
+    "missing call"
+  ],
+  [
+    "item019/fixture.java",
+    "missing call"
+  ],
+  [
+    "item020/fixture.java",
+    "missing call"
+  ],
+  [
+    "item021/fixture.java",
+    "missing call"
+  ],
+  [
+    "item029/fixture.js",
+    "missing call"
+  ],
+  [
+    "item030/fixture.js",
+    "missing call"
+  ],
+  [
+    "item031/fixture.go",
+    "excess role answer"
+  ],
+  [
+    "item032/fixture.java",
+    "missing call"
+  ],
+  [
+    "item033/fixture.js",
+    "missing call"
+  ],
+  [
+    "item038/fixture.js",
+    "missing call"
+  ],
+  [
+    "item039/fixture.rs",
+    "missing call"
+  ],
+  [
+    "item040/fixture.java",
+    "missing call"
+  ],
+  [
+    "item045/fixture.rs",
+    "missing call"
+  ],
+  [
+    "item046/fixture.java",
+    "missing call"
+  ]
+]

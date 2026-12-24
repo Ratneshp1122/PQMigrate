@@ -1,0 +1,13 @@
+**
+!__init__.py
+!requirements.txt
+!scanner/**
+!resolver/**
+!mapper/**
+!risk/**
+!report/**
+!schema/**
+!exporters/**
+!knowledge/**
+!worker/**
+**/__pycache__

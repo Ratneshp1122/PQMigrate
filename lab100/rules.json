@@ -1,0 +1,74 @@
+{
+  "version": "1.0.0",
+  "rules": [
+    {
+      "sources": [
+        "RSA",
+        "ECDSA"
+      ],
+      "role": "signature",
+      "target": "ML-DSA-65",
+      "spec": "https://doi.org/10.6028/NIST.FIPS.204",
+      "fixture": true,
+      "providers": [
+        "OpenSSL 3.6.2",
+        "pqcrypto 1.0.0"
+      ],
+      "deprecation": "Check relying party policy before retiring classical keys",
+      "constraint": "Local detached signature or standalone KEM only. No wire protocol approval."
+    },
+    {
+      "sources": [
+        "ECDH",
+        "DH"
+      ],
+      "role": "key_establishment",
+      "target": "ML-KEM-768",
+      "spec": "https://doi.org/10.6028/NIST.FIPS.203",
+      "fixture": true,
+      "providers": [
+        "OpenSSL 3.6.2",
+        "pqcrypto 1.0.0"
+      ],
+      "deprecation": "Check relying party policy before retiring classical keys",
+      "constraint": "Local detached signature or standalone KEM only. No wire protocol approval."
+    },
+    {
+      "sources": [
+        "RSA"
+      ],
+      "role": "key_transport",
+      "target": "protocol redesign",
+      "spec": "https://doi.org/10.6028/NIST.FIPS.203",
+      "fixture": false,
+      "providers": [],
+      "deprecation": "Check relying party policy before retiring classical keys",
+      "constraint": "Local detached signature or standalone KEM only. No wire protocol approval."
+    },
+    {
+      "sources": [
+        "RSA",
+        "ECDSA"
+      ],
+      "role": "stateless_hash_signature",
+      "target": "SLH-DSA",
+      "spec": "https://doi.org/10.6028/NIST.FIPS.205",
+      "fixture": false,
+      "providers": [],
+      "deprecation": "Check relying party policy before retiring classical keys",
+      "constraint": "Local detached signature or standalone KEM only. No wire protocol approval."
+    },
+    {
+      "sources": [
+        "TLS"
+      ],
+      "role": "protocol",
+      "target": "hybrid negotiation",
+      "spec": "https://doi.org/10.6028/NIST.FIPS.203",
+      "fixture": false,
+      "providers": [],
+      "deprecation": "Check relying party policy before retiring classical keys",
+      "constraint": "Require a negotiated group specification and peer tests. FIPS 203 alone does not specify TLS."
+    }
+  ]
+}

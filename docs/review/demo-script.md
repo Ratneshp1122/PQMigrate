@@ -3,7 +3,7 @@
 ## Pre-demo setup
 
 ```bash
-cd /home/ratneshp0411/pqc_migration_tool
+cd "$(dirname "$0")"
 git status --short --branch
 git rev-parse --short HEAD
 ```
@@ -51,7 +51,7 @@ Then expand `decision_trace`: follow the five ordered stages from the source spa
 ## 6:45–7:25 — Negative evidence
 
 ```bash
-cd /home/ratneshp0411
+cd /home/user
 python3 -m pytest -q pqc_migration_tool/tests/test_context_inference.py
 ```
 

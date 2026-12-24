@@ -1,0 +1,48 @@
+{
+  "engine": "a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d",
+  "groups": {
+    "batch": {
+      "scopes": 11,
+      "operations": 2053,
+      "errors": 0,
+      "recoveries": 2,
+      "unanswered": 309,
+      "gains": 94,
+      "preserved_answers": 1650
+    },
+    "after": {
+      "scopes": 9,
+      "operations": 225,
+      "errors": 0,
+      "recoveries": 10,
+      "preserved_answers": 120,
+      "unanswered": 97,
+      "gains": 8
+    },
+    "extra": {
+      "scopes": 34,
+      "operations": 95,
+      "errors": 23,
+      "recoveries": 0,
+      "unanswered": 48,
+      "preserved_answers": 47
+    }
+  },
+  "extra": {
+    "failure": 3,
+    "complete": 24,
+    "partial": 10
+  },
+  "failures": {
+    "apple__swift-crypto": "file > 2 MB",
+    "Cyan4973__xxHash": "file > 2 MB",
+    "jedisct1__libsodium": "file > 2 MB"
+  },
+  "new_roles": {
+    "mac": 4,
+    "signature": 15,
+    "key_establishment": 13,
+    "certificate_identity": 64,
+    "key_transport": 6
+  }
+}

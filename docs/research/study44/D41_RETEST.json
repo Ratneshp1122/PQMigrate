@@ -1,0 +1,40 @@
+[
+  {
+    "repo": "hashicorp__vault",
+    "files": [
+      {
+        "path": "ui/app/components/secret-create-or-update.js",
+        "sha256": "0016130e6ce9b07a41d07c6e0ece2f1500c59b250cff276cb177ceb4816f41b7",
+        "bytes": 6877
+      }
+    ],
+    "errors": [],
+    "recoveries": [
+      {
+        "line": 141,
+        "reason": "parenthesized decorator",
+        "path": "ui/app/components/secret-create-or-update.js"
+      }
+    ],
+    "findings": 0
+  },
+  {
+    "repo": "Ratneshp1122__BWF-Web-Dashboard",
+    "files": [
+      {
+        "path": "app/warden/staff/page.tsx",
+        "sha256": "266120265a88994e758b171691f84eeec5f8c836541747225b1cbcf7099f3aa0",
+        "bytes": 32817
+      }
+    ],
+    "errors": [],
+    "recoveries": [
+      {
+        "line": 199,
+        "reason": "JSX literal ampersand",
+        "path": "app/warden/staff/page.tsx"
+      }
+    ],
+    "findings": 0
+  }
+]

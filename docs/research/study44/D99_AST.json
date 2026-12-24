@@ -1,0 +1,150 @@
+{
+  "version": "0.51.4",
+  "rule": "(?i)\\b(sign|verify|encrypt|decrypt|generate_key|generateKeyPair|getInstance|createSign|createVerify|createHash|createHmac|sha256|sha512|SignPSS|VerifyPSS|GenerateKey|SignPKCS1v15|VerifyPKCS1v15|NewCipher|doFinal|new_from_slice|deriveKey|exchange|encapsulate|decapsulate)\\s*\\(",
+  "results": [
+    {
+      "repository": "auth0__node-jsonwebtoken",
+      "commit": "b924272f29192e12926b5414546f7c5bfcc9579d",
+      "manifest": "0efd7511ed0920a897b67bf88f3a13ba86586c9557c3546fa1181049ef0ea571",
+      "files": 46,
+      "scanned": 46,
+      "errors": 0,
+      "seconds": 1.23,
+      "status": "reported",
+      "lines": 170,
+      "common_lines": 14
+    },
+    {
+      "repository": "bcgit__bc-java",
+      "commit": "1c8066db560603a241cef944819deac207eef666",
+      "manifest": "a7f15717a5466c979bcb705c633ebb5ef328a50d8f103ee9287701bfac424805",
+      "files": 8301,
+      "scanned": 8301,
+      "errors": 0,
+      "seconds": 121.36,
+      "status": "reported",
+      "lines": 19511,
+      "common_lines": 2872
+    },
+    {
+      "repository": "briansmith__ring",
+      "commit": "840167e18e4fa837eb48de46500454a616a15a6e",
+      "manifest": "09d035e0d06203d47122cab6d7a4d4c2ee0dda35a47f01049e5070c56847ce6f",
+      "files": 214,
+      "scanned": 214,
+      "errors": 0,
+      "seconds": 5.25,
+      "status": "reported",
+      "lines": 36,
+      "common_lines": 2
+    },
+    {
+      "repository": "go-jose__go-jose",
+      "commit": "59611a121c781925dee4b9706bd75408b470a596",
+      "manifest": "d317ea2ab7102c0eaf0bc5425baa6be11a751c0a5e6134d715debc8fcbea9e14",
+      "files": 73,
+      "scanned": 73,
+      "errors": 0,
+      "seconds": 2.36,
+      "status": "reported",
+      "lines": 210,
+      "common_lines": 24
+    },
+    {
+      "repository": "golang-jwt__jwt",
+      "commit": "9a618efd06fc5036c19970cdbb1af8d0f802cc49",
+      "manifest": "cbf587f95a842a703ee7abe196d20bb250c89a57d7ef4deb55f7168fb5fe23f9",
+      "files": 46,
+      "scanned": 46,
+      "errors": 0,
+      "seconds": 1.8,
+      "status": "reported",
+      "lines": 34,
+      "common_lines": 9
+    },
+    {
+      "repository": "jpadilla__pyjwt",
+      "commit": "16231abfd1d8eab4953e8779b3017b859c88565e",
+      "manifest": "886d00be2b63d6f354e78d87fcb1d692c517b64303c96b510fb10a39343e2fee",
+      "files": 26,
+      "scanned": 26,
+      "errors": 0,
+      "seconds": 1.42,
+      "status": "reported",
+      "lines": 53,
+      "common_lines": 8
+    },
+    {
+      "repository": "jwtk__jjwt",
+      "commit": "fb71496164c71442d08adec4571d9616ed5e1b8d",
+      "manifest": "d48721ca193a4ee3a896f4e4b9db0bb1c8c7048e48f13995a646b0de44db8400",
+      "files": 407,
+      "scanned": 407,
+      "errors": 0,
+      "seconds": 12.67,
+      "status": "reported",
+      "lines": 52,
+      "common_lines": 9
+    },
+    {
+      "repository": "panva__jose",
+      "commit": "c9b739c8d3ef22303cf4c02968d8765ae770ed91",
+      "manifest": "6c81438414794c05d3c3deeb088dfdd874487309ff7643920978e5756cbf7486",
+      "files": 136,
+      "scanned": 136,
+      "errors": 0,
+      "seconds": 5.81,
+      "status": "reported",
+      "lines": 141,
+      "common_lines": 12
+    },
+    {
+      "repository": "paramiko__paramiko",
+      "commit": "0e9ccb91e0f9a68f2587233d523ad7fe46e730fe",
+      "manifest": "5cd6296e2feb705afde8e93d5c8e8d631790b7c2f9ab0dbec0f65386c00607cd",
+      "files": 70,
+      "scanned": 70,
+      "errors": 0,
+      "seconds": 3.48,
+      "status": "reported",
+      "lines": 15,
+      "common_lines": 2
+    },
+    {
+      "repository": "pyca__cryptography",
+      "commit": "c940529ac2f232f22b7d5fe92e7b35324f1bb484",
+      "manifest": "2950ebd8358cce20b2fc696aeec7f0e560525edce61a40b207e35beb53ca62da",
+      "files": 358,
+      "scanned": 358,
+      "errors": 0,
+      "seconds": 15.27,
+      "status": "reported",
+      "lines": 1509,
+      "common_lines": 7
+    },
+    {
+      "repository": "rustls__rustls",
+      "commit": "8dca43ed9ed13f8b4507a3febcb55e2a7bfb02f0",
+      "manifest": "f44d3f90049d68484215ecc7a62fe8344dc2fb42f912591589a1d78e8708c3ee",
+      "files": 172,
+      "scanned": 172,
+      "errors": 1,
+      "seconds": 6.91,
+      "status": "partial",
+      "lines": 71,
+      "common_lines": 4
+    },
+    {
+      "repository": "hashicorp__vault",
+      "commit": "1dbd3f21bceca24be1b451bdc071e2d8711686a3",
+      "manifest": "4a165fa5bb722315dbec694f3b4fa0732683df0113f833029d3b3fc54a3314dc",
+      "files": 4993,
+      "scanned": 4993,
+      "errors": 1,
+      "seconds": 122.95,
+      "status": "partial",
+      "lines": 373,
+      "common_lines": 18
+    }
+  ]
+}

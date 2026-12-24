@@ -1,0 +1,79 @@
+{
+  "repositories_with_sites": 27,
+  "release": "HOLD",
+  "engine": "400c872f05c089e79954dc5eb09c9d7f69088376e445c4d12efd5852e6ba04ac",
+  "original": {
+    "label": "Original 11 repositories",
+    "total": 623,
+    "before": 314,
+    "answered": 443,
+    "revision": ""
+  },
+  "segment": [
+    {
+      "label": "Original 11 repositories",
+      "total": 623,
+      "before": 314,
+      "answered": 443,
+      "revision": ""
+    },
+    {
+      "label": "Bouncy Castle \u00b7 original sites",
+      "total": 517,
+      "before": 262,
+      "answered": 385,
+      "revision": ""
+    },
+    {
+      "label": "Bouncy Castle \u00b7 all linked",
+      "total": 1930,
+      "before": 1675,
+      "answered": 1798,
+      "revision": ""
+    },
+    {
+      "label": "Bouncy Castle \u00b7 production candidates",
+      "total": 186,
+      "before": 186,
+      "answered": 186,
+      "revision": ""
+    },
+    {
+      "label": "Vault \u00b7 all linked",
+      "total": 219,
+      "before": 126,
+      "answered": 126,
+      "revision": ""
+    },
+    {
+      "label": "Vault \u00b7 production candidates",
+      "total": 84,
+      "before": 29,
+      "answered": 29,
+      "revision": ""
+    }
+  ],
+  "unique_development_sites": 2372,
+  "answered": 2058,
+  "unresolved": 314,
+  "new_evidence": {
+    "test_or_other_excluded": 136
+  },
+  "original_attempts": {
+    "matched": 44,
+    "partial": 10,
+    "blocked_size_limit": 3
+  },
+  "development_extension": {
+    "complete": 59,
+    "partial": 4,
+    "acquisition_failed": 7
+  },
+  "distinct_with_reports": 116,
+  "distinct_complete": 102,
+  "independent_unseen_cases": 0,
+  "independent_precision": null,
+  "independent_recall": null,
+  "false_advice_rate": null,
+  "coverage_pass": true
+}

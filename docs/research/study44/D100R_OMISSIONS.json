@@ -1,0 +1,50 @@
+[
+  {
+    "repository": "apple__swift-crypto",
+    "omitted": [
+      {
+        "path": "Tests/CryptoTests/HPKE/hpke-test-vectors.json",
+        "bytes": 5892257,
+        "sha256": "61fc662f01996cd06d713dacf5e133167bd309a1f329442d53f1e21a47b3ede6"
+      }
+    ],
+    "files": 3,
+    "status": "partial",
+    "sites": 0,
+    "errors": [],
+    "snapshot": "c4823d2bd08da33c5420eb7bf45e35006edab952fdf0850053b8ee2ec158f081"
+  },
+  {
+    "repository": "Cyan4973__xxHash",
+    "omitted": [
+      {
+        "path": "tests/sanity_test_vectors.h",
+        "bytes": 4587988,
+        "sha256": "e81b5f30744714293c511110b0b6f538516d9432153d8a1cb7dc0d8a73589af7"
+      }
+    ],
+    "files": 0,
+    "status": "partial",
+    "sites": 0,
+    "errors": [
+      "Out-of-scope for semantic analysis (inventory only): .c, .cc, .cpp, .h",
+      "No supported Python, Go, Java or JavaScript source files were analyzed. This result does not establish absence of cryptography."
+    ],
+    "snapshot": "1be59b12996a358741d251e01ef33b0f553d27d39cbe3d218639d34bf818da2c"
+  },
+  {
+    "repository": "jedisct1__libsodium",
+    "omitted": [
+      {
+        "path": "test/default/sign.c",
+        "bytes": 2778579,
+        "sha256": "defc8c6a04761f18bf77af0e14775ecc2c565dc050e60258825ebedc863c9a28"
+      }
+    ],
+    "files": 1,
+    "status": "partial",
+    "sites": 0,
+    "errors": [],
+    "snapshot": "f38d1b60ef3adcf3d5972f00c7b6dca88b168c75fb163e1b4deab8b414cabf7a"
+  }
+]

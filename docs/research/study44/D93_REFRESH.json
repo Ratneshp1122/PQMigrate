@@ -1,0 +1,61 @@
+{
+  "invalidated": [
+    "client",
+    "keys",
+    "wrapper"
+  ],
+  "symbols": [
+    [
+      "keys",
+      "sign"
+    ]
+  ],
+  "full": false,
+  "equal_to_full": true,
+  "before": {
+    "keys": [
+      [
+        1,
+        "unknown",
+        "unknown",
+        "RSA"
+      ],
+      [
+        3,
+        "sign",
+        "signature",
+        "RSA"
+      ]
+    ],
+    "wrapper": [],
+    "client": [],
+    "isolated": [
+      [
+        2,
+        "hash",
+        "hash",
+        "SHA-256 (hashlib) \u2713"
+      ]
+    ]
+  },
+  "after": {
+    "keys": [
+      [
+        1,
+        "unknown",
+        "unknown",
+        "RSA"
+      ]
+    ],
+    "wrapper": [],
+    "client": [],
+    "isolated": [
+      [
+        2,
+        "hash",
+        "hash",
+        "SHA-256 (hashlib) \u2713"
+      ]
+    ]
+  }
+}

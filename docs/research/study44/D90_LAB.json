@@ -1,0 +1,103 @@
+{
+  "scope": "Detached signature adapter only. KEM is a separate functional test. No production changes.",
+  "finding": "f8a6bc62615f",
+  "role": "signature",
+  "risk": "quantum_vulnerable",
+  "cbom_components": 5,
+  "plan": {
+    "version": "1.0.0",
+    "rule": {
+      "sources": [
+        "RSA",
+        "ECDSA"
+      ],
+      "role": "signature",
+      "target": "ML-DSA-65",
+      "spec": "https://doi.org/10.6028/NIST.FIPS.204",
+      "fixture": true,
+      "providers": [
+        "OpenSSL 3.6.2",
+        "pqcrypto 1.0.0"
+      ],
+      "deprecation": "Check relying party policy before retiring classical keys",
+      "constraint": "Local detached signature or standalone KEM only. No wire protocol approval."
+    },
+    "blockers": [],
+    "preview": true
+  },
+  "interop": {
+    "signature": "OpenSSL sign to pqcrypto verify",
+    "kem": "pqcrypto encapsulate to OpenSSL decapsulate",
+    "signature_bytes": 3309,
+    "ciphertext_bytes": 1088,
+    "shared_bytes": 32,
+    "kem_public": 1184,
+    "dsa_public": 1952
+  },
+  "benchmark": {
+    "samples": 20,
+    "operations": {
+      "signature_keygen": {
+        "median_us": 906.6,
+        "cpu_us": 976.015
+      },
+      "sign": {
+        "median_us": 57533.062000000005,
+        "cpu_us": 59260.52
+      },
+      "verify": {
+        "median_us": 813.0505,
+        "cpu_us": 1480.77
+      },
+      "kem_keygen": {
+        "median_us": 214.2,
+        "cpu_us": 736.31
+      },
+      "encapsulate": {
+        "median_us": 295.35,
+        "cpu_us": 298.49
+      },
+      "decapsulate": {
+        "median_us": 378.65,
+        "cpu_us": 828.26
+      }
+    },
+    "peak_process_kib": 28888,
+    "cpu": "Intel(R) Core(TM) i5-10210U CPU @ 1.60GHz",
+    "openssl": "OpenSSL 3.6.2 7 Apr 2026 (Library: OpenSSL 3.6.2 7 Apr 2026)",
+    "python": "3.13.12",
+    "packages": {
+      "pqcrypto": "1.0.0",
+      "pyasn1": "0.6.5",
+      "pyasn1-modules": "0.4.2",
+      "cryptography": "51.0.1"
+    }
+  },
+  "tls": {
+    "configured": "TLSv1.3 only",
+    "observed": "TLSv1.3",
+    "legacy_error": "UNSUPPORTED_PROTOCOL",
+    "before": "TLSv1.2",
+    "restored": "TLSv1.2",
+    "pqc_group": "unmeasured"
+  },
+  "patch": "Switch provider selector and add pinned dependency. Restore both original files to roll back.",
+  "checks": {
+    "confirmed": true,
+    "playbook": true,
+    "compatible": true,
+    "original": true,
+    "compile": true,
+    "transformed": true,
+    "interop": true,
+    "performance": true,
+    "rollback": true,
+    "human_approval": false
+  },
+  "gate": {
+    "blockers": [
+      "human_approval"
+    ],
+    "eligible_for_manual_application": false
+  }
+}

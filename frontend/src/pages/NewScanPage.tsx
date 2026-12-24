@@ -1,57 +1,23 @@
-import React, { useState } from 'react';
+import { useEffect, useState, FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Loader2 } from 'lucide-react';
-import { createScan } from '@/api/scans';
-
+import { ArrowRight, GitBranch, ShieldCheck } from 'lucide-react';
+import { createScan, createRepositoryScan, getTargets } from '@/api/scans';
+import { Target } from '@/types';
 export default function NewScanPage() {
-  const [url, setUrl] = useState('');
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState('');
-  const navigate = useNavigate();
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setLoading(true);
-    setError('');
-    try {
-      const scan = await createScan(url);
-      navigate(`/scans/${scan.id}`);
-    } catch (err: any) {
-      setError(err.response?.data?.message || 'Failed to start scan');
-      setLoading(false);
-    }
-  };
-
-  return (
-    <div className="p-8 max-w-2xl mx-auto mt-12">
-      <div className="bg-gray-900 border border-gray-800 rounded-lg p-6">
-        <h1 className="text-2xl font-bold mb-2">New Repository Scan</h1>
-        <p className="text-gray-400 mb-6">Enter a GitHub repository URL or format like `owner/repo` to begin scanning for cryptographic primitives.</p>
-
-        {error && <div className="mb-4 p-3 bg-red-900/50 border border-red-500 text-red-200 rounded">{error}</div>}
-
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <div>
-            <label className="block text-sm font-medium text-gray-300 mb-1">GitHub URL or Repository</label>
-            <input 
-              type="text" 
-              required
-              placeholder="e.g. paramiko/paramiko or https://github.com/..."
-              className="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 text-gray-100"
-              value={url}
-              onChange={e => setUrl(e.target.value)}
-              disabled={loading}
-            />
-          </div>
-          <button 
-            type="submit"
-            disabled={loading}
-            className="flex items-center justify-center w-full py-2 px-4 bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white font-medium rounded-lg transition-colors"
-          >
-            {loading ? <><Loader2 className="w-5 h-5 mr-2 animate-spin" /> Scanning...</> : 'Start Scan'}
-          </button>
-        </form>
-      </div>
-    </div>
-  );
+  const [targets,setTargets]=useState<Target[]>([]),[selected,setSelected]=useState('');
+  const [source,setSource]=useState<'repository'|'snapshot'>('repository');
+  const [url,setUrl]=useState(''),[ref,setRef]=useState(''),[error,setError]=useState(''),[loading,setLoading]=useState(false);
+  const navigate=useNavigate();
+  useEffect(()=>{getTargets().then(t=>{setTargets(t);setSelected(t[0]?.id||'');}).catch(()=>setError('Prepared snapshots could not be loaded. You can still submit a repository URL.'));},[]);
+  async function start(e:FormEvent){e.preventDefault();setLoading(true);setError('');try{const scan=source==='repository'?await createRepositoryScan(url.trim(),ref.trim()):await createScan(selected);navigate(`/scans/${scan.id}`);}catch(err){const message=(err as {response?:{data?:{detail?:string;message?:string}}}).response?.data;setError(message?.detail||message?.message||'Could not queue analysis. Check the repository URL, source selection and outstanding-job limit.');setLoading(false);}}
+  return <div className="p-8 max-w-4xl mx-auto space-y-7"><div><p className="eyebrow">PQMigrate / Analysis</p><h1 className="text-3xl mt-2">New source analysis</h1><p className="text-gray-400 mt-3 text-sm leading-relaxed">Paste a public repository URL or choose a prepared source snapshot. Findings and recommendations retain the evidence and source identity behind them.</p></div>
+    <div className="flex gap-3 p-4 rounded-xl bg-cyan-950/30 border border-cyan-900 text-cyan-100 text-sm"><ShieldCheck className="shrink-0" size={19}/>Source analysis does not execute the target application. Migration recommendations remain advisory.</div>
+    <div className="flex border-b border-gray-800" role="tablist" aria-label="Source type"><button role="tab" aria-selected={source==='repository'} onClick={()=>{setSource('repository');setError('');}} className={`px-5 py-3 text-sm border-b-2 ${source==='repository'?'border-cyan-500 text-cyan-200':'border-transparent text-gray-500'}`}>Repository URL</button><button role="tab" aria-selected={source==='snapshot'} onClick={()=>{setSource('snapshot');setError('');}} className={`px-5 py-3 text-sm border-b-2 ${source==='snapshot'?'border-cyan-500 text-cyan-200':'border-transparent text-gray-500'}`}>Prepared snapshots</button></div>
+    <form onSubmit={start} className="space-y-6">
+      {source==='repository'?<section className="bg-gray-900 border border-gray-800 rounded-xl p-6 space-y-5"><div><label htmlFor="repository-url" className="block text-sm mb-2">Public repository URL</label><input id="repository-url" type="text" required maxLength={500} value={url} onChange={e=>setUrl(e.target.value)} placeholder="https://github.com/owner/repository or owner/repository" className="w-full border border-gray-700 bg-white px-4 py-3 text-sm rounded-lg"/><p className="text-xs text-gray-500 mt-2">GitHub, GitLab and Bitbucket HTTPS repository roots. For private code, choose an operator-connected checkout under Prepared snapshots.</p></div><div><label htmlFor="repository-ref" className="block text-sm mb-2">Branch or tag <span className="text-gray-500">(optional)</span></label><input id="repository-ref" type="text" maxLength={150} value={ref} onChange={e=>setRef(e.target.value)} placeholder="Default branch" className="w-full border border-gray-700 bg-white px-4 py-3 text-sm rounded-lg"/></div><div className="border-t border-gray-800 pt-4 text-xs text-gray-400 leading-relaxed">The worker acquires an isolated shallow clone and records its exact commit. Acquisition has time and size limits. Built-in semantic analysis covers supported Python, Go, Java and JavaScript patterns; out-of-scope languages and analysis failures are reported explicitly.</div></section>:
+      <div className="space-y-3">{targets.map(t=><button type="button" key={t.id} onClick={()=>setSelected(t.id)} aria-pressed={selected===t.id} className={`w-full text-left p-5 rounded-xl border transition ${selected===t.id?'border-cyan-500 bg-cyan-950/30':'border-gray-800 bg-gray-900 hover:border-gray-600'}`}><div className="flex items-center gap-3"><GitBranch className="text-cyan-400"/><span className="font-semibold">{t.name}</span><span className="ml-auto text-xs text-gray-400">{t.id}</span></div><p className="mt-3 text-sm text-gray-400">{t.description}</p></button>)}</div>}
+      {error&&<p role="alert" className="text-red-300 text-sm">{error}</p>}
+      <button type="submit" disabled={loading||(source==='snapshot'&&!selected)||(source==='repository'&&!url.trim())} className="flex items-center gap-3 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-gray-950 px-6 py-3 font-semibold disabled:opacity-40">{loading?'Queueing…':'Queue analysis'}<ArrowRight size={18}/></button>
+    </form><p className="text-xs text-gray-500">A finding count is not an accuracy measurement. An empty result is not a security guarantee.</p>
+  </div>;
 }

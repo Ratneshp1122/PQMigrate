@@ -54,6 +54,12 @@ GO_IMPORT_PATTERNS: dict[str, Pattern] = {
         replacement="ML-DSA-65 via liboqs-go",
         guidance="crypto/ecdsa ECDLP broken by Shor. Migrate to ML-DSA-65 (FIPS 204).",
     ),
+    "crypto/ed25519": Pattern(
+        "Ed25519 (Go stdlib)", Family.SIG, Risk.CRITICAL, False,
+        "Assess ML-DSA or SLH-DSA", "Review signing and verification compatibility."),
+    "crypto/x509": Pattern(
+        "X.509 (Go stdlib)", Family.TLS, Risk.HIGH, False,
+        "Review certificate context", "Parsing alone leaves key usage unresolved."),
     "crypto/ecdh": Pattern(
         name="ECDH (Go stdlib)",
         family=Family.KEM,
@@ -270,7 +276,6 @@ GO_CALL_PATTERNS: list[tuple[str, str, str]] = [
     (r'\btls\.Config\s*{',            "crypto/tls",     "tls.Config{}"),
     (r'MinVersion\s*:\s*tls\.VersionTLS10', "crypto/tls", "tls.VersionTLS10 (deprecated)"),
     (r'MinVersion\s*:\s*tls\.VersionTLS11', "crypto/tls", "tls.VersionTLS11 (deprecated)"),
-    (r'\bx509\.ParseCertificate\s*\(', "crypto/tls",   "x509.ParseCertificate()"),
     (r'\bssh\.NewServerConn\s*\(',    "golang.org/x/crypto/ssh", "ssh.NewServerConn()"),
     (r'\bssh\.Dial\s*\(',             "golang.org/x/crypto/ssh", "ssh.Dial()"),
 ]

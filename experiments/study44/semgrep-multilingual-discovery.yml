@@ -1,0 +1,31 @@
+rules:
+  - id: study44-java-jca-factory
+    languages: [java]
+    severity: INFO
+    message: Candidate Java cryptographic factory. Confirm the receiver binding.
+    pattern-either:
+      - pattern: Cipher.getInstance(...)
+      - pattern: Signature.getInstance(...)
+      - pattern: KeyAgreement.getInstance(...)
+      - pattern: KeyPairGenerator.getInstance(...)
+      - pattern: MessageDigest.getInstance(...)
+      - pattern: Mac.getInstance(...)
+  - id: study44-js-webcrypto-operation
+    languages: [javascript, typescript]
+    severity: INFO
+    message: Candidate Web Crypto operation. Confirm the receiver binding.
+    pattern-either:
+      - pattern: $C.subtle.sign(...)
+      - pattern: $C.subtle.verify(...)
+      - pattern: $C.subtle.encrypt(...)
+      - pattern: $C.subtle.decrypt(...)
+      - pattern: $C.subtle.deriveBits(...)
+      - pattern: $C.subtle.deriveKey(...)
+      - pattern: $C.subtle.generateKey(...)
+      - pattern: $C.subtle.importKey(...)
+      - pattern: $C.subtle.digest(...)
+  - id: study44-rust-provider-import
+    languages: [rust]
+    severity: INFO
+    message: Candidate Rust cryptographic provider import. Review usage separately.
+    pattern-regex: '(?m)^\s*(?:(?:pub\s+)?use\s+|extern\s+crate\s+)(?:ring|aws_lc_rs|webpki|openssl|rsa|p256|p384|ed25519_dalek)\b'

@@ -1,5 +1,13 @@
 # PQMigrate
 
+## Evaluation and deployment
+
+- [D100R evidence and limitations](docs/D100R-COMPLETION.md) and [operating guide](docs/D100-RUNBOOK.md)
+- [D101 source evaluation queue](docs/research/study44/D101_QUEUE.md) and [54 pinned public projects](docs/research/study44/D101_CANDIDATES.csv). These projects have been selected for future scans.
+- [Study logbook](docs/research/study44/LOGBOOK.md)
+
+For the Python test suite, use a checkout named `pqc_migration_tool` and include its parent directory in `PYTHONPATH`. Run `python -m pytest -q` from the checkout after installing dependencies. Local datasets, reviewer submissions and deployment credentials are excluded from the public package.
+
 **Evidence-driven and abstention-aware planning for post-quantum cryptographic migration.**
 
 PQMigrate is a research prototype that scans source code, identifies supported cryptographic uses, and produces evidence-linked migration advice. It distinguishes an algorithm reference from a resolved operation: an RSA import alone does not establish whether the application signs messages, encrypts data, or transports a key.

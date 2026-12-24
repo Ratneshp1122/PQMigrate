@@ -30,3 +30,8 @@ backend/target/
 __pycache__/
 *.pyc
 frontend/.vite/
+.venv-live/
+/runtime/
+/deployment/.env
+/backend/data/
+/frontend/dist/

@@ -1,0 +1,9 @@
+runtime/
+.venv-live/
+.venv-d4/
+node_modules/
+backend/target/
+backend/data/
+frontend/dist/
+review-artifacts/
+deployment/.env

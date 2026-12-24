@@ -1,4 +1,5 @@
 import axios from 'axios';
+import { hasCurrentSession } from './session';
 
 const client = axios.create({
   baseURL: '/api',
@@ -15,7 +16,8 @@ client.interceptors.request.use((config) => {
 client.interceptors.response.use(
   (response) => response,
   (error) => {
-    if (error.response?.status === 401) {
+    const authenticationRequest = error.config?.url?.startsWith('/auth/');
+    if (!authenticationRequest && (error.response?.status === 401 || (error.response?.status === 403 && !hasCurrentSession()))) {
       localStorage.removeItem('token');
       window.location.href = '/login';
     }

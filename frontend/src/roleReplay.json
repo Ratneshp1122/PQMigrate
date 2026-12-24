@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "label": "Original 11 repositories",
+      "total": 623,
+      "before": 314,
+      "answered": 443,
+      "revision": ""
+    },
+    {
+      "label": "Bouncy Castle \u00b7 original sites",
+      "total": 517,
+      "before": 262,
+      "answered": 385,
+      "revision": ""
+    },
+    {
+      "label": "Bouncy Castle \u00b7 all linked",
+      "total": 1930,
+      "before": 1675,
+      "answered": 1798,
+      "revision": ""
+    },
+    {
+      "label": "Bouncy Castle \u00b7 production candidates",
+      "total": 186,
+      "before": 186,
+      "answered": 186,
+      "revision": ""
+    },
+    {
+      "label": "Vault \u00b7 all linked",
+      "total": 219,
+      "before": 126,
+      "answered": 126,
+      "revision": ""
+    },
+    {
+      "label": "Vault \u00b7 production candidates",
+      "total": 84,
+      "before": 29,
+      "answered": 29,
+      "revision": ""
+    }
+  ],
+  "audit": {
+    "total": 136,
+    "supported": 136,
+    "pending": 136
+  },
+  "engine": "400c872f05c089e79954dc5eb09c9d7f69088376e445c4d12efd5852e6ba04ac"
+}

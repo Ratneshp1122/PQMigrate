@@ -1,0 +1,27 @@
+{
+  "version": "dataset-v1",
+  "engine": "27b5f45cc161644f9d4c650971426431a0fe8c77d36efdb72a255f8029c7536d",
+  "scopes": {
+    "complete": 44,
+    "blocked": 3,
+    "partial": 10
+  },
+  "assets": 2372,
+  "cbom": 2372,
+  "families": 20,
+  "synthetic": 72,
+  "human_pairs": 500,
+  "adjudicated": 0,
+  "unseen": 0,
+  "hashes": {
+    "assets.jsonl": "0e6925c87102b7a9e42eddd190e099c2070426c752b47971311a0e0c5a8a2890",
+    "predictions.jsonl": "79145a93dd0ab1e077ae0948c42bbe0edc8e6363681f302de873b43ac1f12f01",
+    "synthetic.jsonl": "4bf6b7f4fd6151e5435e0046d2951d54cdab02a8185a232ebbd325c972b7fc94",
+    "independent.jsonl": "83bf1588eafb6d6fbdc8ac441272aabc13f311cae93482f7ad038e6817e3205b",
+    "developer.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "adjudicated.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "holdout.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pins.json": "9be9b1b70172c8d83f625cb41644c896a1cc22da95ebab231f59fa50ba4d6be2",
+    "providers.json": "d747b96d0bf79d0a783ea064d004609de298a3ca0f0deae0d26994440dc26430"
+  }
+}

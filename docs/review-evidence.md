@@ -4,7 +4,7 @@ This record verifies the repository against `PQMigrate_48h_Review_Packet_SRS_Mod
 
 ## Source baseline
 
-- Repository: `/home/ratneshp0411/pqc_migration_tool`
+- Repository: `/home/user/pqc_migration_tool`
 - Branch: `main`
 - Starting commit: `8a17c3a`
 - Review implementation commit: recorded after the review changes are committed
@@ -51,7 +51,7 @@ This record verifies the repository against `PQMigrate_48h_Review_Packet_SRS_Mod
 ## Exact smoke command
 
 ```bash
-cd /home/ratneshp0411/pqc_migration_tool
+cd "$(dirname "$0")"
 scripts/review_smoke.sh
 ```
 

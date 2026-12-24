@@ -1,0 +1,19 @@
+{
+  "scan": 28,
+  "repository": "bcgit__bc-java",
+  "coverage": {
+    "linked": 1930,
+    "candidates": 0,
+    "inventory": 0,
+    "configurations": 1380,
+    "answered": 1675
+  },
+  "records": 3310,
+  "files": 8301,
+  "status": "COMPLETE",
+  "missing": 0,
+  "extra": 0,
+  "snapshot_sha256": "ad7d3a15484c5e60f313cf3964217e480e870b80eb6d5f6579932afd729df783",
+  "analyzer_tree_sha256": "a686ad3429ab266e694376103cf3df50b3d039728bb30eb6e2a6a07460a2b17d",
+  "source_commit": "1c8066db560603a241cef944819deac207eef666"
+}

@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pqmigrate-reports
+spec:
+  replicas: 2
+  revisionHistoryLimit: 3
+  selector:
+    matchLabels: {app: pqmigrate-reports}
+  template:
+    metadata:
+      labels: {app: pqmigrate-reports}
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 10001, fsGroup: 10001, seccompProfile: {type: RuntimeDefault}}
+      containers:
+        - name: report-worker
+          image: pqmigrate-reports:0.1.0
+          securityContext: {allowPrivilegeEscalation: false, readOnlyRootFilesystem: true, capabilities: {drop: [ALL]}}
+          env:
+            - {name: DSN_FILE, value: /secret/dsn}
+            - {name: METRIC_BIND, value: "0.0.0.0"}
+            - name: TENANT
+              valueFrom: {configMapKeyRef: {name: report-config-v1, key: tenant}}
+          resources:
+            requests: {cpu: 100m, memory: 96Mi}
+            limits: {cpu: 500m, memory: 384Mi}
+          ports: [{containerPort: 9108, name: metrics}]
+          readinessProbe: {httpGet: {path: /metrics, port: metrics}, periodSeconds: 15}
+          volumeMounts:
+            - {name: spool, mountPath: /spool, readOnly: true}
+            - {name: secret, mountPath: /secret, readOnly: true}
+      volumes:
+        - name: spool
+          persistentVolumeClaim: {claimName: tenant-reports, readOnly: true}
+        - name: secret
+          secret: {secretName: report-db, defaultMode: 288}

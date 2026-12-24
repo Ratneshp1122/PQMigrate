@@ -29,6 +29,7 @@ class CryptoOperation(str, Enum):
     ENCRYPT = "encrypt"
     DECRYPT = "decrypt"
     GENERATE = "generate"
+    PARSE = "parse"
     EXCHANGE = "exchange"
     ENCAPSULATE = "encapsulate"
     DECAPSULATE = "decapsulate"

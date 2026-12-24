@@ -1,0 +1,2360 @@
+{
+  "views": [
+    {
+      "title": "Overview",
+      "note": "D100R \u00b7 Fixed set of 623 operations. 129 additional roles. 0 gains on production-candidate paths. Independent accuracy remains unmeasured.",
+      "columns": [
+        "Measure",
+        "Observed",
+        "Scope"
+      ],
+      "rows": [
+        [
+          "Original 11 repositories",
+          "71.1%",
+          "443 / 623 \u00b7 previously 314"
+        ],
+        [
+          "Bouncy Castle \u00b7 original sites",
+          "74.5%",
+          "385 / 517 \u00b7 previously 262"
+        ],
+        [
+          "Bouncy Castle \u00b7 all linked",
+          "93.2%",
+          "1798 / 1930 \u00b7 previously 1675"
+        ],
+        [
+          "Bouncy Castle \u00b7 production candidates",
+          "100.0%",
+          "186 / 186 \u00b7 previously 186"
+        ],
+        [
+          "Vault \u00b7 all linked",
+          "57.5%",
+          "126 / 219 \u00b7 previously 126"
+        ],
+        [
+          "Vault \u00b7 production candidates",
+          "34.5%",
+          "29 / 84 \u00b7 previously 29"
+        ],
+        [
+          "Expanded frozen pool",
+          "86.8%",
+          "2058 / 2372"
+        ],
+        [
+          "New answers",
+          "136",
+          "Automated checks only"
+        ],
+        [
+          "Production candidates gained",
+          "0",
+          "Path heuristic"
+        ],
+        [
+          "New repositories with reports",
+          "63",
+          "Separate development extension"
+        ],
+        [
+          "Repositories with sites",
+          "27",
+          "Across frozen and extension pools"
+        ],
+        [
+          "Adjudicated unseen cases",
+          "0",
+          "Accuracy unavailable"
+        ]
+      ]
+    },
+    {
+      "title": "Repositories",
+      "note": "The original replay includes Paramiko twice. Development extension results are separate. A completed scan can have zero eligible sites.",
+      "columns": [
+        "Scope",
+        "Repository",
+        "Status",
+        "Answers",
+        "Sites"
+      ],
+      "rows": [
+        [
+          "batch",
+          "bcgit/bc-java",
+          "matched",
+          "1798",
+          "1930"
+        ],
+        [
+          "after",
+          "hashicorp/vault",
+          "matched",
+          "126",
+          "219"
+        ],
+        [
+          "extra",
+          "google/tink",
+          "matched",
+          "46",
+          "66"
+        ],
+        [
+          "batch",
+          "go-jose/go-jose",
+          "matched",
+          "26",
+          "34"
+        ],
+        [
+          "batch",
+          "auth0/node-jsonwebtoken",
+          "matched",
+          "6",
+          "24"
+        ],
+        [
+          "batch",
+          "golang-jwt/jwt",
+          "matched",
+          "8",
+          "21"
+        ],
+        [
+          "batch",
+          "panva/jose",
+          "matched",
+          "10",
+          "19"
+        ],
+        [
+          "extra",
+          "auth0/node-jwa",
+          "matched",
+          "0",
+          "12"
+        ],
+        [
+          "extra",
+          "google/go-tpm",
+          "matched",
+          "5",
+          "9"
+        ],
+        [
+          "batch",
+          "jpadilla/pyjwt",
+          "matched",
+          "8",
+          "8"
+        ],
+        [
+          "batch",
+          "jwtk/jjwt",
+          "matched",
+          "6",
+          "6"
+        ],
+        [
+          "batch",
+          "briansmith/ring",
+          "matched",
+          "5",
+          "5"
+        ],
+        [
+          "batch",
+          "rustls/rustls",
+          "matched",
+          "4",
+          "4"
+        ],
+        [
+          "after",
+          "Private project",
+          "matched",
+          "4",
+          "4"
+        ],
+        [
+          "extra",
+          "auth0/node-jwks-rsa",
+          "matched",
+          "0",
+          "3"
+        ],
+        [
+          "extra",
+          "golang/oauth2",
+          "matched",
+          "1",
+          "3"
+        ],
+        [
+          "extra",
+          "uuidjs/uuid",
+          "partial",
+          "2",
+          "2"
+        ],
+        [
+          "batch",
+          "paramiko/paramiko",
+          "matched",
+          "1",
+          "1"
+        ],
+        [
+          "batch",
+          "pyca/cryptography",
+          "matched",
+          "1",
+          "1"
+        ],
+        [
+          "after",
+          "paramiko/paramiko",
+          "matched",
+          "1",
+          "1"
+        ],
+        [
+          "after",
+          "Private project",
+          "matched",
+          "1",
+          "1"
+        ],
+        [
+          "after",
+          "Private project",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "after",
+          "Private project",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "after",
+          "Private project",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "after",
+          "Private project",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "after",
+          "Private project",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "auth0/node-jws",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "bcrypt-ruby/bcrypt-ruby",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "bitwiseshiftleft/sjcl",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "certifi/python-certifi",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "dart-lang/crypto",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "dchest/tweetnacl-js",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "firebase/php-jwt",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "go-chi/chi",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "google/gson",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "google/uuid",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "gorilla/securecookie",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "gorilla/sessions",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "jwt-dotnet/jwt",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "jwt/ruby-jwt",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "krzyzanowskim/CryptoSwift",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "lcobucci/jwt",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "lepture/authlib",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "open-source-parsers/jsoncpp",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "pallets/itsdangerous",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "phpseclib/phpseclib",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "pyca/bcrypt",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "pyca/pyopenssl",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "pyotp/pyotp",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "ruby/openssl",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "rustls/rustls-native-certs",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "rustls/webpki",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "square/go-jose",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "theskumar/python-dotenv",
+          "matched",
+          "0",
+          "0"
+        ],
+        [
+          "extra",
+          "apple/swift-crypto",
+          "blocked_size_limit",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extra",
+          "Cyan4973/xxHash",
+          "blocked_size_limit",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extra",
+          "jedisct1/libsodium",
+          "blocked_size_limit",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extension",
+          "BurntSushi/rust-csv",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "FasterXML/jackson-core",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "Kludex/starlette",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "alexedwards/scs",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "apache/commons-codec",
+          "complete",
+          "28",
+          "28"
+        ],
+        [
+          "extension",
+          "apache/commons-io",
+          "complete",
+          "1",
+          "1"
+        ],
+        [
+          "extension",
+          "apache/commons-text",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "axios/axios",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "django/asgiref",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "django/djangoproject.com",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "dtolnay/thiserror",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "encode/httpcore",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "encode/httpx",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "encode/starlette",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "expressjs/cookie-parser",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "expressjs/cookie-session",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "expressjs/cors",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "expressjs/express",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "expressjs/session",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "fastapi/fastapi",
+          "acquisition_failed",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extension",
+          "gin-gonic/gin",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "go-resty/resty",
+          "complete",
+          "1",
+          "1"
+        ],
+        [
+          "extension",
+          "go-sql-driver/mysql",
+          "complete",
+          "2",
+          "5"
+        ],
+        [
+          "extension",
+          "golang/sync",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "golang/time",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "google/go-querystring",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "google/guice",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "gorilla/csrf",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "gorilla/handlers",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "gorilla/mux",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "gorilla/websocket",
+          "complete",
+          "0",
+          "1"
+        ],
+        [
+          "extension",
+          "helmetjs/helmet",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "hyperium/http",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "hyperium/hyper",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "hyperium/tonic",
+          "acquisition_failed",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extension",
+          "jackc/pgx",
+          "complete",
+          "1",
+          "2"
+        ],
+        [
+          "extension",
+          "jaredhanson/passport-local",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "jaredhanson/passport-oauth2",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "jhy/jsoup",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "jshttp/cookie",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "junit-team/junit4",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "koajs/koa",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "labstack/echo",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "miguelgrinberg/Flask-HTTPAuth",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "node-fetch/node-fetch",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "oauthlib/oauthlib",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "pallets/click",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "pallets/flask",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "pallets/werkzeug",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "passportjs/passport",
+          "acquisition_failed",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extension",
+          "pyca/service-identity",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "pypa/packaging",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "python-hyper/h11",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "python-hyper/h2",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "python-hyper/hpack",
+          "acquisition_failed",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extension",
+          "python/attrs",
+          "acquisition_failed",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extension",
+          "redis/go-redis",
+          "complete",
+          "1",
+          "1"
+        ],
+        [
+          "extension",
+          "requests/requests-oauthlib",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "rs/cors",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "rust-lang/flate2-rs",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "serde-rs/json",
+          "partial",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "serde-rs/serde",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "square/moshi",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "tj/node-cookie-signature",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "tokio-rs/axum",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "tokio-rs/tokio-tungstenite",
+          "acquisition_failed",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extension",
+          "xerial/sqlite-jdbc",
+          "acquisition_failed",
+          "\u2014",
+          "\u2014"
+        ],
+        [
+          "extension",
+          "python-attrs/attrs",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "jaredhanson/passport",
+          "complete",
+          "0",
+          "0"
+        ],
+        [
+          "extension",
+          "snapview/tokio-tungstenite",
+          "complete",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "title": "Crypto inventory",
+      "note": "Frozen pool only. Extension counts are in Repositories.",
+      "columns": [
+        "Family",
+        "Operations"
+      ],
+      "rows": [
+        [
+          "java.security.Signature",
+          "673"
+        ],
+        [
+          "X.509 (Go stdlib)",
+          "243"
+        ],
+        [
+          "RSA",
+          "181"
+        ],
+        [
+          "org.bouncycastle.crypto.Digest",
+          "135"
+        ],
+        [
+          "java.security.MessageDigest",
+          "127"
+        ],
+        [
+          "EC",
+          "119"
+        ],
+        [
+          "JCA KeyPairGenerator",
+          "98"
+        ],
+        [
+          "javax.crypto.Mac",
+          "88"
+        ],
+        [
+          "javax.crypto.KeyAgreement",
+          "86"
+        ],
+        [
+          "JCA Signature",
+          "63"
+        ],
+        [
+          "org.bouncycastle.crypto.Signer",
+          "55"
+        ],
+        [
+          "org.bouncycastle.crypto.Mac",
+          "47"
+        ],
+        [
+          "org.bouncycastle.crypto.macs.HMac",
+          "46"
+        ],
+        [
+          "org.bouncycastle.crypto.signers.PSSSigner",
+          "31"
+        ],
+        [
+          "org.bouncycastle.crypto.signers.ECDSASigner",
+          "28"
+        ],
+        [
+          "org.bouncycastle.crypto.signers.DSASigner",
+          "24"
+        ],
+        [
+          "RSA (Go stdlib)",
+          "24"
+        ],
+        [
+          "Node crypto",
+          "21"
+        ],
+        [
+          "JCA Cipher",
+          "19"
+        ],
+        [
+          "org.bouncycastle.crypto.signers.SM2Signer",
+          "18"
+        ],
+        [
+          "JCA KeyAgreement",
+          "18"
+        ],
+        [
+          "org.bouncycastle.crypto.digests.SHA256Digest",
+          "15"
+        ],
+        [
+          "DH",
+          "15"
+        ],
+        [
+          "org.bouncycastle.crypto.signers.RSADigestSigner",
+          "14"
+        ],
+        [
+          "JWS",
+          "13"
+        ],
+        [
+          "org.bouncycastle.crypto.digests.SHA3Digest",
+          "13"
+        ],
+        [
+          "ECDSA (Go stdlib)",
+          "13"
+        ],
+        [
+          "org.bouncycastle.crypto.agreement.DHBasicAgreement",
+          "11"
+        ],
+        [
+          "org.bouncycastle.crypto.signers.Ed25519Signer",
+          "10"
+        ],
+        [
+          "X25519",
+          "10"
+        ],
+        [
+          "org.bouncycastle.crypto.signers.DSADigestSigner",
+          "9"
+        ],
+        [
+          "ED25519",
+          "9"
+        ],
+        [
+          "JCA MessageDigest",
+          "9"
+        ],
+        [
+          "Ed25519 (Go stdlib)",
+          "7"
+        ],
+        [
+          "org.bouncycastle.crypto.BasicAgreement",
+          "6"
+        ],
+        [
+          "AES/FF1/NOPADDING",
+          "6"
+        ],
+        [
+          "org.bouncycastle.crypto.digests.SHA512Digest",
+          "5"
+        ],
+        [
+          "Rust HMAC",
+          "5"
+        ],
+        [
+          "HMAC",
+          "5"
+        ],
+        [
+          "Go crypto.Signer",
+          "4"
+        ],
+        [
+          "org.bouncycastle.crypto.digests.SHA1Digest",
+          "3"
+        ],
+        [
+          "SHA-256",
+          "3"
+        ],
+        [
+          "Rust agreement",
+          "2"
+        ],
+        [
+          "ECDSA (signatures)",
+          "2"
+        ],
+        [
+          "EdDSA (Ed25519 or Ed448 signatures)",
+          "2"
+        ],
+        [
+          "AES-CBC",
+          "2"
+        ],
+        [
+          "AES-GCM",
+          "2"
+        ],
+        [
+          "RSA-OAEP",
+          "2"
+        ],
+        [
+          "ECDH (Go stdlib)",
+          "2"
+        ],
+        [
+          "SHA256",
+          "2"
+        ],
+        [
+          "jsonwebtoken",
+          "2"
+        ],
+        [
+          "RSA/ECB/NOPADDING",
+          "2"
+        ],
+        [
+          "AES/GCM/NOPADDING",
+          "2"
+        ],
+        [
+          "org.bouncycastle.crypto.DSA",
+          "1"
+        ],
+        [
+          "SHA256WITHECDSA",
+          "1"
+        ],
+        [
+          "org.bouncycastle.crypto.digests.SHA384Digest",
+          "1"
+        ],
+        [
+          "AES/CCM/NOPADDING",
+          "1"
+        ],
+        [
+          "AES/ECB/NOPADDING",
+          "1"
+        ],
+        [
+          "AES/CTS/NOPADDING",
+          "1"
+        ],
+        [
+          "ECDH",
+          "1"
+        ],
+        [
+          "RSASSA-PSS",
+          "1"
+        ],
+        [
+          "RSA/NONE/OAEPWITHSHA1ANDMGF1PADDING",
+          "1"
+        ],
+        [
+          "RSA/NONE/OAEPPADDING",
+          "1"
+        ],
+        [
+          "RSA/NONE/NOPADDING",
+          "1"
+        ],
+        [
+          "SHA256WITHRSA",
+          "1"
+        ],
+        [
+          "RSA//NOPADDING",
+          "1"
+        ],
+        [
+          "ring::signature::UnparsedPublicKey",
+          "1"
+        ],
+        [
+          "Rust digest",
+          "1"
+        ],
+        [
+          "Ed25519 (signatures)",
+          "1"
+        ],
+        [
+          "HMAC-SHA1",
+          "1"
+        ],
+        [
+          "sha2::Sha256",
+          "1"
+        ],
+        [
+          "jose",
+          "1"
+        ],
+        [
+          "MD5",
+          "1"
+        ],
+        [
+          "SHA1",
+          "1"
+        ]
+      ]
+    },
+    {
+      "title": "Role coverage",
+      "note": "2,372 deduplicated development operations. Extension excluded. Coverage measures answers, not correctness.",
+      "columns": [
+        "Language",
+        "Answers",
+        "Sites",
+        "Coverage"
+      ],
+      "rows": [
+        [
+          "java",
+          "1842",
+          "1993",
+          "92.4%"
+        ],
+        [
+          "go",
+          "172",
+          "293",
+          "58.7%"
+        ],
+        [
+          "javascript",
+          "8",
+          "41",
+          "19.5%"
+        ],
+        [
+          "typescript",
+          "14",
+          "23",
+          "60.9%"
+        ],
+        [
+          "python",
+          "12",
+          "12",
+          "100.0%"
+        ],
+        [
+          "rust",
+          "10",
+          "10",
+          "100.0%"
+        ]
+      ]
+    },
+    {
+      "title": "Dependency explorer",
+      "note": "Synthetic observation graph. Service correlation cannot prove which call executed.",
+      "columns": [
+        "From",
+        "To"
+      ],
+      "rows": [
+        [
+          "jwt-adapter",
+          "provider-A"
+        ],
+        [
+          "svc-A",
+          "issuer-A"
+        ],
+        [
+          "svc-A",
+          "jwt-adapter"
+        ],
+        [
+          "svc-B",
+          "issuer-A"
+        ],
+        [
+          "svc-B",
+          "jwt-adapter"
+        ]
+      ]
+    },
+    {
+      "title": "Certificate inventory",
+      "note": "X.509 source operations only. No live certificate or expiry data.",
+      "columns": [
+        "Family",
+        "Operation",
+        "Count"
+      ],
+      "rows": [
+        [
+          "X.509 (Go stdlib)",
+          "parse",
+          "243"
+        ]
+      ]
+    },
+    {
+      "title": "Migration readiness",
+      "note": "Synthetic prerequisites. A sequenced task still needs review. Evidence identifiers are in the attached record.",
+      "columns": [
+        "Task",
+        "Layer",
+        "Owner",
+        "Status",
+        "Prerequisites"
+      ],
+      "rows": [
+        [
+          "provider/provider-A",
+          "provider",
+          "platform",
+          "Step 1",
+          "None"
+        ],
+        [
+          "library/svc-A",
+          "dependency",
+          "application",
+          "Step 2",
+          "provider/provider-A"
+        ],
+        [
+          "config/svc-A",
+          "configuration",
+          "application",
+          "Step 3",
+          "library/svc-A"
+        ],
+        [
+          "verify/svc-A",
+          "application",
+          "application",
+          "Step 5",
+          "config/svc-A"
+        ],
+        [
+          "issue/issuer-A",
+          "external coordination",
+          "vendor",
+          "issuer pending, rollback required, blocked by config/svc-B, blocked by verify/svc-B",
+          "verify/svc-A, verify/svc-B"
+        ],
+        [
+          "library/svc-B",
+          "dependency",
+          "application",
+          "Step 4",
+          "provider/provider-A"
+        ],
+        [
+          "config/svc-B",
+          "configuration",
+          "application",
+          "no source evidence",
+          "library/svc-B"
+        ],
+        [
+          "verify/svc-B",
+          "application",
+          "application",
+          "client compatibility pending, blocked by config/svc-B",
+          "config/svc-B"
+        ]
+      ]
+    },
+    {
+      "title": "Risk prioritisation",
+      "note": "Simulated provider dependencies ranked by downstream task count. Confirm external issuers first.",
+      "columns": [
+        "Task",
+        "Impact",
+        "Blocker"
+      ],
+      "rows": [
+        [
+          "provider/provider-A",
+          "7",
+          "None"
+        ],
+        [
+          "library/svc-A",
+          "3",
+          "None"
+        ],
+        [
+          "library/svc-B",
+          "3",
+          "None"
+        ],
+        [
+          "config/svc-A",
+          "2",
+          "None"
+        ],
+        [
+          "config/svc-B",
+          "2",
+          "no source evidence"
+        ],
+        [
+          "verify/svc-A",
+          "1",
+          "None"
+        ],
+        [
+          "verify/svc-B",
+          "1",
+          "client compatibility pending, blocked by config/svc-B"
+        ],
+        [
+          "issue/issuer-A",
+          "0",
+          "issuer pending, rollback required, blocked by config/svc-B, blocked by verify/svc-B"
+        ]
+      ]
+    },
+    {
+      "title": "Unresolved evidence",
+      "note": "Unknown roles require source review. No role inferred from algorithm alone.",
+      "columns": [
+        "Operation",
+        "Missing roles"
+      ],
+      "rows": [
+        [
+          "generate",
+          "150"
+        ],
+        [
+          "parse",
+          "142"
+        ],
+        [
+          "encrypt",
+          "10"
+        ],
+        [
+          "sign",
+          "8"
+        ],
+        [
+          "decrypt",
+          "3"
+        ],
+        [
+          "verify",
+          "1"
+        ]
+      ]
+    },
+    {
+      "title": "Migration simulations",
+      "note": "Local WSL microbenchmarks. Each measurement uses 20 samples. TLS is a separate configuration check.",
+      "columns": [
+        "Operation",
+        "Median \u00b5s",
+        "CPU \u00b5s"
+      ],
+      "rows": [
+        [
+          "signature_keygen",
+          "906.6",
+          "976.01"
+        ],
+        [
+          "sign",
+          "57533.06",
+          "59260.52"
+        ],
+        [
+          "verify",
+          "813.05",
+          "1480.77"
+        ],
+        [
+          "kem_keygen",
+          "214.2",
+          "736.31"
+        ],
+        [
+          "encapsulate",
+          "295.35",
+          "298.49"
+        ],
+        [
+          "decapsulate",
+          "378.65",
+          "828.26"
+        ]
+      ]
+    },
+    {
+      "title": "Patch approvals",
+      "note": "Detached signature fixture. No repository changes permitted.",
+      "columns": [
+        "Condition",
+        "Result"
+      ],
+      "rows": [
+        [
+          "confirmed",
+          "Passed"
+        ],
+        [
+          "playbook",
+          "Passed"
+        ],
+        [
+          "compatible",
+          "Passed"
+        ],
+        [
+          "original",
+          "Passed"
+        ],
+        [
+          "compile",
+          "Passed"
+        ],
+        [
+          "transformed",
+          "Passed"
+        ],
+        [
+          "interop",
+          "Passed"
+        ],
+        [
+          "performance",
+          "Passed"
+        ],
+        [
+          "rollback",
+          "Passed"
+        ],
+        [
+          "human_approval",
+          "Pending"
+        ]
+      ]
+    },
+    {
+      "title": "Benchmark results",
+      "note": "Historical D79 and D99 inventory lines. Tool failures are unavailable. Role changes do not change inventory lines.",
+      "columns": [
+        "Tool",
+        "Repository",
+        "Status",
+        "Lines",
+        "Overlap"
+      ],
+      "rows": [
+        [
+          "ast-grep",
+          "auth0__node-jsonwebtoken",
+          "reported",
+          "170",
+          "14"
+        ],
+        [
+          "ast-grep",
+          "bcgit__bc-java",
+          "reported",
+          "19511",
+          "2872"
+        ],
+        [
+          "ast-grep",
+          "briansmith__ring",
+          "reported",
+          "36",
+          "2"
+        ],
+        [
+          "ast-grep",
+          "go-jose__go-jose",
+          "reported",
+          "210",
+          "24"
+        ],
+        [
+          "ast-grep",
+          "golang-jwt__jwt",
+          "reported",
+          "34",
+          "9"
+        ],
+        [
+          "ast-grep",
+          "jpadilla__pyjwt",
+          "reported",
+          "53",
+          "8"
+        ],
+        [
+          "ast-grep",
+          "jwtk__jjwt",
+          "reported",
+          "52",
+          "9"
+        ],
+        [
+          "ast-grep",
+          "panva__jose",
+          "reported",
+          "141",
+          "12"
+        ],
+        [
+          "ast-grep",
+          "paramiko__paramiko",
+          "reported",
+          "15",
+          "2"
+        ],
+        [
+          "ast-grep",
+          "pyca__cryptography",
+          "reported",
+          "1509",
+          "7"
+        ],
+        [
+          "ast-grep",
+          "rustls__rustls",
+          "partial",
+          "71",
+          "4"
+        ],
+        [
+          "ast-grep",
+          "hashicorp__vault",
+          "partial",
+          "373",
+          "18"
+        ],
+        [
+          "semgrep",
+          "jpadilla__pyjwt",
+          "reported",
+          "53",
+          "8"
+        ],
+        [
+          "cryptoscan",
+          "jpadilla__pyjwt",
+          "reported",
+          "234",
+          "7"
+        ],
+        [
+          "semgrep",
+          "auth0__node-jsonwebtoken",
+          "reported",
+          "0",
+          "0"
+        ],
+        [
+          "cryptoscan",
+          "auth0__node-jsonwebtoken",
+          "reported",
+          "175",
+          "6"
+        ],
+        [
+          "semgrep",
+          "golang-jwt__jwt",
+          "reported",
+          "4",
+          "4"
+        ],
+        [
+          "cryptoscan",
+          "golang-jwt__jwt",
+          "reported",
+          "182",
+          "34"
+        ],
+        [
+          "semgrep",
+          "paramiko__paramiko",
+          "reported",
+          "8",
+          "1"
+        ],
+        [
+          "cryptoscan",
+          "paramiko__paramiko",
+          "failed",
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "semgrep",
+          "go-jose__go-jose",
+          "reported",
+          "8",
+          "8"
+        ],
+        [
+          "cryptoscan",
+          "go-jose__go-jose",
+          "reported",
+          "746",
+          "85"
+        ],
+        [
+          "semgrep",
+          "panva__jose",
+          "reported",
+          "38",
+          "11"
+        ],
+        [
+          "cryptoscan",
+          "panva__jose",
+          "failed",
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "semgrep",
+          "rustls__rustls",
+          "reported",
+          "47",
+          "0"
+        ],
+        [
+          "cryptoscan",
+          "rustls__rustls",
+          "failed",
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "semgrep",
+          "briansmith__ring",
+          "reported",
+          "39",
+          "0"
+        ],
+        [
+          "cryptoscan",
+          "briansmith__ring",
+          "reported",
+          "244",
+          "2"
+        ],
+        [
+          "semgrep",
+          "pyca__cryptography",
+          "reported",
+          "885",
+          "6"
+        ],
+        [
+          "cryptoscan",
+          "pyca__cryptography",
+          "failed",
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "semgrep",
+          "jwtk__jjwt",
+          "reported",
+          "6",
+          "6"
+        ],
+        [
+          "cryptoscan",
+          "jwtk__jjwt",
+          "reported",
+          "387",
+          "2"
+        ],
+        [
+          "semgrep",
+          "hashicorp__vault",
+          "reported",
+          "15",
+          "5"
+        ],
+        [
+          "cryptoscan",
+          "hashicorp__vault",
+          "failed",
+          "Unavailable",
+          "Unavailable"
+        ],
+        [
+          "semgrep",
+          "bcgit__bc-java",
+          "partial",
+          "2868",
+          "1373"
+        ],
+        [
+          "cryptoscan",
+          "bcgit__bc-java",
+          "failed",
+          "Unavailable",
+          "Unavailable"
+        ]
+      ]
+    },
+    {
+      "title": "Reports",
+      "note": "Frozen local study files. Compare SHA-256 values to verify a copy.",
+      "columns": [
+        "File",
+        "SHA-256"
+      ],
+      "rows": [
+        [
+          "D100R_STATUS.json",
+          "be84fc285c9b644680cd33ab73e425e832c456ae0f2662789004a4016a520c3e"
+        ],
+        [
+          "D100R_REPLAY.csv",
+          "a6df6d8694086b34359a8b087b947c435778f4de5269d4b83533d50bbb4fba02"
+        ],
+        [
+          "D100R_AUDIT.csv",
+          "a3289d5bb76031e31a9fe9fc5bd532119b62415b15457320c0eea1eb718df291"
+        ],
+        [
+          "D100R_PUBLIC.csv",
+          "a71aae9cb5a68e7d605773e701e48f4232cf767f59d477b702e3c8e28442e251"
+        ],
+        [
+          "D100R_REMAINING.csv",
+          "a9010f790bd5628227bfe82c7edd2a62ffcbdaa190820b4a708540dc897d314b"
+        ],
+        [
+          "D100R_GNN.json",
+          "1e710433d47c7585c143984f0cf4b8080a16ca0121dc95f3af5884908f688f34"
+        ],
+        [
+          "D100R_OMISSIONS.json",
+          "07287cab28a3c724342e756814ce6ffdafc4a71ab9f6e68b6a9705f331e39282"
+        ],
+        [
+          "D90_LAB.json",
+          "d1b48727299f317045c5e75e9d1b65696b20212049c51afe85c6fad645c8bce4"
+        ],
+        [
+          "P30_DEMO.json",
+          "6db94fee93555e682ba4bdde3508f9fbb3611a1f4d615c6d57688ad1a376c3a8"
+        ],
+        [
+          "D99_AST.json",
+          "d876cc83daf6770de712b34e3519f274de49cbfca5ce7eebd67c809187b8a83c"
+        ],
+        [
+          "D79_INVENTORY.json",
+          "e863c19443050f7f0a2a38c4d38f3ba0568f2a15ef039d2539014a693168c947"
+        ]
+      ]
+    },
+    {
+      "title": "Audit logs",
+      "note": "Synthetic lifecycle only. A changed provider reopens the record.",
+      "columns": [
+        "UTC",
+        "Actor",
+        "State",
+        "Reason"
+      ],
+      "rows": [
+        [
+          "2026-12-24T12:00:00Z",
+          "simulator",
+          "open",
+          "import"
+        ],
+        [
+          "2026-12-24T12:01:00Z",
+          "simulator",
+          "reviewed",
+          "manual simulation"
+        ],
+        [
+          "2026-12-24T12:02:00Z",
+          "simulator",
+          "verified",
+          "local TLS fixture only"
+        ],
+        [
+          "2026-12-24T12:03:00Z",
+          "simulator",
+          "open",
+          "provider drift"
+        ]
+      ]
+    },
+    {
+      "title": "System health",
+      "note": "Snapshot replay health. This view does not poll running infrastructure.",
+      "columns": [
+        "Outcome",
+        "Snapshots"
+      ],
+      "rows": [
+        [
+          "Frozen \u00b7 matched",
+          "44"
+        ],
+        [
+          "Frozen \u00b7 partial",
+          "10"
+        ],
+        [
+          "Frozen \u00b7 blocked_size_limit",
+          "3"
+        ],
+        [
+          "Extension \u00b7 complete",
+          "59"
+        ],
+        [
+          "Extension \u00b7 partial",
+          "4"
+        ],
+        [
+          "Extension \u00b7 acquisition_failed",
+          "7"
+        ]
+      ]
+    }
+  ],
+  "id": "1dd69ad3935196b31505874ab8a0ba8531b707063578ca746d7d506d7d4691a0",
+  "cards": [
+    [
+      "Original cohort",
+      "71.1%"
+    ],
+    [
+      "Unresolved",
+      "314"
+    ],
+    [
+      "Complete repositories",
+      "102"
+    ],
+    [
+      "Human review",
+      "Pending"
+    ]
+  ],
+  "scope": "D100R public development replay. Configuration, runtime and lifecycle examples remain synthetic. Independent review is pending.",
+  "references": {
+    "layers": [
+      {
+        "service": "svc-A",
+        "owner": "application",
+        "source": [
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534"
+        ],
+        "runtime": [
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+        ],
+        "observations": 2,
+        "issues": [],
+        "quality": "correlated at service only",
+        "age_days": 1,
+        "exposure": "external",
+        "retention_days": 7,
+        "fingerprint": "fd1a2cbd03e1e25161e7d711a28bb87c872ca099e03dba704ea98b3a08262f4c"
+      },
+      {
+        "service": "svc-B",
+        "owner": "application",
+        "source": [],
+        "runtime": [
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "observations": 3,
+        "issues": [
+          "no source evidence"
+        ],
+        "quality": "incomplete",
+        "age_days": 1,
+        "exposure": "external",
+        "retention_days": 7,
+        "fingerprint": "aa67e6554345f811e90099f28ee987e5c34388dfa3b4edc3b068209f2df3d072"
+      }
+    ],
+    "tasks": {
+      "provider/provider-A": {
+        "kind": "provider",
+        "owner": "platform",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f",
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [],
+        "impact": 7,
+        "requires": []
+      },
+      "library/svc-A": {
+        "kind": "dependency",
+        "owner": "application",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+        ],
+        "blockers": [],
+        "impact": 3,
+        "requires": [
+          "provider/provider-A"
+        ]
+      },
+      "config/svc-A": {
+        "kind": "configuration",
+        "owner": "application",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+        ],
+        "blockers": [],
+        "impact": 2,
+        "requires": [
+          "library/svc-A"
+        ]
+      },
+      "verify/svc-A": {
+        "kind": "application",
+        "owner": "application",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+        ],
+        "blockers": [],
+        "impact": 1,
+        "requires": [
+          "config/svc-A"
+        ]
+      },
+      "issue/issuer-A": {
+        "kind": "external coordination",
+        "owner": "vendor",
+        "rollback": false,
+        "issues": [
+          "issuer pending"
+        ],
+        "refs": [
+          "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f",
+          "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534",
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [
+          "issuer pending",
+          "rollback required",
+          "blocked by config/svc-B",
+          "blocked by verify/svc-B"
+        ],
+        "impact": 0,
+        "requires": [
+          "verify/svc-A",
+          "verify/svc-B"
+        ]
+      },
+      "library/svc-B": {
+        "kind": "dependency",
+        "owner": "application",
+        "rollback": true,
+        "issues": [],
+        "refs": [
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [],
+        "impact": 3,
+        "requires": [
+          "provider/provider-A"
+        ]
+      },
+      "config/svc-B": {
+        "kind": "configuration",
+        "owner": "application",
+        "rollback": true,
+        "issues": [
+          "no source evidence"
+        ],
+        "refs": [
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [
+          "no source evidence"
+        ],
+        "impact": 2,
+        "requires": [
+          "library/svc-B"
+        ]
+      },
+      "verify/svc-B": {
+        "kind": "application",
+        "owner": "application",
+        "rollback": true,
+        "issues": [
+          "client compatibility pending"
+        ],
+        "refs": [
+          "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+        ],
+        "blockers": [
+          "client compatibility pending",
+          "blocked by config/svc-B"
+        ],
+        "impact": 1,
+        "requires": [
+          "config/svc-B"
+        ]
+      }
+    },
+    "source": {
+      "4b96037951b81d3ebdfa95c9529ad8c3b710617ebd81e11c1e8ebdc60c890534": {
+        "repository": "auth0__node-jsonwebtoken",
+        "commit": "b924272f29192e12926b5414546f7c5bfcc9579d",
+        "path": "verify.js",
+        "line": 165,
+        "operation": "verify"
+      }
+    },
+    "aggregates": [
+      {
+        "service": "svc-A",
+        "issuer": "issuer-A",
+        "alg": "RS256",
+        "count": 2,
+        "start": "2026-12-23T09:00:00Z",
+        "end": "2026-12-23T10:00:00Z",
+        "stale": false,
+        "age_days": 1,
+        "ref": "1099c4a3ab4806298e2ec89fbb6887589dbba8414dfd859b6a3f669393d8930f"
+      },
+      {
+        "service": "svc-B",
+        "issuer": "issuer-A",
+        "alg": "RS256",
+        "count": 3,
+        "start": "2026-12-23T09:00:00Z",
+        "end": "2026-12-23T10:00:00Z",
+        "stale": false,
+        "age_days": 1,
+        "ref": "f8192e4e0df3cb59a7c22fbbbf90bdd84c20f9c57d6f6aef97f1d95fc0eae3d8"
+      }
+    ],
+    "tls": {
+      "configured": "TLSv1.3 only",
+      "observed": "TLSv1.3",
+      "legacy_error": "UNSUPPORTED_PROTOCOL",
+      "before": "TLSv1.2",
+      "restored": "TLSv1.2",
+      "pqc_group": "unmeasured"
+    },
+    "interop": {
+      "signature": "OpenSSL sign to pqcrypto verify",
+      "kem": "pqcrypto encapsulate to OpenSSL decapsulate",
+      "signature_bytes": 3309,
+      "ciphertext_bytes": 1088,
+      "shared_bytes": 32,
+      "kem_public": 1184,
+      "dsa_public": 1952
+    },
+    "comparison": [
+      {
+        "view": "static",
+        "services": 2,
+        "source_linked": 1,
+        "configured": 0,
+        "observed": 0,
+        "runtime_only": 0
+      },
+      {
+        "view": "with configuration",
+        "services": 2,
+        "source_linked": 1,
+        "configured": 2,
+        "observed": 0,
+        "runtime_only": 0
+      },
+      {
+        "view": "with aggregates",
+        "services": 2,
+        "source_linked": 1,
+        "configured": 2,
+        "observed": 2,
+        "runtime_only": 1
+      }
+    ],
+    "scanner": {
+      "repositories_with_sites": 27,
+      "release": "HOLD",
+      "engine": "400c872f05c089e79954dc5eb09c9d7f69088376e445c4d12efd5852e6ba04ac",
+      "original": {
+        "label": "Original 11 repositories",
+        "total": 623,
+        "before": 314,
+        "answered": 443,
+        "revision": ""
+      },
+      "segment": [
+        {
+          "label": "Original 11 repositories",
+          "total": 623,
+          "before": 314,
+          "answered": 443,
+          "revision": ""
+        },
+        {
+          "label": "Bouncy Castle \u00b7 original sites",
+          "total": 517,
+          "before": 262,
+          "answered": 385,
+          "revision": ""
+        },
+        {
+          "label": "Bouncy Castle \u00b7 all linked",
+          "total": 1930,
+          "before": 1675,
+          "answered": 1798,
+          "revision": ""
+        },
+        {
+          "label": "Bouncy Castle \u00b7 production candidates",
+          "total": 186,
+          "before": 186,
+          "answered": 186,
+          "revision": ""
+        },
+        {
+          "label": "Vault \u00b7 all linked",
+          "total": 219,
+          "before": 126,
+          "answered": 126,
+          "revision": ""
+        },
+        {
+          "label": "Vault \u00b7 production candidates",
+          "total": 84,
+          "before": 29,
+          "answered": 29,
+          "revision": ""
+        }
+      ],
+      "unique_development_sites": 2372,
+      "answered": 2058,
+      "unresolved": 314,
+      "new_evidence": {
+        "test_or_other_excluded": 136
+      },
+      "original_attempts": {
+        "matched": 44,
+        "partial": 10,
+        "blocked_size_limit": 3
+      },
+      "development_extension": {
+        "complete": 59,
+        "partial": 4,
+        "acquisition_failed": 7
+      },
+      "distinct_with_reports": 116,
+      "distinct_complete": 102,
+      "independent_unseen_cases": 0,
+      "independent_precision": null,
+      "independent_recall": null,
+      "false_advice_rate": null,
+      "coverage_pass": true
+    }
+  }
+}

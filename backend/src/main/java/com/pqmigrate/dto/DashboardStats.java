@@ -1,20 +1,18 @@
 package com.pqmigrate.dto;
-
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-import java.util.List;
-
-@Data
-@NoArgsConstructor
-@AllArgsConstructor
-@Builder
+import lombok.*;
+import java.util.*;
+@Data @Builder @NoArgsConstructor @AllArgsConstructor
 public class DashboardStats {
     private long totalScans;
+    private long activeScans;
     private long totalFindings;
-    private long criticalCount;
+    private long inventory;
+    private long candidates;
+    private long linked;
+    private long answered;
+    private long unknownRoleCount;
     private long abstentionCount;
-    private long patchedCount;
-    private List<String> topVulnerablePrimitives;
+    private long recommendationCount;
+    private List<Map<String,Object>> topPrimitives;
+    private List<Map<String,Object>> roleDistribution;
 }
