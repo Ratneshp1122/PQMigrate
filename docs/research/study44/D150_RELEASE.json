@@ -1,0 +1,12 @@
+{
+  "engineering": "passed",
+  "commercial_beta": "hold",
+  "independent_evaluation": "pending",
+  "blockers": [
+    "Independent blinded labels and advice review",
+    "Production tenant and identity tests",
+    "Private repository connector approval",
+    "Staging failover, recovery and security review",
+    "Deployment provider, client, key custody and rollback evidence"
+  ]
+}

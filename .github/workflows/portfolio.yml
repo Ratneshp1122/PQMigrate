@@ -1,0 +1,15 @@
+name: Portfolio evidence
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  frozen-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/d110_verify.py
+      - run: python scripts/d150_gate.py
+      - run: git diff --exit-code -- docs/research/study44

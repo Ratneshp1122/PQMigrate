@@ -1,0 +1,23 @@
+{
+  "org": "simulated-lab",
+  "sites": {
+    "049a15edca0e852119cc065f151bedaf6005e5be617bd3cfa95590b435e674be": {
+      "revision": "9d04c667a36412bfe2416b199f12e40e5f4410ac",
+      "owner": "test-team",
+      "kind": "verifier",
+      "verifier_sites": [],
+      "protocol": "jwt",
+      "rollback": false
+    },
+    "02a93f2ffd7db4171929976e8eba99208da8b75f685a0aba1946573ed7d1a9ec": {
+      "revision": "dbd45d1b1d69eaacaa2027660ea857a43b230e28",
+      "owner": "test-team",
+      "kind": "issuer",
+      "verifier_sites": [
+        "049a15edca0e852119cc065f151bedaf6005e5be617bd3cfa95590b435e674be"
+      ],
+      "protocol": "jwt",
+      "rollback": false
+    }
+  }
+}

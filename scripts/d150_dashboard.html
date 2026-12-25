@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PQMigrate | D150 migration review</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1440px;background:#f7f3e9;color:#183d37;font:15px/1.6 system-ui;padding:3vw}header{border-top:4px solid;padding-top:18px}small{letter-spacing:.14em;text-transform:uppercase}h1,h2,b{font:normal 40px/1.2 Georgia,serif;margin:.35em 0}h2{font-size:25px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:24px 0}article{padding:18px;background:#e5e7db;border-top:2px solid #486d59}b{display:block}main{overflow:auto;max-height:60vh}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}td,th{padding:9px;border-bottom:1px solid #d4cebb}td:first-child,th:first-child{text-align:left}th{position:sticky;top:0;background:#183d37;color:white}a{color:#214e45}input,select{font:inherit;padding:9px;margin:5px 10px 10px 0;background:#fffef5;border:1px solid #b6b3a4;border-radius:4px}article div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #cfcfbd;padding:5px 0}tr:hover{background:#fffdf8}footer{margin:22px 0}
+</style>
+<header><small>PQMigrate · D150 / Development evidence</small><h1>Migration readiness</h1>
+54 pinned public projects. Role coverage counts answered operations. Independent accuracy remains unmeasured.</header>
+<section id="overview"></section>
+<h2>Portfolio decisions</h2>All projects · Unobserved layers have no recorded evidence. No deployment approval or repository changes.
+<section id="panels"></section>
+<h2>Repository comparison</h2>
+<input aria-label="Search projects" placeholder="Find repository" id="q" type="search">
+<select aria-label="Sector" id="group"><option value="">All sectors</option></select>
+<select aria-label="Outcome" id="status"><option value="">All outcomes</option><option>complete</option><option>partial</option></select>
+<p aria-live="polite" id="total"></p>
+<main><table><thead><tr><th>Source</th><th>Status</th><th>Files</th><th>D110 roles</th><th>D150 roles</th><th>Operations</th><th>Unknown</th><th>Errors</th><th>Review hints</th></tr></thead><tbody></tbody></table></main>
+<footer>Partial results include skipped inputs and parser errors. Wycheproof and Google Cloud Go retain the narrower Go scope from D110. A zero count does not establish absence of cryptography.<p><a href="D150_REPLAY.csv">Replay data</a> · <a href="D150_ENGINEERING.json">Engineering actions</a> · <a href="D150_CONTROLS.json">Control evidence</a> · <a href="D150_RELEASE.json">Release assessment</a></p></footer>
+<script>
+const d=__PORTFOLIO__,get=id=>document.getElementById(id);
+function panel(label,entries){
+const a=document.createElement('article'),h=document.createElement('h2');h.textContent=label;a.append(h);
+for(const [name,num] of Object.entries(entries)){
+const line=document.createElement('div'),v=document.createElement('strong');v.textContent=num;line.append(name,v);a.append(line)}
+get('panels').append(a)}
+panel('Mapper 2.0',d.targets);
+panel('Least-ready state',Object.fromEntries(Object.entries(d.layers).map(([k,v])=>[k+' · '+v.count,v.least])));
+panel('Patcher 2.0 · fixture',{'Signature':d.lab.interop.signature_bytes+' B','KEM ciphertext':d.lab.interop.ciphertext_bytes+' B','Rollback':d.lab.rollback?'Verified':'Unverified','Approval':d.lab.approval,'Actions blocked':d.scheduling.blocked,'Actions ready':d.scheduling.ready});
+for(const sector of new Set(d.projects.map(r=>r.sector)))get('group').add(new Option(sector,sector));
+function update(){
+const rows=d.projects.filter(r=>r.repository.toLowerCase().includes(get('q').value.trim().toLowerCase())&&(!get('group').value||get('group').value===r.sector)&&(!get('status').value||get('status').value===r.status));
+const sum=k=>rows.reduce((n,r)=>n+r[k],0),n=sum('operations'),ans=sum('answers');
+get('overview').replaceChildren();
+for(const [label,val] of [['Projects',rows.length],['Files',sum('files').toLocaleString()],['Roles answered',ans+' / '+n],['Role coverage',n?(ans*100/n).toFixed(2)+'%':'—']]){
+const a=document.createElement('article'),b=document.createElement('b');b.textContent=val;a.append(label,b);get('overview').append(a)}
+get('total').textContent=rows.length+' matching projects · '+sum('before')+' previous answers · '+sum('errors')+' errors';
+const body=document.querySelector('tbody');body.replaceChildren();
+for(const r of rows){
+let tr=body.insertRow(),a=document.createElement('a');a.href='https://github.com/'+r.repository+'/tree/'+r.revision;a.textContent=r.repository;tr.insertCell().append(a);
+for(const v of [r.status,r.files,r.before,r.answers,r.operations,r.operations-r.answers,r.errors,r.hints])tr.insertCell().textContent=v}}
+document.addEventListener('input',update);update()
+</script></html>

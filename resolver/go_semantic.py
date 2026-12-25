@@ -376,7 +376,9 @@ class GoRoleAnalyzer:
             "AuthorityKeyId", "KeyUsage", "ExtKeyUsage", "Extensions", "Policies",
             "CRLDistributionPoints", "OCSPServer", "RawIssuer", "RawSubject",
             "Verify", "VerifyHostname", "CheckSignatureFrom", "Equal", "SignatureAlgorithm",
-            "PublicKeyAlgorithm", "PermittedDNSDomains", "UnhandledCriticalExtensions",
+            "PublicKeyAlgorithm", "PermittedDNSDomains", "UnhandledCriticalExtensions", "CheckSignature", "CheckCRLSignature",
+            "PermittedIPRanges", "ExcludedIPRanges", "ExcludedDNSDomains", "PolicyIdentifiers",
+            "BasicConstraintsValid", "MaxPathLen", "MaxPathLenZero", "Signature", "RawSubjectPublicKeyInfo",
         }
         def text(n):
             return _text(self.source, n)

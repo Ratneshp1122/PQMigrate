@@ -451,3 +451,52 @@ Next research gate: complete blinded human review, adjudicate labels and reserve
 - D110. Evidence consistency gate and normalized [checksums](D110_SHA256.txt) produced. Python suite passed 1,915 tests. Release assessment remains limited to development evidence. No gold accuracy, deployment readiness or automatic changes are claimed.
 
 Next investigate downstream uses of parsed certificates and keys, starting with Boulder, Smallstep and CFSSL. Preserve unknown when no downstream use is established. Obtain independent operation and role labels before reporting precision or recall.
+
+## D111–D150 | 25 December 2026 | Mapper, readiness and controlled patching
+
+[Operator guide](../../D150-OPERATOR.md) · [Dashboard](D150_DASHBOARD.html) · [Evidence](D150_PORTFOLIO.json)
+
+All 54 snapshots matched. 44,410 files, 618/828 role answers (74.64%), 210 unknown, 17 errors. No prior role was lost or changed. The only gain was a test site. The 274 review directions consist of 90 signature, three KEM and 181 PKI directions. There were 554 mapping abstentions. The 1,959-test Python run and frontend build passed. Worker and HTTP smoke checks passed. Independent precision, recall and advice correctness remain unmeasured.
+
+| Day | Focus | Evidence and limitations |
+|---|---|---|
+| D111 | X.509 field consumers | One new test-site inference in Boulder. No new production answer. |
+| D112 | Key lifecycle | First straight-line Go parse-to-call trace with local aliases. No lifecycle reconstruction across arbitrary stores. |
+| D113 | Cross-package links | Exact module path and a unique typed first parameter. Candidate only. |
+| D114 | Framework wrappers | 27 non-scoring review hints including one possible package link. General dynamic dispatch remains open. |
+| D115 | Replay | 54 matching snapshots, 828 original sites, 44 complete and 10 partial. |
+| D116 | Mapping catalogue | Versioned role, operation and primitive allowlists plus evidence fingerprints. |
+| D117 | Provider registry | Check version, evidence, observation and expiry in supplied records. No live vendor feeds. |
+| D118 | Protocol rules | JWT, TLS, PKI, detached signature and KEM prerequisite checks. |
+| D119 | Compatibility | Certificate chain, consumers, storage, distribution and rollback blockers. |
+| D120 | Mapping tests | Five developer-written cases with ambiguity controls. Independent validation pending. |
+| D121 | Asset model | Scope IDs by organization, repository, call position, operation and primitive. Moved lines can change IDs. |
+| D122 | Readiness | Capability, identity, transport, research and unclassified layers. Unknown and unobserved remain separate. |
+| D123 | Prerequisites | Explicit ownership, same-tenant edges and verifier-before-issuer relationships. |
+| D124 | Scheduling | Topological waves, blocked dependants, unresolved controls and cycle handling. |
+| D125 | Monitoring | SQLite evidence diff on rerun. No continuous production collector. |
+| D126 | Executive report | Aggregate coverage, partial counts and release state. |
+| D127 | Engineering actions | 828 records with locations, decision blockers, owner fields and trace IDs. |
+| D128 | Controls | Reference crosswalk only. No audit or compliance certification. |
+| D129 | CBOM changes | Component-level additions, changes and missing items by bom-ref. Stable identifiers required. |
+| D130 | Evidence integrity | Detached lab signature verified. No external trust anchor. |
+| D131 | Playbook registry | Two explicit laboratory contracts. No RSA key transport substitution. |
+| D132 | AST transformation | Digest-pinned packaged Python selector change only. |
+| D133 | Signature integration | ML-DSA-65 sign, verify, changed-message and wrong-key checks. |
+| D134 | KEM integration | Standalone ML-KEM-768 agreement. No authenticated protocol integration. |
+| D135 | Pull request preparation | Unified diff and local draft metadata. No remote pull request. |
+| D136 | Container tests | Non-root read-only network-disabled container with pinned provider wheels. |
+| D137 | Cross-provider checks | OpenSSL to pqcrypto signature verification and pqcrypto to OpenSSL decapsulation. |
+| D138 | Performance | Two sets of 20 samples, 1.5x median review threshold. No production performance guarantee. |
+| D139 | Rollback | Patched and reversed fixture and dependency files in a temporary workspace. Exact bytes restored after isolating Git line endings. |
+| D140 | End-to-end rehearsal | Local fixture only. Human approval and production authorization withheld. |
+| D141 | Runtime TLS | Existing socket observations with a loopback socket-pair test. No live traffic collector. |
+| D142 | Certificate inventory | Joined a local TLS 1.3 peer certificate to its public bundle by fingerprint. Group unmeasured. |
+| D143 | Cloud keys | Joined sanitized offline key metadata with service bindings. No live KMS integration. |
+| D144 | CI | Read-only GitHub Actions workflow and local regression gates. Hosted CI unverified. |
+| D145 | Private source controls | Local bare mirror and immutable commit validation. No hosted private provider onboarding. |
+| D146 | Tenant separation | Scoped SQLite job pilot. No production tenant assurance. |
+| D147 | Authentication | Revocable expiring service token checks with role and tenant restrictions. No SSO, MFA or enterprise IdP. |
+| D148 | Failover | Two SQLite connections tested duplicate submission, expired lease replacement and stale writer rejection. No multi-host trial. |
+| D149 | Research gate | Development repositories excluded. No independently adjudicated held-out sample. |
+| D150 | Release gate | Evidence checks passed. Commercial beta on hold. |

@@ -161,6 +161,8 @@ def _run(source, output, acquisition, tree, private):
     if provenance.get('repository_url'):
         report['project_name']=provenance['repository_url'].rsplit('/',1)[-1].removesuffix('.git')
     report["source_commit"] = provenance.get('source_commit')
+    from pqc_migration_tool.scanner.consumer150 import review_hints
+    report["consumer_hints"] = review_hints(tree,provenance["source_files"])
     report["language_inventory"] = extended
     report["errors"] = errors
     report["skipped_files"] = stats.files_skipped
@@ -185,6 +187,11 @@ def _run(source, output, acquisition, tree, private):
             trace["source_ref"]["file_path"] = rel
             trace["source_ref"]["source_commit"] = provenance.get('source_commit')
     from pqc_migration_tool.worker.operation_ir import normalize
+    from pqc_migration_tool.mapper.advisory import evaluate
+    for record in report["records"]:
+        f = record["finding"]
+        if f["detection_type"] == "linked_operation" and f["operation"] != "configure":
+            record["migration_review"] = evaluate(f)
     report["role_coverage"] = normalize(report["records"])
     report["evidence_graph"] = evidence_graph(tree, provenance["source_files"], report["records"], errors)
     metadata_file=os.environ.get("PQMIGRATE_KEY_METADATA")

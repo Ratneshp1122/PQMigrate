@@ -1,0 +1,108 @@
+{
+  "draft": {
+    "title": "Review detached ML-DSA-65 laboratory adapter",
+    "base": "83120b4478f04d222b13054ffff89048ec8bf613e63b1fddf09e44e41273b3ca",
+    "patch_sha256": "b62c89504a83ea8b6275b26ef9d37df4b3f72fcb45b1da30b0489b855863afed",
+    "state": "local_draft",
+    "source_write": false
+  },
+  "rollback": true,
+  "interop": {
+    "signature": "OpenSSL sign to pqcrypto verify",
+    "kem": "pqcrypto encapsulate to OpenSSL decapsulate",
+    "signature_bytes": 3309,
+    "ciphertext_bytes": 1088,
+    "shared_bytes": 32,
+    "kem_public": 1184,
+    "dsa_public": 1952
+  },
+  "container": {
+    "signature": "ML-DSA-65",
+    "kem": {
+      "algorithm": "ML-KEM-768",
+      "ciphertext_bytes": 1088,
+      "shared_bytes": 32
+    }
+  },
+  "samples": 20,
+  "first": {
+    "signature_keygen": {
+      "median_us": 871.45,
+      "cpu_us": 1061.67
+    },
+    "sign": {
+      "median_us": 22657.499,
+      "cpu_us": 28455.515
+    },
+    "verify": {
+      "median_us": 550.7,
+      "cpu_us": 577.42
+    },
+    "kem_keygen": {
+      "median_us": 108.75,
+      "cpu_us": 125.525
+    },
+    "encapsulate": {
+      "median_us": 196.0,
+      "cpu_us": 187.96
+    },
+    "decapsulate": {
+      "median_us": 177.35000000000002,
+      "cpu_us": 200.005
+    }
+  },
+  "second": {
+    "signature_keygen": {
+      "median_us": 572.7,
+      "cpu_us": 560.335
+    },
+    "sign": {
+      "median_us": 16433.5495,
+      "cpu_us": 18020.415
+    },
+    "verify": {
+      "median_us": 372.54999999999995,
+      "cpu_us": 389.395
+    },
+    "kem_keygen": {
+      "median_us": 105.0,
+      "cpu_us": 111.59
+    },
+    "encapsulate": {
+      "median_us": 128.9,
+      "cpu_us": 132.6
+    },
+    "decapsulate": {
+      "median_us": 165.4,
+      "cpu_us": 178.165
+    }
+  },
+  "performance": {
+    "signature_keygen": {
+      "ratio": 0.657,
+      "review": false
+    },
+    "sign": {
+      "ratio": 0.725,
+      "review": false
+    },
+    "verify": {
+      "ratio": 0.677,
+      "review": false
+    },
+    "kem_keygen": {
+      "ratio": 0.966,
+      "review": false
+    },
+    "encapsulate": {
+      "ratio": 0.658,
+      "review": false
+    },
+    "decapsulate": {
+      "ratio": 0.933,
+      "review": false
+    }
+  },
+  "approval": "pending",
+  "production_authorized": false
+}

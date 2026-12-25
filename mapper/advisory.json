@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "roles": {
+    "signature": {
+      "names": [
+        "RSA",
+        "ED25519",
+        "ED448",
+        "ECDSA",
+        "RSASSA-PSS"
+      ],
+      "operations": [
+        "generate",
+        "sign",
+        "verify"
+      ],
+      "action": "ML-DSA-65",
+      "reference": "FIPS 204"
+    },
+    "key_establishment": {
+      "names": [
+        "DH",
+        "ECDH",
+        "X25519",
+        "X448"
+      ],
+      "operations": [
+        "generate",
+        "derive",
+        "exchange",
+        "agree",
+        "key_exchange"
+      ],
+      "action": "ML-KEM-768",
+      "reference": "FIPS 203"
+    },
+    "key_transport": {
+      "names": [
+        "RSA"
+      ],
+      "operations": [
+        "encrypt",
+        "decrypt",
+        "wrap",
+        "unwrap"
+      ],
+      "action": "Redesign transport protocol",
+      "reference": "FIPS 203 (KEM only)"
+    },
+    "certificate_identity": {
+      "names": [
+        "X.509",
+        "RSA",
+        "ECDSA",
+        "ED25519"
+      ],
+      "operations": [
+        "parse",
+        "generate",
+        "verify",
+        "sign"
+      ],
+      "action": "Review issuer and trust chain",
+      "reference": "PKI compatibility review"
+    },
+    "encryption": {
+      "names": [
+        "RSA"
+      ],
+      "operations": [
+        "encrypt",
+        "decrypt"
+      ],
+      "action": "Review envelope encryption design",
+      "reference": "Application review"
+    }
+  }
+}
