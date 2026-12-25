@@ -436,3 +436,18 @@ Next research gate: complete blinded human review, adjudicate labels and reserve
 - Frontend build, 15-view checksum and data comparison, two 623-row blinded packets and Graphify refresh passed. No live rollout. Historical external tools were not rerun. Independent research numbers remain unset. Release stays on hold.
 
 [Full D71–D100 status and next actions](../../D100R-COMPLETION.md) · [Offline view](D100R_OFFLINE.html) · [Status](D100R_STATUS.json) · [Evidence audit](D100R_AUDIT.csv) · [Extension](D100R_PUBLIC.csv)
+
+## D101–D110 | 54 public repositories | 25 December 2026
+
+- D101. Selected 18 projects in each of three sectors, froze their GitHub revisions and excluded exact repository-name matches in prior manifests. Scanner baseline a5a7724. [Reproduction guide](../../D110-REPRODUCTION.md).
+- D102. Source-only archive intake, bounded snapshot, network-disabled Docker worker with read-only inputs. Malformed root and traversal tests passed. After the host session interruption Docker would not start new containers. Retained successful evidence and ran the remainder locally. The final 27 Docker and 27 local reports share one scanner digest. The fallback lacks container isolation.
+- D103. [Cryptography](D103_BASELINE.csv) had 12 complete, four partial and two initial acquisition-limit failures. Wycheproof and google-cloud-go were retried on non-generated Go input only. Both retries are partial. The 18 final reports contain 319 answers / 361 linked operations.
+- D104. [Banking and payments](D104_BASELINE.csv) had 15 complete and three partial, with 68/71 answered. Plaid's oversized generated client is an exclusion. A high answer fraction on few detected sites cannot establish recall.
+- D105. [Certificates](D105_BASELINE.csv) had 17 complete and one partial, with 230/396 answered. All three batches passed pin, count and denominator checks.
+- D106. [Combined results](D106_RESULTS.csv) contain 44,410 analyzed files, 2,371 import leads, 174 candidates and 617/828 answered operations (74.52%). 44 complete and 10 partial. 24 reports have zero linked operations. [Issues](D106_ISSUES.csv) include 17 syntax errors and 211 unknowns, comprising 170 parse, 19 generate, 14 encrypt and eight decrypt operations. Runtime and scope are reported per row.
+- D107. Recognize Java Ed448 and X448 key generator literals. Six parameterized tests passed including dynamic-name, shadow API and generic-key controls. Preserve unknown when the evidence is ambiguous.
+- D108. [Regression replay](D108_REGRESSION.csv) used five matching snapshots across the three sectors. All 286 sites and all 253 previous answers were preserved, with no additional answers. No measured improvement is attributed to the new rule.
+- D109. Added a searchable dashboard panel and [offline report](D110_DASHBOARD.html). Checked the embedded data against sector totals and all 54 rows. Docker Desktop remained unavailable for live service verification.
+- D110. Evidence consistency gate and normalized [checksums](D110_SHA256.txt) produced. Python suite passed 1,915 tests. Release assessment remains limited to development evidence. No gold accuracy, deployment readiness or automatic changes are claimed.
+
+Next investigate downstream uses of parsed certificates and keys, starting with Boulder, Smallstep and CFSSL. Preserve unknown when no downstream use is established. Obtain independent operation and role labels before reporting precision or recall.

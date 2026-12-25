@@ -87,7 +87,7 @@ def java_configurations(root):
                 role = "key_establishment"
             elif simple == "Cipher" and name.split("/")[0] in {"RSA","AES"}:
                 role = "unknown"
-            elif simple == "KeyPairGenerator" and name in {"RSA","EC","ED25519","X25519","DH"}:
+            elif simple == "KeyPairGenerator" and name in {"RSA","EC","ED25519","ED448","X25519","X448","DH"}:
                 role = "unknown"
             elif simple == "MessageDigest" and name in {"SHA-256","SHA-384","SHA-512","SHA-1","MD5"}:
                 role = "hash"

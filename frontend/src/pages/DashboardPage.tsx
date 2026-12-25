@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { PieChart, Pie, Cell, Tooltip, BarChart, Bar, XAxis, YAxis, ResponsiveContainer } from 'recharts';
+import Study110 from '../Study110';
 import replay from '@/roleReplay.json';
 import KpiCard from '@/components/KpiCard';
 import Badge from '@/components/Badge';
@@ -17,6 +18,7 @@ export default function DashboardPage() {
   if (!stats) return <div className="p-8">{error || 'Loading scan evidence…'}</div>;
   return <div className="p-8 space-y-8">
     <div className="flex justify-between items-start"><div><p className="text-xs text-cyan-400 uppercase tracking-widest">PQMigrate / Workspace</p><h1 className="text-3xl font-bold mt-2">Workspace history</h1><p className="text-gray-400 mt-2">Totals include repeated scans. Open a scan for its own coverage, source revision and engine.</p></div><Link to="/scans/new" className="px-5 py-3 bg-cyan-500 text-gray-950 font-semibold rounded-lg">New analysis</Link></div>
+    <Study110 />
     <section aria-labelledby="replay-title" className="rounded-xl border border-gray-800 bg-gray-900 p-6">
       <div className="flex flex-wrap justify-between gap-2">
         <h2 id="replay-title" className="font-semibold">Role coverage on pinned sources</h2>

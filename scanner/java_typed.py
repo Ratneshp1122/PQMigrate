@@ -104,6 +104,6 @@ def typed_calls(root, existing, registry=JCA):
 
 def dedicated_roles(rows):
     for r in rows:
-        if r[3]=="generate" and r[4]=="unknown" and r[2] in {"DH","X25519","ED25519"}:
-            r[4] = "signature" if r[2]=="ED25519" else "key_establishment"
+        if r[3]=="generate" and r[4]=="unknown" and r[2] in {"DH","X25519","X448","ED25519","ED448"}:
+            r[4] = "signature" if r[2] in {"ED25519","ED448"} else "key_establishment"
             r[5] += "; inferred from dedicated key algorithm " + r[2]

@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PQMigrate · Public repository study</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:4vw;max-width:1500px;background:#f6f1e6;color:#243f39;font:16px/1.5 system-ui}
+h1,b{font:normal clamp(28px,4vw,54px)/1.1 Georgia,serif;letter-spacing:-.025em}h1{margin:14px 0}header{border-top:4px solid;padding-top:1rem}small{letter-spacing:.1em;text-transform:uppercase;font-weight:600;font-size:12px}p{max-width:82ch}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:2rem 0}
+article{background:#e7e7d7;border-top:2px solid #607568;padding:18px}b{display:block;margin:.5rem 0}
+label{display:inline-grid;margin:0 1rem 1rem 0;font-size:14px;gap:4px}input,select{padding:9px;background:#fffdf7;color:inherit;font:inherit;border:1px solid #9d9886;border-radius:3px}
+div{overflow:auto;max-height:68vh}table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:.75em;border-bottom:1px solid #d7d3c5}
+th{background:#243f39;color:white;position:sticky;top:0}td:first-child,th:first-child{text-align:left}a{color:#265a55}tr:hover{background:#fffaf0}.warn{color:#924518}footer{font-size:14px;margin-top:2rem}
+</style>
+<header><small>PQMigrate &nbsp; / &nbsp; Study 02 &nbsp; / &nbsp; D110</small><h1>Public repository study</h1>
+<p>54 pinned revisions across cryptography, banking and payments, and certificates. This is a frozen source analysis. The original 623 operations remain a separate cohort.</p></header>
+<section id="stats"></section>
+<label>Repository<input type="search" id="query" placeholder="Filter by name"></label>
+<label>Sector<select id="sector"><option value="">All sectors</option></select></label>
+<label>Status<select id="status"><option value="">All outcomes</option></select></label>
+<label>Worker<select id="worker"><option value="">Both runtimes</option><option>docker</option><option>local</option></select></label>
+<p id="details" aria-live="polite"></p>
+<div><table><thead><tr><th>Repository</th><th>Language</th><th>First attempt</th><th>Result</th><th>Worker</th><th>Files</th><th>Leads</th><th>Candidates</th><th>Operations</th><th>Answered</th><th>Unknown</th><th>Errors</th><th>Excluded¹</th></tr></thead><tbody></tbody></table></div>
+<footer><p>¹ Exclusions count recorded skips and oversized inputs. For the two scoped retries, excluded inputs include non-Go files and generated code. A complete run covers only the configured scanner scope. Zero operations does not establish that a project has no cryptography.</p>
+<p>Coverage is the fraction of linked, non-configuration operations assigned a role. The study has no independent accuracy labels. Figures retain the frozen baseline and scoped retries. Later regression runs are reported separately.</p><a href="D106_RESULTS.csv">Results CSV</a> · <a href="D106_ISSUES.csv">Scan issues</a> · <a href="D108_REGRESSION.csv">Regression checks</a></footer>
+<script>
+const data=__STUDY__, get=id=>document.getElementById(id);
+for(const key of ['sector','status'])for(const value of new Set(data.map(x=>x[key])))get(key).add(new Option(value.replaceAll('_',' '),value));
+function update(){
+const rows=data.filter(x=>x.repository.toLowerCase().includes(get('query').value.trim().toLowerCase())&&['sector','status','worker'].every(k=>!get(k).value||get(k).value===x[k==='worker'?'runtime':k]));
+const sum=k=>rows.reduce((n,r)=>n+r[k],0),ops=sum('operations'),answered=sum('answered');
+get('stats').replaceChildren();
+for(const [title,value,sub] of [['Projects',rows.length,rows.filter(r=>r.status==='complete').length+' complete within scope'],['Analyzed files',sum('files').toLocaleString(),sum('errors')+' reported errors'],['Operations',ops,sum('unknown')+' without a role'],['Role coverage',ops?(100*answered/ops).toFixed(1)+'%':'—',answered+' answered · accuracy unmeasured']]){
+const a=document.createElement('article'),b=document.createElement('b');b.textContent=value;a.append(title,b,sub);get('stats').append(a)}
+const body=document.querySelector('tbody');body.replaceChildren();
+for(const r of rows){
+ const tr=body.insertRow(),link=document.createElement('a');link.href='https://github.com/'+r.repository+'/tree/'+r.commit;link.textContent=r.repository;link.title=r.commit;tr.insertCell().append(link);
+ for(const v of [r.language,r.first_attempt,r.status+(r.scope==='scoped'?' · Go retry':''),r.runtime,...[r.files,r.leads,r.candidates,r.operations,r.answered,r.unknown,r.errors,r.excluded+r.skipped].map(v=>r.snapshot?v:'—')]){
+ const td=tr.insertCell();td.textContent=v;if(/partial|failed|timeout|no_analyzed/.test(v))td.className='warn'}
+}
+get('details').textContent=rows.length+' matching projects · '+rows.filter(x=>x.scope==='scoped').length+' scoped retries';
+}
+document.addEventListener('input',update);update();
+</script></html>

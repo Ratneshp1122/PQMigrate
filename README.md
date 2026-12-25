@@ -2,8 +2,10 @@
 
 ## Evaluation and deployment
 
+- [54-repository results](docs/research/study44/D106_RESULTS.csv), [offline dashboard](docs/research/study44/D110_DASHBOARD.html) and [D110 reproduction guide](docs/D110-REPRODUCTION.md). Of 54 scans, 44 were complete within scope and 10 were partial. Role coverage was 617/828 (74.52%). Independent accuracy remains unmeasured.
+
 - [D100R evidence and limitations](docs/D100R-COMPLETION.md) and [operating guide](docs/D100-RUNBOOK.md)
-- [D101 source evaluation queue](docs/research/study44/D101_QUEUE.md) and [54 pinned public projects](docs/research/study44/D101_CANDIDATES.csv). These projects have been selected for future scans.
+- [D101 source evaluation queue](docs/research/study44/D101_QUEUE.md) and [54 pinned public projects](docs/research/study44/D101_CANDIDATES.csv). The queue preserves the original selection.
 - [Study logbook](docs/research/study44/LOGBOOK.md)
 
 For the Python test suite, use a checkout named `pqc_migration_tool` and include its parent directory in `PYTHONPATH`. Run `python -m pytest -q` from the checkout after installing dependencies. Local datasets, reviewer submissions and deployment credentials are excluded from the public package.

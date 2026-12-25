@@ -1,0 +1,39 @@
+repository,issue,count
+C2SP/wycheproof,non-Go or generated or oversized,478
+C2SP/wycheproof,snapshot limit,1
+FiloSottile/mkcert,unanswered parse,3
+SSLMate/go-pkcs12,unanswered parse,4
+aws/aws-lc-rs,syntax,7
+caddyserver/certmagic,unanswered parse,7
+cert-manager/cert-manager,unanswered parse,9
+cert-manager/trust-manager,unanswered parse,4
+cloudflare/cfssl,oversized,1
+cloudflare/cfssl,unanswered parse,22
+cloudflare/circl,unanswered parse,1
+formancehq/ledger,oversized,1
+formancehq/ledger,unanswered parse,1
+google/conscrypt,oversized,1
+google/conscrypt,syntax,1
+google/conscrypt,unanswered decrypt,5
+google/conscrypt,unanswered encrypt,13
+google/conscrypt,unanswered generate,12
+google/trillian,unanswered parse,6
+googleapis/google-cloud-go,non-Go or generated or oversized,24889
+googleapis/google-cloud-go,snapshot limit,1
+googleapis/google-cloud-go,unanswered parse,8
+hashicorp/go-kms-wrapping,unanswered parse,2
+juspay/hyperswitch,syntax,9
+juspay/hyperswitch,unanswered generate,2
+kaikramer/keystore-explorer,unanswered decrypt,3
+kaikramer/keystore-explorer,unanswered encrypt,1
+kaikramer/keystore-explorer,unanswered generate,5
+letsencrypt/boulder,unanswered parse,43
+mholt/acmez,unanswered parse,2
+orion-rs/orion,oversized,5
+plaid/plaid-python,oversized,2
+sigstore/cosign,unanswered parse,14
+sigstore/fulcio,unanswered parse,8
+smallstep/certificates,unanswered parse,24
+smallstep/cli,unanswered parse,11
+tink-crypto/tink-go,oversized,1
+tink-crypto/tink-go,unanswered parse,1
