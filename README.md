@@ -2,6 +2,9 @@
 
 ## Evaluation and deployment
 
+- [D150 operator guide](docs/D150-OPERATOR.md) and [release assessment](docs/research/study44/D150_RELEASE.json). Engineering checks passed. Commercial release remains on hold.
+- [D151–D200 roadmap](docs/D151-D200-ROADMAP.md) for production semantics, Mapper 3.0, application migrations, controlled automation and separate quantum research.
+
 - [54-repository results](docs/research/study44/D106_RESULTS.csv), [offline dashboard](docs/research/study44/D110_DASHBOARD.html) and [D110 reproduction guide](docs/D110-REPRODUCTION.md). Of 54 scans, 44 were complete within scope and 10 were partial. Role coverage was 617/828 (74.52%). Independent accuracy remains unmeasured.
 
 - [D100R evidence and limitations](docs/D100R-COMPLETION.md) and [operating guide](docs/D100-RUNBOOK.md)
